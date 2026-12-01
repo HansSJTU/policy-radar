@@ -23,6 +23,57 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-11-30",
+    "changes": [
+      {
+        "id": "georgetown-cpt-december8",
+        "category": "#05 CPT 学校追踪",
+        "title": "Georgetown 将 CPT 资格更新推迟到 12·08 前",
+        "summary": "OGS 继续评估 F-1 CPT 资格。",
+        "before": "预计 12·01 前公布资格更新。",
+        "after": "OGS 11·30 将公布资格更新的日期改为 12·08 前。",
+        "sources": [
+          {
+            "label": "Georgetown · 11·30 更新",
+            "href": "https://internationalservices.georgetown.edu/immigration-updates/"
+          }
+        ]
+      },
+      {
+        "id": "harvard-cpt-program-eligibility",
+        "category": "#05 CPT 学校追踪",
+        "title": "Harvard 更新 CPT 资格说明",
+        "summary": "资格因学院和学位项目而异。",
+        "before": "校方页面要求实践必须是学位正式规定的必修环节。",
+        "after": "校方页面改为按学院和学位项目说明资格。学位必需的实践仍需要录用信、有效 F-1 身份和合作协议。",
+        "sources": [
+          {
+            "label": "Harvard HIO · CPT 资格",
+            "href": "https://www.hio.harvard.edu/employment-training/curricular-practical-training"
+          }
+        ]
+      },
+      {
+        "id": "stanford-cpt-winter-procedures",
+        "category": "#05 CPT 学校追踪",
+        "title": "新增 Stanford 的 CPT 记录",
+        "summary": "校方正在准备 2027 年冬季的申请流程，已批 CPT 可按原授权继续。",
+        "before": "89 条记录：85 条校方网页、4 条社区截图；87 所不同学校。",
+        "after": "90 条记录：86 条校方网页、4 条社区截图；88 所不同学校。Stanford 暂停非毕业必需的 CPT，正在准备冬季流程。",
+        "sources": [
+          {
+            "label": "Stanford Bechtel · 11·20 通知",
+            "href": "https://bechtel.stanford.edu/news/cpt-court-issues-preliminary-injunction-concerning-august-2026-broadcast-messages"
+          },
+          {
+            "label": "Stanford Bechtel · CPT 申请页",
+            "href": "https://bechtel.stanford.edu/students/current-students/employment/f-1-student-employment/curricular-practical-training-cpt"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-25",
     "changes": [
       {
@@ -2993,6 +3044,57 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-11-30",
+    "changes": [
+      {
+        "id": "georgetown-cpt-december8",
+        "category": "#05 CPT school tracker",
+        "title": "Georgetown moves CPT eligibility update to December 8",
+        "summary": "OGS is still reviewing F-1 CPT eligibility.",
+        "before": "Eligibility updates were expected by December 1.",
+        "after": "On November 30, OGS moved the date for sharing any eligibility updates to December 8.",
+        "sources": [
+          {
+            "label": "Georgetown · November 30 update",
+            "href": "https://internationalservices.georgetown.edu/immigration-updates/"
+          }
+        ]
+      },
+      {
+        "id": "harvard-cpt-program-eligibility",
+        "category": "#05 CPT school tracker",
+        "title": "Harvard revises its CPT eligibility guidance",
+        "summary": "Eligibility varies by school and degree program.",
+        "before": "The university page required training to be a formal degree requirement.",
+        "after": "The page now explains eligibility by school and degree program. Degree-required training still needs a job offer, valid F-1 status and a cooperative agreement.",
+        "sources": [
+          {
+            "label": "Harvard HIO · CPT eligibility",
+            "href": "https://www.hio.harvard.edu/employment-training/curricular-practical-training"
+          }
+        ]
+      },
+      {
+        "id": "stanford-cpt-winter-procedures",
+        "category": "#05 CPT school tracker",
+        "title": "Added Stanford to the CPT school tracker",
+        "summary": "Stanford is preparing Winter 2027 procedures. Existing CPT may continue under the terms of the I-20.",
+        "before": "89 evidence entries: 85 public university pages and 4 community screenshots, covering 87 distinct schools.",
+        "after": "90 evidence entries: 86 public university pages and 4 community screenshots, covering 88 distinct schools. Stanford has paused non-required CPT and is preparing winter procedures.",
+        "sources": [
+          {
+            "label": "Stanford Bechtel · November 20 notice",
+            "href": "https://bechtel.stanford.edu/news/cpt-court-issues-preliminary-injunction-concerning-august-2026-broadcast-messages"
+          },
+          {
+            "label": "Stanford Bechtel · CPT applications",
+            "href": "https://bechtel.stanford.edu/students/current-students/employment/f-1-student-employment/curricular-practical-training-cpt"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-11-25",
     "changes": [
