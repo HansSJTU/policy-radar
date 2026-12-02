@@ -68,6 +68,11 @@ export const h1bFee: PolicyContent = {
       "href": "https://www.courtlistener.com/docket/71541425/global-nurse-force-v-trump/?order_by=desc#entry-144",
       "zh": "第 144 项会议记录 · 拒绝暂停地区诉讼",
       "en": "Minute entry 144 · District-stay motion denied"
+    },
+    {
+      "href": "https://www.courtlistener.com/docket/71541425/global-nurse-force-v-trump/?order_by=desc#entry-146",
+      "zh": "11·24 会议记录（11·30 公布，地区案卷第 146 项）",
+      "en": "November 24 conference minutes (posted November 30, district entry 146)"
     }
   ],
   zh: {
@@ -87,7 +92,7 @@ export const h1bFee: PolicyContent = {
       "要参加 H-1B 抽签的人和为他们担保的雇主，包括抽美国硕士名额的人，以及 OPT 期间在美国境内转 H-1B 的 F-1 学生。",
     caveat: "免抽签（cap-exempt）的申请，比如大学和非营利研究机构递交的，不收这笔费。",
     background:
-      "这项提案（RIN 1615-AD20）2026-08-25 公布，公众评论 9 月 24 日截止。9 月 10 日联邦公报发了一份更正，只改了提案里一张表（Table 13）的历史申请数，金额、范围和截止日都没变。\n注意别和另一笔 10 万美元的 H-1B 入境费搞混。那笔钱来自总统公告 10973，针对的是部分人在美国境外的 H-1B 申请；白宫 9·18 又发公告 11069，把它延长到 2027-09-21。但政府收这笔钱的做法，已经两次被法院判为违法并撤销（作废）：\n第一次，麻省联邦地区法院 6·08 撤销了收费政策。7·24，第一巡回法院拒绝在上诉期间暂停这个判决，收费没能恢复。\n第二次，加州北区联邦法院 9·30 在 Global Nurse Force v. Trump 案（4:25-cv-08454-HSG）里再次撤销，并禁止政府按这两份公告收费，除非政府先走完公开征求意见的规则程序。所以这 10 万美元现在收不了。\n政府 10·09 向第九巡回法院上诉（案号 26-6667），政府上诉书 11·06 到期，原告答辩书 12·04 到期。地区法院 10·28 拒绝在上诉期间暂停自己这边的审理，并要求政府交出行政记录。上诉期间，9·30 的命令继续有效。",
+      "这项提案（RIN 1615-AD20）2026-08-25 公布，公众评论 9 月 24 日截止。9 月 10 日联邦公报发了一份更正，只改了提案里一张表（Table 13）的历史申请数，金额、范围和截止日都没变。\n注意别和另一笔 10 万美元的 H-1B 入境费搞混。那笔钱来自总统公告 10973，针对的是部分人在美国境外的 H-1B 申请；白宫 9·18 又发公告 11069，把它延长到 2027-09-21。但政府收这笔钱的做法，已经两次被法院判为违法并撤销（作废）：\n第一次，麻省联邦地区法院 6·08 撤销了收费政策。7·24，第一巡回法院拒绝在上诉期间暂停这个判决，收费没能恢复。\n第二次，加州北区联邦法院 9·30 在 Global Nurse Force v. Trump 案（4:25-cv-08454-HSG）里再次撤销，并禁止政府按这两份公告收费，除非政府先走完公开征求意见的规则程序。所以这 10 万美元现在收不了。\n政府 10·09 向第九巡回法院上诉（案号 26-6667），政府上诉书 11·06 到期，原告答辩书 12·04 到期。地区法院 10·28 拒绝在上诉期间暂停自己这边的审理，并要求政府交出行政记录。11·30 公布的会议记录显示，双方在 11·24 确认政府已按时交出行政记录，也就是政府作决定时所依据的材料。地区法院会继续收取双方的书面意见，要求双方在 12·04 前提交共同拟定的时间表。上诉期间，9·30 的命令继续有效。",
     teaser:
       '抽签之前，先要看雇主肯不肯出这笔钱。',
     headline: '雇主的担保预算，可能比抽签更早成为门槛。',
@@ -184,12 +189,20 @@ export const h1bFee: PolicyContent = {
       {
         "date": "2026-10-28",
         "text": "10 万美元入境费案：地区法院拒绝暂停审理，要求政府交出行政记录。"
+      },
+      {
+        "date": "2026-11-24",
+        "text": "10 万美元入境费案：双方在地区法院确认政府已按时交出行政记录。法院会继续收取书面意见，并要求双方在 12·04 前提交共同拟定的时间表。"
       }
     ],
     next: [
       {
         "date": "2026-12-04",
         "text": "10 万美元入境费案：原告答辩书截止。"
+      },
+      {
+        "date": "2026-12-04",
+        "text": "10 万美元入境费案：地区法院会议记录排定双方提交拟议书面审理时间表的截止日。"
       },
       {
         "date": "日期未定",
@@ -220,7 +233,7 @@ export const h1bFee: PolicyContent = {
       "People going through the H-1B lottery and the employers sponsoring them, including U.S. master’s-cap cases and F-1 students on OPT changing to H-1B inside the U.S.",
     caveat: "Cap-exempt petitions, such as those filed by universities and nonprofit research institutions, do not pay this fee.",
     background:
-      "The proposal (RIN 1615-AD20) was published August 25, 2026, with comments due September 24. A September 10 correction in the Federal Register changed only the historical filing counts in one table (Table 13); the amount, scope and deadline stayed the same.\nDon’t confuse it with a separate $100,000 H-1B entry fee. That one comes from Proclamation 10973 and applies to certain H-1B petitions for people outside the U.S.; on September 18 the White House issued Proclamation 11069 extending it to September 21, 2027. But the way the government collects it has twice been found unlawful and vacated (cancelled) by courts:\nFirst, on June 8 the federal district court in Massachusetts vacated the collection policy. On July 24 the First Circuit declined to put that ruling on hold during the appeal, so collection did not resume.\nSecond, on September 30 the Northern District of California vacated it again in Global Nurse Force v. Trump (No. 4:25-cv-08454-HSG) and barred the government from collecting under either proclamation unless it first goes through public-comment rulemaking. So the $100,000 fee cannot be collected now.\nThe government appealed to the Ninth Circuit on October 9 (No. 26-6667). Its opening brief is due November 6 and plaintiffs’ answering brief December 4. On October 28 the district court refused to pause its own proceedings during the appeal and ordered the government to turn over its administrative record. The September 30 order stays in force during the appeal.",
+      "The proposal (RIN 1615-AD20) was published August 25, 2026, with comments due September 24. A September 10 correction in the Federal Register changed only the historical filing counts in one table (Table 13); the amount, scope and deadline stayed the same.\nDon’t confuse it with a separate $100,000 H-1B entry fee. That one comes from Proclamation 10973 and applies to certain H-1B petitions for people outside the U.S.; on September 18 the White House issued Proclamation 11069 extending it to September 21, 2027. But the way the government collects it has twice been found unlawful and vacated (cancelled) by courts:\nFirst, on June 8 the federal district court in Massachusetts vacated the collection policy. On July 24 the First Circuit declined to put that ruling on hold during the appeal, so collection did not resume.\nSecond, on September 30 the Northern District of California vacated it again in Global Nurse Force v. Trump (No. 4:25-cv-08454-HSG) and barred the government from collecting under either proclamation unless it first goes through public-comment rulemaking. So the $100,000 fee cannot be collected now.\nThe government appealed to the Ninth Circuit on October 9 (No. 26-6667). Its opening brief is due November 6 and plaintiffs’ answering brief December 4. On October 28 the district court refused to pause its own proceedings during the appeal and ordered the government to turn over its administrative record. Minutes posted November 30 show that both sides confirmed at the November 24 conference that the government produced its administrative record on time. That record contains the materials behind the government’s decision. The district court intends to take written arguments while the appeal proceeds. It ordered both sides to propose a joint schedule by December 4. The September 30 order stays in force during the appeal.",
     teaser:
       'Before the lottery, the question is whether your employer will pay this fee.',
     headline:
@@ -320,12 +333,20 @@ export const h1bFee: PolicyContent = {
       {
         "date": "2026-10-28",
         "text": "$100,000 fee case: the district court refused to pause the case and ordered the government to turn over its administrative record."
+      },
+      {
+        "date": "2026-11-24",
+        "text": "$100,000 entry fee case: both sides confirmed in district court that the government turned over its administrative record on time. The court intends to proceed with written arguments and ordered a proposed joint schedule by December 4."
       }
     ],
     next: [
       {
         "date": "2026-12-04",
         "text": "$100,000 fee case: plaintiffs’ answering brief due."
+      },
+      {
+        "date": "2026-12-04",
+        "text": "$100,000 entry fee case: deadline set in the district court’s minutes for the parties’ proposed briefing schedule."
       },
       {
         "date": "Date unknown",
