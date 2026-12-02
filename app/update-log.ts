@@ -23,6 +23,99 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-01",
+    "changes": [
+      {
+        "id": "h1b-entry-fee-district-briefing",
+        "category": "#02 H-1B 附加费",
+        "title": "地区法院继续审理 10 万美元入境费案",
+        "summary": "9·30 停止收费的命令继续有效。",
+        "before": "地区法院要求政府交出行政记录。",
+        "after": "10 万美元入境费案：双方在地区法院确认政府已按时交出行政记录。法院会继续收取书面意见，并要求双方在 12·04 前提交共同拟定的时间表。",
+        "sources": [
+          {
+            "label": "11·24 地区法院会议记录",
+            "href": "https://www.courtlistener.com/docket/71541425/global-nurse-force-v-trump/?order_by=desc#entry-146"
+          }
+        ]
+      },
+      {
+        "id": "i539-i765-mailing-addresses",
+        "category": "#03 D/S",
+        "title": "USCIS 调整 I-539 和 I-765 邮寄地址",
+        "summary": "按申请理由查询邮寄地址。",
+        "before": "按原地址表邮寄。",
+        "after": "USCIS 12·01 调整了 I-539 和 I-765 的邮寄地址。邮寄前按申请理由查看对应的地址表。寄往原地址的申请，邮戳在 2027 年 1 月 4 日或之前的，USCIS 仍会接收。",
+        "sources": [
+          {
+            "label": "USCIS · I-539 表格页",
+            "href": "https://www.uscis.gov/i-539"
+          },
+          {
+            "label": "USCIS · I-765 表格页",
+            "href": "https://www.uscis.gov/i-765"
+          }
+        ]
+      },
+      {
+        "id": "delaware-cpt-elective-resumes",
+        "category": "#05 CPT 学校追踪",
+        "title": "特拉华大学恢复受理选修实习 CPT",
+        "summary": "适用于 2027 年冬季和春季。",
+        "before": "校方暂停签发新的非必修 CPT。",
+        "after": "CGPS 恢复受理 2027 年冬季和春季的选修实习 CPT。实践须对应当期已注册、计学分的校方课程。由教师评估实践，院系确认它符合学业要求。跨学期实习每学期重新申请。拿到注明 CPT 授权的新 I-20 后再开工。",
+        "sources": [
+          {
+            "label": "特拉华大学 · 12·01 公告",
+            "href": "https://www.udel.edu/academics/global/isss/announcements/"
+          }
+        ]
+      },
+      {
+        "id": "uva-cpt-authorization-resumes",
+        "category": "#05 CPT 学校追踪",
+        "title": "UVA 恢复 CPT 审批",
+        "summary": "校方 12·01 公布恢复办理。",
+        "before": "新选修学分型 CPT 暂停，学位必修的实习照常办。",
+        "after": "UVA 12·01 宣布恢复 CPT 审批。学校按 11·17 全国暂缓令恢复办理。",
+        "sources": [
+          {
+            "label": "UVA · 12·01 CPT 更新",
+            "href": "https://issp.virginia.edu/cpt-update"
+          }
+        ]
+      },
+      {
+        "id": "jmu-cpt-processing-resumes",
+        "category": "#05 CPT 学校追踪",
+        "title": "JMU 宣布恢复处理 CPT",
+        "summary": "学校可能要求补充材料。",
+        "before": "学校审查期间，新申请和待审申请暂不决定。",
+        "after": "JMU 在 11·17 法院暂停两份 8 月指引后宣布恢复处理 CPT。学校可能要求补充材料。",
+        "sources": [
+          {
+            "label": "JMU · 11 月移民公告",
+            "href": "https://www.jmu.edu/global/isss/announcements.shtml"
+          }
+        ]
+      },
+      {
+        "id": "suffolk-cpt-continued",
+        "category": "#05 CPT 学校追踪",
+        "title": "新增 Suffolk University 的 CPT 记录",
+        "summary": "校方 11·27 说明学生继续按现有流程申请。",
+        "before": "90 条记录，其中 86 条校方网页、4 条社区截图，涉及 88 所不同学校。",
+        "after": "91 条记录，其中 87 条校方网页、4 条社区截图，涉及 89 所不同学校。",
+        "sources": [
+          {
+            "label": "Suffolk ISSO · 11·27 CPT 说明",
+            "href": "https://www.suffolk.edu/global/international-students/isso/immigration-news-announcements"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "changes": [
       {
@@ -3044,6 +3137,99 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-01",
+    "changes": [
+      {
+        "id": "h1b-entry-fee-district-briefing",
+        "category": "#02 H-1B surcharge",
+        "title": "District court continues the $100,000 entry fee case",
+        "summary": "The September 30 order blocking collection is still in force.",
+        "before": "The district court had ordered the government to produce the administrative record.",
+        "after": "$100,000 entry fee case: both sides confirmed in district court that the government turned over its administrative record on time. The court intends to proceed with written arguments and ordered a proposed joint schedule by December 4.",
+        "sources": [
+          {
+            "label": "November 24 district court minutes",
+            "href": "https://www.courtlistener.com/docket/71541425/global-nurse-force-v-trump/?order_by=desc#entry-146"
+          }
+        ]
+      },
+      {
+        "id": "i539-i765-mailing-addresses",
+        "category": "#03 Duration of Status",
+        "title": "USCIS changes mailing locations for I-539 and I-765",
+        "summary": "Check the mailing address for your filing category.",
+        "before": "Mail filings used the previous address tables.",
+        "after": "On December 1, USCIS changed mailing locations for I-539 and I-765. Check the address table for your filing category before mailing. USCIS will still accept forms sent to a previous address if postmarked on or before January 4, 2027.",
+        "sources": [
+          {
+            "label": "USCIS · I-539 form page",
+            "href": "https://www.uscis.gov/i-539"
+          },
+          {
+            "label": "USCIS · I-765 form page",
+            "href": "https://www.uscis.gov/i-765"
+          }
+        ]
+      },
+      {
+        "id": "delaware-cpt-elective-resumes",
+        "category": "#05 CPT school tracker",
+        "title": "University of Delaware resumes accepting elective CPT requests",
+        "summary": "The change covers Winter and Spring 2027.",
+        "before": "The university had paused new non-required CPT authorizations.",
+        "after": "CGPS is accepting elective CPT requests for Winter and Spring 2027. The training must connect to an approved course you take for credit that term. A faculty member evaluates the work and the department confirms it fits your studies. Apply separately for each term of a multi-term internship. Get an updated CPT I-20 before you start.",
+        "sources": [
+          {
+            "label": "University of Delaware · December 1 announcement",
+            "href": "https://www.udel.edu/academics/global/isss/announcements/"
+          }
+        ]
+      },
+      {
+        "id": "uva-cpt-authorization-resumes",
+        "category": "#05 CPT school tracker",
+        "title": "UVA resumes CPT authorization",
+        "summary": "The university announced that it is resuming authorization on December 1.",
+        "before": "New elective course-credit CPT was paused. Degree-required training continued.",
+        "after": "On December 1, UVA announced that it is resuming CPT authorization following the November 17 nationwide stay.",
+        "sources": [
+          {
+            "label": "UVA · December 1 CPT update",
+            "href": "https://issp.virginia.edu/cpt-update"
+          }
+        ]
+      },
+      {
+        "id": "jmu-cpt-processing-resumes",
+        "category": "#05 CPT school tracker",
+        "title": "JMU announces it will resume CPT processing",
+        "summary": "The university may request additional information.",
+        "before": "JMU had paused decisions on new and pending requests.",
+        "after": "After the November 17 court order paused both August broadcasts, JMU announced that it would resume processing CPT requests. The school may ask for more information.",
+        "sources": [
+          {
+            "label": "JMU · November immigration announcement",
+            "href": "https://www.jmu.edu/global/isss/announcements.shtml"
+          }
+        ]
+      },
+      {
+        "id": "suffolk-cpt-continued",
+        "category": "#05 CPT school tracker",
+        "title": "Added Suffolk University to the CPT tracker",
+        "summary": "The November 27 notice says students should follow existing application procedures.",
+        "before": "90 records: 86 university webpages and 4 community screenshots, across 88 distinct schools.",
+        "after": "91 records: 87 university webpages and 4 community screenshots, across 89 distinct schools.",
+        "sources": [
+          {
+            "label": "Suffolk ISSO · November 27 CPT instructions",
+            "href": "https://www.suffolk.edu/global/international-students/isso/immigration-news-announcements"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-11-30",
     "changes": [

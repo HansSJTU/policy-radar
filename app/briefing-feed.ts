@@ -45,6 +45,32 @@ export const briefingEntries: BriefingEntry[] = [
     "en": "Separate $100,000 fee case: plaintiffs’ answering brief due in the Ninth Circuit (No. 26-6667)."
   },
   {
+    "id": "h1b-separate-fee-district-briefing-schedule",
+    "date": "2026-12-04",
+    "policyId": "h1b-fee",
+    "timing": "upcoming",
+    "availableOn": "2026-12-01",
+    "zh": "10 万美元入境费案：地区法院会议记录排定双方提交拟议书面审理时间表的截止日。",
+    "en": "$100,000 entry fee case: deadline set in the district court’s minutes for the parties’ proposed briefing schedule."
+  },
+  {
+    "id": "i539-i765-mailing-addresses-december1",
+    "date": "2026-12-01",
+    "policyId": "duration-status",
+    "timing": "recent",
+    "zh": "USCIS 12·01 调整了 I-539 和 I-765 的邮寄地址。邮寄前按申请理由查看对应的地址表。寄往原地址的申请，邮戳在 2027 年 1 月 4 日或之前的，USCIS 仍会接收。",
+    "en": "On December 1, USCIS changed mailing locations for I-539 and I-765. Check the address table for your filing category before mailing. USCIS will still accept forms sent to a previous address if postmarked on or before January 4, 2027."
+  },
+  {
+    "id": "h1b-separate-fee-november24-conference",
+    "date": "2026-11-24",
+    "policyId": "h1b-fee",
+    "timing": "recent",
+    "availableOn": "2026-12-01",
+    "zh": "10 万美元入境费案：双方在地区法院确认政府已按时交出行政记录。法院会继续收取书面意见，并要求双方在 12·04 前提交共同拟定的时间表。",
+    "en": "$100,000 entry fee case: both sides confirmed in district court that the government turned over its administrative record on time. The court intends to proceed with written arguments and ordered a proposed joint schedule by December 4."
+  },
+  {
     "id": "ds-uscis-form-editions",
     "date": "2026-11-24",
     "policyId": "duration-status",
