@@ -23,6 +23,99 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-02",
+    "changes": [
+      {
+        "id": "university-of-central-florida-cpt-december-2",
+        "category": "#05 CPT 学校追踪",
+        "title": "UCF 将恢复按 8 月前的标准审核 CPT",
+        "summary": "UCF Global 将恢复按 8 月前的标准审核 CPT。",
+        "before": "校外实践须为该学位所有学生的毕业要求。",
+        "after": "12·02：恢复按 8 月前的标准审核 CPT",
+        "sources": [
+          {
+            "label": "UCF Global · 12·02 公告",
+            "href": "https://global.ucf.edu/immigrationupdates/"
+          }
+        ]
+      },
+      {
+        "id": "university-of-denver-cpt-december-2",
+        "category": "#05 CPT 学校追踪",
+        "title": "Denver 恢复选修学分 CPT",
+        "summary": "ISSS 自 11·30 起恢复受理选修实习或实践课程 CPT。",
+        "before": "暂停非毕业必需的选修实践课程 CPT，只受理学位或论文所需的实践。",
+        "after": "11·30：恢复符合条件的选修学分 CPT",
+        "sources": [
+          {
+            "label": "Denver ISSS · 11·30 公告",
+            "href": "https://internationalization.du.edu/isss/resources/immigration-updates"
+          }
+        ]
+      },
+      {
+        "id": "university-of-wisconsin-milwaukee-cpt-december-2",
+        "category": "#05 CPT 学校追踪",
+        "title": "UW–Milwaukee 恢复符合条件的选修课程 CPT",
+        "summary": "可用计入学位要求的选修实习或合作教育课程申请 CPT，实践须为完成该课程所必需。",
+        "before": "仅受理同一项目所有学生毕业都必须做的实践。",
+        "after": "恢复符合条件的选修课程 CPT",
+        "sources": [
+          {
+            "label": "UW–Milwaukee · CPT 申请页",
+            "href": "https://uwm.edu/cie/services/students/employment/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "bowling-green-state-university-cpt-december-2",
+        "category": "#05 CPT 学校追踪",
+        "title": "BGSU 继续按现有流程办理 CPT",
+        "summary": "BGSU 12 月通知说，学生继续按学校现有流程申请 CPT。",
+        "before": "新申请按 8 月收紧要求审核，学校将重新审查已批的 CPT。",
+        "after": "12 月：继续按学校现有流程办理 CPT",
+        "sources": [
+          {
+            "label": "BGSU · 12 月 CPT 通知",
+            "href": "https://www.bgsu.edu/international-programs-and-partnerships/immigration-updates-f-1-j-1-students"
+          }
+        ]
+      },
+      {
+        "id": "university-of-alabama-cpt-december-2",
+        "category": "#05 CPT 学校追踪",
+        "title": "Alabama 更新 CPT 申请材料",
+        "summary": "ISSS 已恢复按现行联邦法规审核 CPT，并更新了申请材料和学生就业页面。",
+        "before": "学校已恢复审核 CPT，申请材料待更新。",
+        "after": "恢复按联邦法规审核 CPT，申请材料已更新",
+        "sources": [
+          {
+            "label": "Alabama ISSS · CPT 通知和表格",
+            "href": "https://international.ua.edu/news/curricular-practical-training-cpt-changes-effective-immediately/"
+          }
+        ]
+      },
+      {
+        "id": "bentley-washu-cpt-school-records",
+        "category": "#05 CPT 学校追踪",
+        "title": "新增 Bentley 和 WashU 的 CPT 记录",
+        "summary": "Bentley 接受符合条件的选修学分。WashU 接受符合条件的课程或毕业必需的实践。",
+        "before": "91 条记录，其中 87 条校方网页、4 条社区截图，涉及 89 所不同学校。",
+        "after": "93 条记录，其中 89 条校方网页、4 条社区截图，涉及 91 所不同学校。",
+        "sources": [
+          {
+            "label": "Bentley CISS · CPT 申请页",
+            "href": "https://www.bentley.edu/offices/center-international-student-scholars/curricular-practical-training"
+          },
+          {
+            "label": "WashU OISS · CPT 申请页",
+            "href": "https://oiss.washu.edu/curricular-practical-training/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "changes": [
       {
@@ -3137,6 +3230,99 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-02",
+    "changes": [
+      {
+        "id": "university-of-central-florida-cpt-december-2",
+        "category": "#05 CPT school tracker",
+        "title": "UCF to resume CPT review under pre-August criteria",
+        "summary": "UCF Global will resume reviewing CPT using the criteria in place before the August guidance.",
+        "before": "Off-campus training had to be a graduation requirement for everyone in the degree program.",
+        "after": "December 2: UCF to resume CPT review under pre-August criteria",
+        "sources": [
+          {
+            "label": "UCF Global · December 2 announcement",
+            "href": "https://global.ucf.edu/immigrationupdates/"
+          }
+        ]
+      },
+      {
+        "id": "university-of-denver-cpt-december-2",
+        "category": "#05 CPT school tracker",
+        "title": "Denver restores elective course-credit CPT",
+        "summary": "Beginning November 30, ISSS again considers CPT for training required by an internship or experiential learning course in which the student enrolls and earns at least one credit.",
+        "before": "Elective-course CPT was paused. Degree- or thesis-required training remained eligible.",
+        "after": "November 30: Denver restores CPT for qualifying elective courses",
+        "sources": [
+          {
+            "label": "Denver ISSS · November 30 announcement",
+            "href": "https://internationalization.du.edu/isss/resources/immigration-updates"
+          }
+        ]
+      },
+      {
+        "id": "university-of-wisconsin-milwaukee-cpt-december-2",
+        "category": "#05 CPT school tracker",
+        "title": "UW–Milwaukee restores CPT for qualifying elective courses",
+        "summary": "An optional internship or co-op course can support CPT when it counts toward a degree requirement and the course requires the work.",
+        "before": "Only training required for every student in the degree program was eligible.",
+        "after": "Qualifying elective courses can support CPT again",
+        "sources": [
+          {
+            "label": "UW–Milwaukee · CPT application page",
+            "href": "https://uwm.edu/cie/services/students/employment/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "bowling-green-state-university-cpt-december-2",
+        "category": "#05 CPT school tracker",
+        "title": "BGSU continues its standard CPT process",
+        "summary": "BGSU’s December notice directs students to follow its established CPT application process.",
+        "before": "New requests followed the August restrictions, and previously approved CPT was subject to review.",
+        "after": "December: BGSU continues its standard CPT process",
+        "sources": [
+          {
+            "label": "BGSU · December CPT notice",
+            "href": "https://www.bgsu.edu/international-programs-and-partnerships/immigration-updates-f-1-j-1-students"
+          }
+        ]
+      },
+      {
+        "id": "university-of-alabama-cpt-december-2",
+        "category": "#05 CPT school tracker",
+        "title": "Alabama updates its CPT application materials",
+        "summary": "ISSS resumed normal CPT review under existing federal regulations.",
+        "before": "CPT processing had resumed, with changes to the application materials still to come.",
+        "after": "CPT processing has resumed and application materials are updated",
+        "sources": [
+          {
+            "label": "Alabama ISSS · CPT notice and forms",
+            "href": "https://international.ua.edu/news/curricular-practical-training-cpt-changes-effective-immediately/"
+          }
+        ]
+      },
+      {
+        "id": "bentley-washu-cpt-school-records",
+        "category": "#05 CPT school tracker",
+        "title": "Added Bentley and WashU to the CPT tracker",
+        "summary": "Bentley considers qualifying elective credit. WashU considers eligible courses or graduation-required training.",
+        "before": "91 records: 87 university webpages and 4 community screenshots, across 89 distinct schools.",
+        "after": "93 records: 89 university webpages and 4 community screenshots, across 91 distinct schools.",
+        "sources": [
+          {
+            "label": "Bentley CISS · CPT application page",
+            "href": "https://www.bentley.edu/offices/center-international-student-scholars/curricular-practical-training"
+          },
+          {
+            "label": "WashU OISS · CPT application page",
+            "href": "https://oiss.washu.edu/curricular-practical-training/"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-01",
     "changes": [
