@@ -29,6 +29,24 @@ export type BriefingItem = {
 // Newest first. Add new entries at the top.
 export const briefingEntries: BriefingEntry[] = [
   {
+    "id": "h1b-entry-fee-first-circuit-argument",
+    "date": "2027-01-07",
+    "zh": "麻省入境费案：第一巡回法院上午 9:30（美东）在波士顿听取上诉辩论。",
+    "en": "Massachusetts entry-fee case: First Circuit oral argument in Boston at 9:30 a.m. ET.",
+    "policyId": "h1b-fee",
+    "timing": "upcoming",
+    "availableOn": "2026-12-03"
+  },
+  {
+    "id": "h1b-entry-fee-extended-answer",
+    "date": "2026-12-18",
+    "zh": "加州入境费案：原告向第九巡回法院提交答辩书的截止日。",
+    "en": "California entry-fee case: plaintiffs’ answering brief is due in the Ninth Circuit.",
+    "policyId": "h1b-fee",
+    "timing": "upcoming",
+    "availableOn": "2026-12-03"
+  },
+  {
     "id": "opt-fee-pra-comment-deadline",
     "date": "2026-12-07",
     "policyId": "opt-fee",
@@ -41,6 +59,7 @@ export const briefingEntries: BriefingEntry[] = [
     "date": "2026-12-04",
     "policyId": "h1b-fee",
     "timing": "upcoming",
+    "supersededOn": "2026-11-09",
     "zh": "10 万美元入境费案：原告向第九巡回上诉法院提交答辩书的截止日（案号 26-6667）。",
     "en": "Separate $100,000 fee case: plaintiffs’ answering brief due in the Ninth Circuit (No. 26-6667)."
   },
@@ -49,9 +68,19 @@ export const briefingEntries: BriefingEntry[] = [
     "date": "2026-12-04",
     "policyId": "h1b-fee",
     "timing": "upcoming",
+    "supersededOn": "2026-12-01",
     "availableOn": "2026-12-01",
     "zh": "10 万美元入境费案：地区法院会议记录排定双方提交拟议书面审理时间表的截止日。",
     "en": "$100,000 entry fee case: deadline set in the district court’s minutes for the parties’ proposed briefing schedule."
+  },
+  {
+    "id": "h1b-entry-fee-parties-proposed-schedule",
+    "date": "2026-12-01",
+    "zh": "加州地区法院的原告和政府提交拟议排期。双方提议先交换书面意见，请法官根据材料直接判决，并于 2027 年 5 月 20 日听取判决请求及集体诉讼认证的辩论。",
+    "en": "The plaintiffs and government filed a proposed district court schedule in California. They proposed exchanging written arguments so the judge could decide the merits on the written record, with a proposed May 20, 2027 hearing on those requests and class certification.",
+    "policyId": "h1b-fee",
+    "timing": "recent",
+    "availableOn": "2026-12-03"
   },
   {
     "id": "i539-i765-mailing-addresses-december1",
@@ -60,6 +89,15 @@ export const briefingEntries: BriefingEntry[] = [
     "timing": "recent",
     "zh": "USCIS 12·01 调整了 I-539 和 I-765 的邮寄地址。邮寄前按申请理由查看对应的地址表。寄往原地址的申请，邮戳在 2027 年 1 月 4 日或之前的，USCIS 仍会接收。",
     "en": "On December 1, USCIS changed mailing locations for I-539 and I-765. Check the address table for your filing category before mailing. USCIS will still accept forms sent to a previous address if postmarked on or before January 4, 2027."
+  },
+  {
+    "id": "h1b-entry-fee-first-circuit-notice",
+    "date": "2026-11-24",
+    "zh": "第一巡回法院公布排期，将于 2027 年 1 月 7 日听取麻省入境费案的上诉辩论。",
+    "en": "The First Circuit issued a notice setting oral argument in the Massachusetts entry-fee appeal for January 7, 2027.",
+    "policyId": "h1b-fee",
+    "timing": "recent",
+    "availableOn": "2026-12-03"
   },
   {
     "id": "h1b-separate-fee-november24-conference",
@@ -160,6 +198,15 @@ export const briefingEntries: BriefingEntry[] = [
     "en": "Comments close on the proposal to stop deferring to earlier I-129 approvals at extension time, before midnight ET; file on regulations.gov under docket USCIS-2026-0529."
   },
   {
+    "id": "h1b-entry-fee-expedited-calendar",
+    "date": "2026-11-12",
+    "zh": "第九巡回法院同意加快审理，将加州入境费案列入 2027 年 3 月排期。",
+    "en": "The Ninth Circuit granted expedited scheduling and directed that the California entry-fee appeal be placed on the March 2027 calendar.",
+    "policyId": "h1b-fee",
+    "timing": "recent",
+    "availableOn": "2026-12-03"
+  },
+  {
     "id": "grace-period-comments-closed-november10",
     "date": "2026-11-10",
     "availableOn": "2026-11-11",
@@ -175,6 +222,15 @@ export const briefingEntries: BriefingEntry[] = [
     "timing": "upcoming",
     "zh": "取消失业后 60 天宽限期的提案：公众评论截止，美东当天午夜前，在 regulations.gov 案卷 USCIS-2026-0364 下提交。",
     "en": "Comments close on the proposal to end the 60-day grace period after a job ends, before midnight ET; file on regulations.gov under docket USCIS-2026-0364."
+  },
+  {
+    "id": "h1b-entry-fee-ninth-circuit-extension",
+    "date": "2026-11-09",
+    "zh": "第九巡回法院将加州入境费案原告的答辩期限延至 12·18。政府如再提交回复，在收到答辩书后 21 天内递交。",
+    "en": "The Ninth Circuit extended the California entry-fee plaintiffs’ answering deadline to December 18. Any government reply is due 21 days after service of the answer.",
+    "policyId": "h1b-fee",
+    "timing": "recent",
+    "availableOn": "2026-12-03"
   },
   {
     "id": "opt-rule-comments-closed-november9",

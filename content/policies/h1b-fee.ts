@@ -73,6 +73,26 @@ export const h1bFee: PolicyContent = {
       "href": "https://www.courtlistener.com/docket/71541425/global-nurse-force-v-trump/?order_by=desc#entry-146",
       "zh": "11·24 会议记录（11·30 公布，地区案卷第 146 项）",
       "en": "November 24 conference minutes (posted November 30, district entry 146)"
+    },
+    {
+      "href": "https://storage.courtlistener.com/recap/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0.33.0.pdf",
+      "zh": "第九巡回法院 · 11·09 延长答辩期限",
+      "en": "Ninth Circuit · November 9 extension order"
+    },
+    {
+      "href": "https://storage.courtlistener.com/recap/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0.34.0.pdf",
+      "zh": "第九巡回法院 · 11·12 加快排期命令",
+      "en": "Ninth Circuit · November 12 expedited calendar order"
+    },
+    {
+      "href": "https://storage.courtlistener.com/recap/gov.uscourts.ca1.54417/gov.uscourts.ca1.54417.108542198.0.pdf",
+      "zh": "第一巡回法院 · 11·24 庭审排期通知",
+      "en": "First Circuit · November 24 notice of oral argument"
+    },
+    {
+      "href": "https://storage.courtlistener.com/recap/gov.uscourts.cand.457426/gov.uscourts.cand.457426.147.0.pdf",
+      "zh": "地区法院 · 12·01 双方拟议排期（第 147 项）",
+      "en": "District court · December 1 proposed schedule (entry 147)"
     }
   ],
   zh: {
@@ -92,7 +112,7 @@ export const h1bFee: PolicyContent = {
       "要参加 H-1B 抽签的人和为他们担保的雇主，包括抽美国硕士名额的人，以及 OPT 期间在美国境内转 H-1B 的 F-1 学生。",
     caveat: "免抽签（cap-exempt）的申请，比如大学和非营利研究机构递交的，不收这笔费。",
     background:
-      "这项提案（RIN 1615-AD20）2026-08-25 公布，公众评论 9 月 24 日截止。9 月 10 日联邦公报发了一份更正，只改了提案里一张表（Table 13）的历史申请数，金额、范围和截止日都没变。\n注意别和另一笔 10 万美元的 H-1B 入境费搞混。那笔钱来自总统公告 10973，针对的是部分人在美国境外的 H-1B 申请；白宫 9·18 又发公告 11069，把它延长到 2027-09-21。但政府收这笔钱的做法，已经两次被法院判为违法并撤销（作废）：\n第一次，麻省联邦地区法院 6·08 撤销了收费政策。7·24，第一巡回法院拒绝在上诉期间暂停这个判决，收费没能恢复。\n第二次，加州北区联邦法院 9·30 在 Global Nurse Force v. Trump 案（4:25-cv-08454-HSG）里再次撤销，并禁止政府按这两份公告收费，除非政府先走完公开征求意见的规则程序。所以这 10 万美元现在收不了。\n政府 10·09 向第九巡回法院上诉（案号 26-6667），政府上诉书 11·06 到期，原告答辩书 12·04 到期。地区法院 10·28 拒绝在上诉期间暂停自己这边的审理，并要求政府交出行政记录。11·30 公布的会议记录显示，双方在 11·24 确认政府已按时交出行政记录，也就是政府作决定时所依据的材料。地区法院会继续收取双方的书面意见，要求双方在 12·04 前提交共同拟定的时间表。上诉期间，9·30 的命令继续有效。",
+      "这项提案（RIN 1615-AD20）2026-08-25 公布，公众评论 9 月 24 日截止。9 月 10 日联邦公报发了一份更正，只改了提案里一张表（Table 13）的历史申请数，金额、范围和截止日都没变。\n注意别和另一笔 10 万美元的 H-1B 入境费搞混。那笔钱来自总统公告 10973，针对的是部分人在美国境外的 H-1B 申请；白宫 9·18 又发公告 11069，把它延长到 2027-09-21。但政府收这笔钱的做法，已经两次被法院判为违法并撤销（作废）：\n第一次，麻省联邦地区法院 6·08 撤销了收费政策。7·24，第一巡回法院拒绝在上诉期间暂停这个判决，收费没能恢复。\n第二次，加州北区联邦法院 9·30 在 Global Nurse Force v. Trump 案（4:25-cv-08454-HSG）里再次撤销，并禁止政府按这两份公告收费，除非政府先走完公开征求意见的规则程序。所以这 10 万美元现在收不了。\n政府 10·09 向第九巡回法院上诉。法院 11·09 将原告的答辩期限从 12·04 延至 12·18。政府如再提交回复，须在收到答辩书后 21 天内递交。法院 11·12 同意加快审理，将上诉列入 2027 年 3 月排期。地区法院 10·28 拒绝在上诉期间暂停自己这边的审理，并要求政府交出行政记录。11·30 公布的会议记录显示，双方在 11·24 确认政府已按时交出行政记录，也就是政府作决定时所依据的材料。地区法院会继续收取双方的书面意见，要求双方在 12·04 前提交共同拟定的时间表。双方 12·01 向地区法院提交拟议排期。双方提议先交换书面意见，请法官根据材料直接判决，并于 2027 年 5 月 20 日听取判决请求及集体诉讼认证的辩论。\n麻省的另一宗上诉由第一巡回法院审理，定于 2027 年 1 月 7 日开庭。加州法院 9·30 停止收费的命令在上诉期间继续有效。",
     teaser:
       '抽签之前，先要看雇主肯不肯出这笔钱。',
     headline: '雇主的担保预算，可能比抽签更早成为门槛。',
@@ -191,18 +211,38 @@ export const h1bFee: PolicyContent = {
         "text": "10 万美元入境费案：地区法院拒绝暂停审理，要求政府交出行政记录。"
       },
       {
+        "date": "2026-11-09",
+        "text": "第九巡回法院将加州入境费案原告的答辩期限延至 12·18。政府如再提交回复，在收到答辩书后 21 天内递交。"
+      },
+      {
+        "date": "2026-11-12",
+        "text": "第九巡回法院同意加快审理，将加州入境费案列入 2027 年 3 月排期。"
+      },
+      {
         "date": "2026-11-24",
         "text": "10 万美元入境费案：双方在地区法院确认政府已按时交出行政记录。法院会继续收取书面意见，并要求双方在 12·04 前提交共同拟定的时间表。"
+      },
+      {
+        "date": "2026-11-24",
+        "text": "第一巡回法院公布排期，将于 2027 年 1 月 7 日听取麻省入境费案的上诉辩论。"
+      },
+      {
+        "date": "2026-12-01",
+        "text": "加州地区法院的原告和政府提交拟议排期。双方提议先交换书面意见，请法官根据材料直接判决，并于 2027 年 5 月 20 日听取判决请求及集体诉讼认证的辩论。"
       }
     ],
     next: [
       {
-        "date": "2026-12-04",
-        "text": "10 万美元入境费案：原告答辩书截止。"
+        "date": "2026-12-18",
+        "text": "加州入境费案：原告向第九巡回法院提交答辩书的截止日。"
       },
       {
-        "date": "2026-12-04",
-        "text": "10 万美元入境费案：地区法院会议记录排定双方提交拟议书面审理时间表的截止日。"
+        "date": "2027-01-07",
+        "text": "麻省入境费案：第一巡回法院上午 9:30（美东）在波士顿听取上诉辩论。"
+      },
+      {
+        "date": "日期未定",
+        "text": "加州入境费案：地区法院安排双方提交书面意见和听证。第九巡回法院将上诉排入 2027 年 3 月。"
       },
       {
         "date": "日期未定",
@@ -233,7 +273,7 @@ export const h1bFee: PolicyContent = {
       "People going through the H-1B lottery and the employers sponsoring them, including U.S. master’s-cap cases and F-1 students on OPT changing to H-1B inside the U.S.",
     caveat: "Cap-exempt petitions, such as those filed by universities and nonprofit research institutions, do not pay this fee.",
     background:
-      "The proposal (RIN 1615-AD20) was published August 25, 2026, with comments due September 24. A September 10 correction in the Federal Register changed only the historical filing counts in one table (Table 13); the amount, scope and deadline stayed the same.\nDon’t confuse it with a separate $100,000 H-1B entry fee. That one comes from Proclamation 10973 and applies to certain H-1B petitions for people outside the U.S.; on September 18 the White House issued Proclamation 11069 extending it to September 21, 2027. But the way the government collects it has twice been found unlawful and vacated (cancelled) by courts:\nFirst, on June 8 the federal district court in Massachusetts vacated the collection policy. On July 24 the First Circuit declined to put that ruling on hold during the appeal, so collection did not resume.\nSecond, on September 30 the Northern District of California vacated it again in Global Nurse Force v. Trump (No. 4:25-cv-08454-HSG) and barred the government from collecting under either proclamation unless it first goes through public-comment rulemaking. So the $100,000 fee cannot be collected now.\nThe government appealed to the Ninth Circuit on October 9 (No. 26-6667). Its opening brief is due November 6 and plaintiffs’ answering brief December 4. On October 28 the district court refused to pause its own proceedings during the appeal and ordered the government to turn over its administrative record. Minutes posted November 30 show that both sides confirmed at the November 24 conference that the government produced its administrative record on time. That record contains the materials behind the government’s decision. The district court intends to take written arguments while the appeal proceeds. It ordered both sides to propose a joint schedule by December 4. The September 30 order stays in force during the appeal.",
+      "The proposal (RIN 1615-AD20) was published August 25, 2026, with comments due September 24. A September 10 correction in the Federal Register changed only the historical filing counts in one table (Table 13); the amount, scope and deadline stayed the same.\nDon’t confuse it with a separate $100,000 H-1B entry fee. That one comes from Proclamation 10973 and applies to certain H-1B petitions for people outside the U.S.; on September 18 the White House issued Proclamation 11069 extending it to September 21, 2027. But the way the government collects it has twice been found unlawful and vacated (cancelled) by courts:\nFirst, on June 8 the federal district court in Massachusetts vacated the collection policy. On July 24 the First Circuit declined to put that ruling on hold during the appeal, so collection did not resume.\nSecond, on September 30 the Northern District of California vacated it again in Global Nurse Force v. Trump (No. 4:25-cv-08454-HSG) and barred the government from collecting under either proclamation unless it first goes through public-comment rulemaking. So the $100,000 fee cannot be collected now.\nThe government appealed to the Ninth Circuit on October 9. On November 9, the court extended plaintiffs’ answering deadline from December 4 to December 18. Any government reply is due 21 days after service of that brief. On November 12, the court granted expedited scheduling and directed that the appeal be placed on the March 2027 calendar. On October 28 the district court refused to pause its own proceedings during the appeal and ordered the government to turn over its administrative record. Minutes posted November 30 show that both sides confirmed at the November 24 conference that the government produced its administrative record on time. That record contains the materials behind the government’s decision. The district court intends to take written arguments while the appeal proceeds. It ordered both sides to propose a joint schedule by December 4. On December 1, both sides filed a proposed district court schedule. They proposed exchanging briefs so the judge could decide the case on the written record, and asked for a May 20, 2027 hearing on those requests and class certification.\nIn the separate Massachusetts appeal, the First Circuit will hear argument on January 7, 2027. The California court’s September 30 order blocking collection stays in force during the appeal.",
     teaser:
       'Before the lottery, the question is whether your employer will pay this fee.',
     headline:
@@ -335,18 +375,38 @@ export const h1bFee: PolicyContent = {
         "text": "$100,000 fee case: the district court refused to pause the case and ordered the government to turn over its administrative record."
       },
       {
+        "date": "2026-11-09",
+        "text": "The Ninth Circuit extended the California entry-fee plaintiffs’ answering deadline to December 18. Any government reply is due 21 days after service of the answer."
+      },
+      {
+        "date": "2026-11-12",
+        "text": "The Ninth Circuit granted expedited scheduling and directed that the California entry-fee appeal be placed on the March 2027 calendar."
+      },
+      {
         "date": "2026-11-24",
         "text": "$100,000 entry fee case: both sides confirmed in district court that the government turned over its administrative record on time. The court intends to proceed with written arguments and ordered a proposed joint schedule by December 4."
+      },
+      {
+        "date": "2026-11-24",
+        "text": "The First Circuit issued a notice setting oral argument in the Massachusetts entry-fee appeal for January 7, 2027."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "The plaintiffs and government filed a proposed district court schedule in California. They proposed exchanging written arguments so the judge could decide the merits on the written record, with a proposed May 20, 2027 hearing on those requests and class certification."
       }
     ],
     next: [
       {
-        "date": "2026-12-04",
-        "text": "$100,000 fee case: plaintiffs’ answering brief due."
+        "date": "2026-12-18",
+        "text": "California entry-fee case: plaintiffs’ answering brief is due in the Ninth Circuit."
       },
       {
-        "date": "2026-12-04",
-        "text": "$100,000 entry fee case: deadline set in the district court’s minutes for the parties’ proposed briefing schedule."
+        "date": "2027-01-07",
+        "text": "Massachusetts entry-fee case: First Circuit oral argument in Boston at 9:30 a.m. ET."
+      },
+      {
+        "date": "Date unknown",
+        "text": "California entry-fee case: district court briefing and hearing schedule. The Ninth Circuit placed the appeal on its March 2027 calendar."
       },
       {
         "date": "Date unknown",

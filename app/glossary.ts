@@ -21,6 +21,17 @@ export type GlossarySegment =
 
 export const glossaryEntries: GlossaryEntry[] = [
   {
+    "term": "集体诉讼认证",
+    "aliases": [
+      "class certification",
+      "Class certification"
+    ],
+    "fullName": "Class Certification（集体诉讼认证）",
+    "explanation": "法院决定具名原告能否代表一群处境相近的人起诉。如果准许，法院同时界定哪些人属于这个群体。",
+    "fullNameEn": "Class Certification",
+    "explanationEn": "A court decision on whether the named plaintiffs can sue on behalf of other people in similar circumstances. If the court grants it, the court also defines who belongs to that group."
+  },
+  {
     term: '毕业前 OPT',
     aliases: ['pre-completion OPT', 'Pre-Completion OPT', 'Pre-completion OPT'],
     fullName: 'Pre-completion Optional Practical Training（毕业前选择性实践训练）',

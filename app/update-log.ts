@@ -23,6 +23,115 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-03",
+    "changes": [
+      {
+        "id": "h1b-entry-fee-court-schedules-december3",
+        "category": "#02 H-1B 附加费",
+        "title": "10 万美元入境费案的两宗上诉更新排期",
+        "summary": "加州案原告答辩改至 12·18。麻省案安排在 2027 年 1 月 7 日辩论。",
+        "before": "加州案原告答辩及地区法院拟议排期原定 12·04 到期。",
+        "after": "第九巡回法院把答辩期限延至 12·18，并把上诉列入 2027 年 3 月排期。第一巡回法院定于 2027 年 1 月 7 日听取麻省案上诉辩论。加州地区法院双方已于 12·01 提交拟议排期。",
+        "sources": [
+          {
+            "label": "第九巡回法院 · 11·09 延长答辩期限",
+            "href": "https://storage.courtlistener.com/recap/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0.33.0.pdf"
+          },
+          {
+            "label": "第九巡回法院 · 11·12 加快排期命令",
+            "href": "https://storage.courtlistener.com/recap/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0.34.0.pdf"
+          },
+          {
+            "label": "第一巡回法院 · 11·24 庭审排期通知",
+            "href": "https://storage.courtlistener.com/recap/gov.uscourts.ca1.54417/gov.uscourts.ca1.54417.108542198.0.pdf"
+          },
+          {
+            "label": "地区法院 · 12·01 双方拟议排期（第 147 项）",
+            "href": "https://storage.courtlistener.com/recap/gov.uscourts.cand.457426/gov.uscourts.cand.457426.147.0.pdf"
+          }
+        ]
+      },
+      {
+        "id": "purdue-university-iss-cpt-december-3",
+        "category": "#05 CPT 学校追踪",
+        "title": "Purdue ISS 恢复符合条件的选修课 CPT",
+        "summary": "符合条件的选修课可申请 CPT，须签合作协议",
+        "before": "仅列学位必需实践和符合条件的论文研究两类申请。",
+        "after": "新增目录中正式列出、且要求完成实践的选修课或限选课路径。学生、雇主和导师须签合作协议。",
+        "sources": [
+          {
+            "label": "Purdue ISS · CPT 资格及申请",
+            "href": "https://www.purdue.edu/gpp/iss/student/f1/employment/cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "university-of-washington-cpt-december-3",
+        "category": "#05 CPT 学校追踪",
+        "title": "UW 将于 12·07 恢复审核非必修学分 CPT",
+        "summary": "12·07：重开申请表，恢复审核非必修学分 CPT",
+        "before": "秋季按原安排办理，学校准备公布冬季及春季的授权办法。",
+        "after": "12·07 重开申请表，受理必修和符合条件的非必修学分 CPT。冬季已获批的学生继续按原授权办理。",
+        "sources": [
+          {
+            "label": "UW ISS · 12·03 公告",
+            "href": "https://iss.washington.edu/update-to-cpt-lawsuit-uw-policies/"
+          }
+        ]
+      },
+      {
+        "id": "unc-charlotte-cpt-december-3",
+        "category": "#05 CPT 学校追踪",
+        "title": "UNC Charlotte 将恢复处理 2027 年春季 CPT",
+        "summary": "12·03：宣布恢复处理 2027 年春季 CPT",
+        "before": "只批准目录中规定项目所有学生都必须参加的校外实习。",
+        "after": "学校恢复春季申请处理。申请页列出必修课程、选修学分和博士论文三条路径。",
+        "sources": [
+          {
+            "label": "UNC Charlotte ISSO · 12·03 公告",
+            "href": "https://isso.charlotte.edu/our-population/alerts/"
+          },
+          {
+            "label": "UNC Charlotte · CPT 申请页",
+            "href": "https://isso.charlotte.edu/current-students/employment/f-1-curricular-practical-training-cpt-0/"
+          }
+        ]
+      },
+      {
+        "id": "william-and-mary-cpt-december-3",
+        "category": "#05 CPT 学校追踪",
+        "title": "William & Mary 列明学分课程 CPT 申请条件",
+        "summary": "符合条件的学分课程可申请 CPT",
+        "before": "只处理学位必需的实践，其他 CPT 申请继续暂停。",
+        "after": "现行申请页列出必修实习或实训，以及符合条件的计学分课程。",
+        "sources": [
+          {
+            "label": "William & Mary · CPT 申请页",
+            "href": "https://www.wm.edu/offices/revescenter/issp/visasandimmigration/f1student/employment/cpt/"
+          },
+          {
+            "label": "William & Mary · 12·03 政策更新",
+            "href": "https://www.wm.edu/offices/revescenter/issp/visasandimmigration/immigration-updates/"
+          }
+        ]
+      },
+      {
+        "id": "georgia-institute-of-technology-cpt-december-3",
+        "category": "#05 CPT 学校追踪",
+        "title": "Georgia Tech 更新 CPT 表单和流程",
+        "summary": "CPT 表单和流程已更新，秋季授权仍不延期",
+        "before": "新申请表延后至法院决定后发布，秋季授权不延期。",
+        "after": "申请按新版流程先经 CareerBuzz、再进 iStart。2026 年秋季 CPT 仍不批延期。",
+        "sources": [
+          {
+            "label": "Georgia Tech OIE · CPT 申请流程",
+            "href": "https://isss.oie.gatech.edu/curricular-practical-training-cpt"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "changes": [
       {
@@ -3230,6 +3339,115 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-03",
+    "changes": [
+      {
+        "id": "h1b-entry-fee-court-schedules-december3",
+        "category": "#02 H-1B surcharge",
+        "title": "Appeal schedules updated in the $100,000 entry-fee cases",
+        "summary": "The California plaintiffs’ brief is due December 18. The Massachusetts appeal has oral argument on January 7, 2027.",
+        "before": "The California plaintiffs’ appellate answer and the proposed district schedule were listed as due December 4.",
+        "after": "The Ninth Circuit moved the answering brief to December 18 and placed the appeal on the March 2027 calendar. The First Circuit set Massachusetts oral argument for January 7, 2027. The California district court parties filed their proposed schedule on December 1.",
+        "sources": [
+          {
+            "label": "Ninth Circuit · November 9 extension order",
+            "href": "https://storage.courtlistener.com/recap/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0.33.0.pdf"
+          },
+          {
+            "label": "Ninth Circuit · November 12 expedited calendar order",
+            "href": "https://storage.courtlistener.com/recap/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0.34.0.pdf"
+          },
+          {
+            "label": "First Circuit · November 24 notice of oral argument",
+            "href": "https://storage.courtlistener.com/recap/gov.uscourts.ca1.54417/gov.uscourts.ca1.54417.108542198.0.pdf"
+          },
+          {
+            "label": "District court · December 1 proposed schedule (entry 147)",
+            "href": "https://storage.courtlistener.com/recap/gov.uscourts.cand.457426/gov.uscourts.cand.457426.147.0.pdf"
+          }
+        ]
+      },
+      {
+        "id": "purdue-university-iss-cpt-december-3",
+        "category": "#05 CPT school tracker",
+        "title": "Purdue ISS restores CPT for qualifying elective courses",
+        "summary": "Qualifying elective coursework can support CPT, with a signed agreement",
+        "before": "Eligibility listed degree-required training and qualifying thesis or dissertation research.",
+        "after": "Elective or selective courses listed in the catalog now qualify when the course requires the training. The student, employer and adviser must sign an agreement.",
+        "sources": [
+          {
+            "label": "Purdue ISS · CPT eligibility and application",
+            "href": "https://www.purdue.edu/gpp/iss/student/f1/employment/cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "university-of-washington-cpt-december-3",
+        "category": "#05 CPT school tracker",
+        "title": "UW to resume elective-credit CPT review December 7",
+        "summary": "December 7: UW relaunches the form and resumes elective-credit CPT review",
+        "before": "Autumn arrangements continued while ISS prepared winter and spring guidance.",
+        "after": "The form reopens December 7 for required and qualifying non-required, credit-bearing CPT. Existing winter authorizations continue.",
+        "sources": [
+          {
+            "label": "UW ISS · December 3 announcement",
+            "href": "https://iss.washington.edu/update-to-cpt-lawsuit-uw-policies/"
+          }
+        ]
+      },
+      {
+        "id": "unc-charlotte-cpt-december-3",
+        "category": "#05 CPT school tracker",
+        "title": "UNC Charlotte to resume Spring 2027 CPT processing",
+        "summary": "December 3: UNC Charlotte announces CPT processing for Spring 2027",
+        "before": "The August restrictions limited approval to internships required of all students and listed in the catalog.",
+        "after": "Spring processing will resume. The application page lists required-course, elective-credit and doctoral-research pathways.",
+        "sources": [
+          {
+            "label": "UNC Charlotte ISSO · December 3 announcement",
+            "href": "https://isso.charlotte.edu/our-population/alerts/"
+          },
+          {
+            "label": "UNC Charlotte · CPT application page",
+            "href": "https://isso.charlotte.edu/current-students/employment/f-1-curricular-practical-training-cpt-0/"
+          }
+        ]
+      },
+      {
+        "id": "william-and-mary-cpt-december-3",
+        "category": "#05 CPT school tracker",
+        "title": "William & Mary lists CPT conditions for credit-bearing courses",
+        "summary": "Qualifying credit-bearing courses can support CPT",
+        "before": "Degree-required CPT continued while other requests remained paused.",
+        "after": "The current application page lists required internships or practicums and qualifying credit-bearing courses.",
+        "sources": [
+          {
+            "label": "William & Mary · CPT application page",
+            "href": "https://www.wm.edu/offices/revescenter/issp/visasandimmigration/f1student/employment/cpt/"
+          },
+          {
+            "label": "William & Mary · December 3 immigration update",
+            "href": "https://www.wm.edu/offices/revescenter/issp/visasandimmigration/immigration-updates/"
+          }
+        ]
+      },
+      {
+        "id": "georgia-institute-of-technology-cpt-december-3",
+        "category": "#05 CPT school tracker",
+        "title": "Georgia Tech updates CPT forms and procedures",
+        "summary": "CPT forms and procedures updated, with no Fall 2026 extensions",
+        "before": "New forms were delayed pending the court decision. Fall CPT extensions were paused.",
+        "after": "The updated process starts in CareerBuzz and continues in iStart. Fall 2026 CPT extensions remain unavailable.",
+        "sources": [
+          {
+            "label": "Georgia Tech OIE · CPT application procedures",
+            "href": "https://isss.oie.gatech.edu/curricular-practical-training-cpt"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-02",
     "changes": [
