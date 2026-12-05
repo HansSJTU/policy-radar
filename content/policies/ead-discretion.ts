@@ -5,7 +5,7 @@ export const eadDiscretion: PolicyContent = {
   path: 'OPT',
   tone: 'amber',
   effectState: 'not-in-effect',
-  checkedOn: "2026-12-03",
+  checkedOn: "2026-12-04",
   related: [
     "opt-fee",
     "h4-ead",

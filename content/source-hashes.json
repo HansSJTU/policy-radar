@@ -1,7 +1,7 @@
 {
   "courtlistener:71541425": {
-    "hash": "e7c050fe86f6aed7",
-    "changedOn": "2026-11-16"
+    "hash": "d5cd1afe22863b0b",
+    "changedOn": "2026-12-04"
   },
   "courtlistener:72122041": {
     "hash": "acfb27946c412f08",
@@ -75,13 +75,13 @@
     "hash": "66d956139a8b7767",
     "changedOn": "2026-11-17"
   },
-  "https://bechtel.stanford.edu/news/cpt-court-issues-preliminary-injunction-concerning-august-2026-broadcast-messages": {
-    "hash": "ee133b7e47a59c59",
-    "changedOn": "2026-11-30"
+  "https://bechtel.stanford.edu/students/current-students/employment/f-1-student-employment/curricular-practical-training-cpt": {
+    "hash": "067118889d26f87e",
+    "changedOn": "2026-12-04"
   },
   "https://blogs.illinois.edu/view/8569/687632551": {
-    "hash": "1e16d9f1c9b94d47",
-    "changedOn": "2026-12-03"
+    "hash": "7409805a91e8150d",
+    "changedOn": "2026-12-04"
   },
   "https://campus.kennesaw.edu/current-students/academics/global-education/international-student-scholar-services/f-1/curricular-practical-training.php": {
     "hash": "1458c2febf3e5e7c",
@@ -100,8 +100,8 @@
     "changedOn": "2026-11-16"
   },
   "https://cooper.edu/admissions/international/Changes-to-CPT-policy": {
-    "hash": "a1e6ba0a7cdebe11",
-    "changedOn": "2026-11-25"
+    "hash": "19ca477828c77546",
+    "changedOn": "2026-12-04"
   },
   "https://forms.mad.uscourts.gov/courtlist.html": {
     "hash": "30f97be9d1a3fc1d",
@@ -123,9 +123,9 @@
     "hash": "fe6fc57a6e88fb21",
     "changedOn": "2026-11-15"
   },
-  "https://international.arizona.edu/iss/announcements": {
-    "hash": "94a7f17548a26f02",
-    "changedOn": "2026-11-25"
+  "https://international.arizona.edu/international-students/cpt": {
+    "hash": "ce451d738f9c18f6",
+    "changedOn": "2026-12-04"
   },
   "https://international.colostate.edu/international-student-updates-immigration-visa-travel-information/": {
     "hash": "9b03e6db3d9b8e0e",
@@ -180,8 +180,8 @@
     "changedOn": "2026-11-18"
   },
   "https://iso.mit.edu/employment/f-1-curricular-practical-training/": {
-    "hash": "e01c59388fa49101",
-    "changedOn": "2026-11-25"
+    "hash": "eefc11a9dfe5ea98",
+    "changedOn": "2026-12-04"
   },
   "https://iss.ku.edu/f-1-cpt-curricular-practical-training": {
     "hash": "298b6bdc895c8454",
@@ -196,8 +196,8 @@
     "changedOn": "2026-12-03"
   },
   "https://iss.washington.edu/update-to-cpt-lawsuit-uw-policies/": {
-    "hash": "7643ef5614a24d2b",
-    "changedOn": "2026-12-03"
+    "hash": "5d6fec284b169c2f",
+    "changedOn": "2026-12-04"
   },
   "https://isso.charlotte.edu/our-population/alerts/": {
     "hash": "65fbaa9d41f61aef",
@@ -248,8 +248,8 @@
     "changedOn": "2026-11-16"
   },
   "https://offices.depaul.edu/global-engagement/student-resources/student-services/Pages/employment.aspx": {
-    "hash": "c70ee622dbb5f0ef",
-    "changedOn": "2026-12-03"
+    "hash": "d4f3d811f0cb68ac",
+    "changedOn": "2026-12-04"
   },
   "https://oia.osu.edu/international-students/employment/curricular-practical-training": {
     "hash": "f76eafb8982681ee",
@@ -280,8 +280,8 @@
     "changedOn": "2026-11-24"
   },
   "https://oiss.washu.edu/curricular-practical-training/": {
-    "hash": "cf0e294298bf0dfc",
-    "changedOn": "2026-12-02"
+    "hash": "1e75b72e0406bbde",
+    "changedOn": "2026-12-04"
   },
   "https://oiss.yale.edu/immigration/immigration-changes/immigration-faqs-for-international-students-and-": {
     "hash": "a16ce3bf093372a1",
@@ -299,9 +299,29 @@
     "hash": "8676b050aeec1d79",
     "changedOn": "2026-11-16"
   },
+  "https://storage.courtlistener.com/recap/gov.uscourts.ca1.54417/gov.uscourts.ca1.54417.108542198.0.pdf": {
+    "hash": "5c893379ea2a54e9",
+    "changedOn": "2026-12-04"
+  },
+  "https://storage.courtlistener.com/recap/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0.33.0.pdf": {
+    "hash": "6b5f7bb4fd8c6faf",
+    "changedOn": "2026-12-04"
+  },
+  "https://storage.courtlistener.com/recap/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0/gov.uscourts.ca9.46c3aba8-db6e-4a39-b672-7ef72c3706d0.34.0.pdf": {
+    "hash": "c2efef19a7f3bb27",
+    "changedOn": "2026-12-04"
+  },
   "https://storage.courtlistener.com/recap/gov.uscourts.cand.457426/gov.uscourts.cand.457426.138.0.pdf": {
     "hash": "424f5ae7a5b48d8d",
     "changedOn": "2026-11-16"
+  },
+  "https://storage.courtlistener.com/recap/gov.uscourts.cand.457426/gov.uscourts.cand.457426.147.0.pdf": {
+    "hash": "1114ec35aacc7cb5",
+    "changedOn": "2026-12-04"
+  },
+  "https://storage.courtlistener.com/recap/gov.uscourts.cand.457426/gov.uscourts.cand.457426.148.0.pdf": {
+    "hash": "5744372460ff4d66",
+    "changedOn": "2026-12-04"
   },
   "https://storage.courtlistener.com/recap/gov.uscourts.mad.305059/gov.uscourts.mad.305059.46.1.pdf": {
     "hash": "540d17c533f5b5f1",
@@ -448,8 +468,8 @@
     "changedOn": "2026-11-16"
   },
   "https://www.fragomen.com/insights/united-states-dhs-proposal-to-eliminate-60-day-nonimmigrant-grace-period-clears-federal-review.html": {
-    "hash": "48ea6d875ec62d51",
-    "changedOn": "2026-12-03"
+    "hash": "024539e1ddeed713",
+    "changedOn": "2026-12-04"
   },
   "https://www.govinfo.gov/app/details/BILLS-119hjres215ih": {
     "hash": "d6b5a30f00a0c84f",
@@ -516,8 +536,8 @@
     "changedOn": "2026-11-21"
   },
   "https://www.iit.edu/global-services/student-employment/curricular-practical-training-cpt": {
-    "hash": "abb13054f3898d5a",
-    "changedOn": "2026-12-03"
+    "hash": "6042c89d5cd7ecb2",
+    "changedOn": "2026-12-04"
   },
   "https://www.international.txst.edu/current-f1-students/work-authorization/cpt.html": {
     "hash": "b4e19b76b718926e",
@@ -580,8 +600,8 @@
     "changedOn": "2026-11-16"
   },
   "https://www.purdue.edu/gpp/iss/student/f1/employment/cpt.html": {
-    "hash": "0dae15fbf5ce4633",
-    "changedOn": "2026-12-03"
+    "hash": "a6d99337820b4fb1",
+    "changedOn": "2026-12-04"
   },
   "https://www.qc.cuny.edu/academics/iss/iss-virtual-office-assistant/cpt/": {
     "hash": "effdf11cfe0cfac2",
@@ -780,8 +800,8 @@
     "changedOn": "2026-11-18"
   },
   "https://www.wm.edu/offices/revescenter/issp/visasandimmigration/f1student/employment/cpt/": {
-    "hash": "bbd07fe09d1fabb5",
-    "changedOn": "2026-12-03"
+    "hash": "44efe5bc9f140c3a",
+    "changedOn": "2026-12-04"
   },
   "regulations:ICEB-2026-0100-0001": {
     "hash": "3d38e26c7b39181c",

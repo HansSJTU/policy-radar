@@ -29,6 +29,24 @@ export type BriefingItem = {
 // Newest first. Add new entries at the top.
 export const briefingEntries: BriefingEntry[] = [
   {
+    "id": "h1b-entry-fee-district-hearing-may27",
+    "date": "2027-05-27",
+    "policyId": "h1b-fee",
+    "timing": "upcoming",
+    "availableOn": "2026-12-04",
+    "zh": "加州地区法院听取双方直接判决请求和原告集体诉讼认证申请，下午 2 点（太平洋时间）。",
+    "en": "California district court hearing on the parties’ requests for a decision on the written record and plaintiffs’ request to proceed as a class, at 2 p.m. Pacific."
+  },
+  {
+    "id": "h1b-entry-fee-district-plaintiffs-motions-january27",
+    "date": "2027-01-27",
+    "policyId": "h1b-fee",
+    "timing": "upcoming",
+    "availableOn": "2026-12-04",
+    "zh": "加州入境费案：原告请求直接判决及申请集体诉讼认证的截止日。",
+    "en": "California entry-fee case: plaintiffs’ motions for a decision on the written record and class certification are due."
+  },
+  {
     "id": "h1b-entry-fee-first-circuit-argument",
     "date": "2027-01-07",
     "zh": "麻省入境费案：第一巡回法院上午 9:30（美东）在波士顿听取上诉辩论。",
@@ -72,6 +90,15 @@ export const briefingEntries: BriefingEntry[] = [
     "availableOn": "2026-12-01",
     "zh": "10 万美元入境费案：地区法院会议记录排定双方提交拟议书面审理时间表的截止日。",
     "en": "$100,000 entry fee case: deadline set in the district court’s minutes for the parties’ proposed briefing schedule."
+  },
+  {
+    "id": "h1b-entry-fee-district-order-december2",
+    "date": "2026-12-02",
+    "policyId": "h1b-fee",
+    "timing": "recent",
+    "availableOn": "2026-12-04",
+    "zh": "加州地区法院批准双方提出的书面提交日期，将听证定在 2027 年 5 月 27 日。届时法官将听取双方请求直接判决及原告申请集体诉讼认证的意见。",
+    "en": "The California district court adopted the parties’ briefing dates and set a hearing for May 27, 2027. The judge will hear the parties’ requests for a decision on the written record and the plaintiffs’ request to proceed as a class."
   },
   {
     "id": "h1b-entry-fee-parties-proposed-schedule",

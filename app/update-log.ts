@@ -23,6 +23,123 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-04",
+    "changes": [
+      {
+        "id": "h1b-entry-fee-district-hearing-order-december4",
+        "category": "#02 H-1B 附加费",
+        "title": "加州入境费案听证定于 2027 年 5 月 27 日",
+        "summary": "加州地区法院批准双方提出的书面提交日期，将听证定在 2027 年 5 月 27 日。届时法官将听取双方请求直接判决及原告申请集体诉讼认证的意见。",
+        "before": "双方提议于 2027 年 5 月 20 日听证。",
+        "after": "法院 12·02 采纳书面提交日期，原告 2027 年 1 月 27 日先交申请。听证定于 5 月 27 日下午 2 点（太平洋时间）。",
+        "sources": [
+          {
+            "label": "加州地区法院 · 12·02 排期命令（第 148 项）",
+            "href": "https://storage.courtlistener.com/recap/gov.uscourts.cand.457426/gov.uscourts.cand.457426.148.0.pdf"
+          }
+        ]
+      },
+      {
+        "id": "depaul-university-cpt-december-4",
+        "category": "#05 CPT 学校追踪",
+        "title": "DePaul 将符合条件的选修课纳入 CPT",
+        "summary": "12 月：计入毕业要求的选修实习可申请 CPT",
+        "before": "培训须为项目的必修学分环节。",
+        "after": "选修实习课的学分计入毕业要求，且实践与主修直接相关、属于既定课程时，可提交申请。",
+        "sources": [
+          {
+            "label": "DePaul University · CPT 流程",
+            "href": "https://offices.depaul.edu/global-engagement/student-resources/student-services/Pages/employment.aspx"
+          }
+        ]
+      },
+      {
+        "id": "illinois-institute-of-technology-cpt-december-4",
+        "category": "#05 CPT 学校追踪",
+        "title": "Illinois Tech 恢复按暂停前的标准审核 CPT",
+        "summary": "12·04：恢复按 8 月暂停前的标准受理 CPT",
+        "before": "暂停无需所有学生完成实践的项目的 CPT。",
+        "after": "12·04 恢复按原标准处理，春季申请先走职业服务流程，再提交给 OGS。",
+        "sources": [
+          {
+            "label": "Illinois Institute of Technology (Illinois Tech) · CPT 流程",
+            "href": "https://www.iit.edu/global-services/student-employment/curricular-practical-training-cpt"
+          }
+        ]
+      },
+      {
+        "id": "mit-cpt-december-4",
+        "category": "#05 CPT 学校追踪",
+        "title": "MIT 将于 12·05 恢复原 CPT 资格标准",
+        "summary": "12·05：恢复 8·24 前的 CPT 资格标准",
+        "before": "暂停处理新的非毕业必需实践申请。",
+        "after": "12·05 恢复 8·24 前的标准，符合教师评估、课程和学分条件的实习可申请。",
+        "sources": [
+          {
+            "label": "Massachusetts Institute of Technology (MIT) · CPT 流程",
+            "href": "https://iso.mit.edu/employment/f-1-curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "purdue-university-iss-cpt-december-4",
+        "category": "#05 CPT 学校追踪",
+        "title": "Purdue ISS 明确暑期为最后一学期时的要求",
+        "summary": "符合条件的选修课可申请 CPT，须签合作协议",
+        "before": "本科生暑期只须注册 CPT 课程。",
+        "after": "通常只须注册 CPT 课程。暑期是最后一学期时，只有项目规定所有学生都必须完成该实践才能申请。",
+        "sources": [
+          {
+            "label": "Purdue University (ISS) · CPT 流程",
+            "href": "https://www.purdue.edu/gpp/iss/student/f1/employment/cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "washington-university-in-st-louis-cpt-december-4",
+        "category": "#05 CPT 学校追踪",
+        "title": "WashU 补充医学院 CPT 路径",
+        "summary": "符合条件的课程或毕业必需实践可申请 CPT",
+        "before": "校方公布符合条件的课程和毕业必需实践两类申请依据。",
+        "after": "MD 和医学科学家培养项目学生须修读 M8 1535 Explore 或参加 Medical Scholars Program。修课期间须为兼职，医学科学家培养项目另需事先取得书面批准。",
+        "sources": [
+          {
+            "label": "Washington University in St. Louis (WashU) · CPT 流程",
+            "href": "https://oiss.washu.edu/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "stanford-university-cpt-december-4",
+        "category": "#05 CPT 学校追踪",
+        "title": "Stanford 公布冬季 CPT 日期和非必修实习条件",
+        "summary": "校方申请页列出非学位必修实习的 CPT 条件",
+        "before": "校方准备冬季流程。",
+        "after": "申请页列明非必修实习的学分课程条件和 12·12 至次年 3·28 的冬季授权日期范围。",
+        "sources": [
+          {
+            "label": "Stanford University · CPT 流程",
+            "href": "https://bechtel.stanford.edu/students/current-students/employment/f-1-student-employment/curricular-practical-training-cpt"
+          }
+        ]
+      },
+      {
+        "id": "university-of-arizona-cpt-december-4",
+        "category": "#05 CPT 学校追踪",
+        "title": "Arizona 公布 CPT 条件和 MyGlobal 表单",
+        "summary": "CPT 资格和 MyGlobal 申请表已公布",
+        "before": "11·25 公告称更新后的申请要求和表单将在 12·05 前发布。",
+        "after": "办理页已列明校方审核条件并链接 MyGlobal CPT 申请表。",
+        "sources": [
+          {
+            "label": "University of Arizona · CPT 流程",
+            "href": "https://international.arizona.edu/international-students/cpt"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "changes": [
       {
@@ -3339,6 +3456,123 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-04",
+    "changes": [
+      {
+        "id": "h1b-entry-fee-district-hearing-order-december4",
+        "category": "#02 H-1B surcharge",
+        "title": "California entry-fee case hearing set for May 27",
+        "summary": "The California district court adopted the parties’ briefing dates and set a hearing for May 27, 2027. The judge will hear the parties’ requests for a decision on the written record and the plaintiffs’ request to proceed as a class.",
+        "before": "Both sides proposed a May 20, 2027 hearing.",
+        "after": "The December 2 order adopts written filing dates, with plaintiffs’ initial motions due January 27. The hearing is set for May 27 at 2 p.m. Pacific.",
+        "sources": [
+          {
+            "label": "California district court · December 2 scheduling order (entry 148)",
+            "href": "https://storage.courtlistener.com/recap/gov.uscourts.cand.457426/gov.uscourts.cand.457426.148.0.pdf"
+          }
+        ]
+      },
+      {
+        "id": "depaul-university-cpt-december-4",
+        "category": "#05 CPT school tracker",
+        "title": "DePaul adds qualifying electives to its CPT criteria",
+        "summary": "December: qualifying electives that count toward graduation can support CPT",
+        "before": "Training had to be a required, credit-bearing part of the program.",
+        "after": "Elective internships can qualify when they carry credit toward graduation, relate directly to the major and form part of the curriculum.",
+        "sources": [
+          {
+            "label": "DePaul University · CPT procedures",
+            "href": "https://offices.depaul.edu/global-engagement/student-resources/student-services/Pages/employment.aspx"
+          }
+        ]
+      },
+      {
+        "id": "illinois-institute-of-technology-cpt-december-4",
+        "category": "#05 CPT school tracker",
+        "title": "Illinois Tech resumes CPT review under pre-pause criteria",
+        "summary": "December 4: Illinois Tech resumes processing under its pre-pause CPT criteria",
+        "before": "CPT was paused for programs without a mandatory practical-training requirement.",
+        "after": "Processing resumed under the prior criteria on December 4. Spring applicants complete their career-office steps before applying to OGS.",
+        "sources": [
+          {
+            "label": "Illinois Institute of Technology (Illinois Tech) · CPT procedures",
+            "href": "https://www.iit.edu/global-services/student-employment/curricular-practical-training-cpt"
+          }
+        ]
+      },
+      {
+        "id": "mit-cpt-december-4",
+        "category": "#05 CPT school tracker",
+        "title": "MIT to restore its prior CPT eligibility policy December 5",
+        "summary": "December 5: MIT returns to its pre-August 24 CPT eligibility policy",
+        "before": "New training that was not required for completion of the degree was paused.",
+        "after": "The pre-August 24 criteria return December 5. Internships can qualify under the faculty review, course and credit requirements.",
+        "sources": [
+          {
+            "label": "Massachusetts Institute of Technology (MIT) · CPT procedures",
+            "href": "https://iso.mit.edu/employment/f-1-curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "purdue-university-iss-cpt-december-4",
+        "category": "#05 CPT school tracker",
+        "title": "Purdue ISS clarifies summer enrollment in the final term",
+        "summary": "Qualifying elective coursework can support CPT, with a signed agreement",
+        "before": "Summer instructions said undergraduates only needed to enroll in the CPT course.",
+        "after": "The CPT course alone normally suffices for summer enrollment. In their final term, undergraduates can apply only for training required for every student in their program to graduate.",
+        "sources": [
+          {
+            "label": "Purdue University (ISS) · CPT procedures",
+            "href": "https://www.purdue.edu/gpp/iss/student/f1/employment/cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "washington-university-in-st-louis-cpt-december-4",
+        "category": "#05 CPT school tracker",
+        "title": "WashU adds Medical School CPT pathways",
+        "summary": "Eligible courses and graduation-required training can support CPT",
+        "before": "The university listed eligible courses and graduation-required training as bases for applying.",
+        "after": "MD and Medical Scientist Training Program students must enroll in M8 1535 Explore or the Medical Scholars Program. Training is part-time while taking courses, and Medical Scientist Training Program students need prior written approval.",
+        "sources": [
+          {
+            "label": "Washington University in St. Louis (WashU) · CPT procedures",
+            "href": "https://oiss.washu.edu/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "stanford-university-cpt-december-4",
+        "category": "#05 CPT school tracker",
+        "title": "Stanford posts winter CPT dates and conditions for non-required internships",
+        "summary": "Stanford posts CPT criteria for training that is not required for the degree",
+        "before": "Bechtel was preparing its winter process.",
+        "after": "The application page lists the course conditions for non-required internships and a winter authorization window of December 12 through March 28.",
+        "sources": [
+          {
+            "label": "Stanford University · CPT procedures",
+            "href": "https://bechtel.stanford.edu/students/current-students/employment/f-1-student-employment/curricular-practical-training-cpt"
+          }
+        ]
+      },
+      {
+        "id": "university-of-arizona-cpt-december-4",
+        "category": "#05 CPT school tracker",
+        "title": "Arizona publishes CPT requirements and the MyGlobal form",
+        "summary": "Arizona publishes CPT criteria and the MyGlobal application",
+        "before": "The November 25 announcement said updated requirements and forms would be available by December 5.",
+        "after": "The application page now lists the eligibility criteria and links to the MyGlobal CPT form.",
+        "sources": [
+          {
+            "label": "University of Arizona · CPT procedures",
+            "href": "https://international.arizona.edu/international-students/cpt"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-03",
     "changes": [
