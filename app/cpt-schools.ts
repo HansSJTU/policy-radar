@@ -52,7 +52,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
       "state": "November 17: CPT review and processing resume under pre-August guidelines",
       "detail": "After university counsel reviewed the court order, ISSO resumed reviewing and processing CPT applications under the guidelines in place before August. Students should confirm eligibility with their academic adviser and submit the required paperwork."
     },
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "screenshots": []
   },
   {
@@ -68,7 +68,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
       "state": "November 20: pre-August CPT applications continue with a curriculum link",
       "detail": "The November 20 university update allows students to apply under the guidelines in place before August 12. Training must relate directly to the major and curriculum, with enrollment in an internship course or equivalent for academic credit. Obtain approval from academic and international student advisers and the CPT I-20 before work. Fall and spring CPT is part-time only, with CPT and on-campus work capped at 20 combined hours weekly; full-time CPT is available only in summer."
     },
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "screenshots": []
   },
   {
@@ -84,7 +84,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
       "state": "Required and elective CPT processing resumed November 23",
       "detail": "The November 23 ISSS update confirms that processing of required and elective CPT has resumed, with changes to the application process. Complete the ISSS online CPT workshop before applying and obtain a CPT-authorized I-20 before work."
     },
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "screenshots": []
   },
   {
@@ -100,7 +100,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
       "state": "Pre-August CPT procedures resume for degree-required or qualifying credit-bearing training",
       "detail": "After the November 17 order, OIS is restoring pre-August CPT procedures. Training may qualify when required for the degree or when it earns credit toward a specific degree requirement documented by the program. Fall and spring usually require part-time CPT; summer permits full-time CPT, with final-term and program conditions. Complete the CPT tutorial, confirm academic eligibility and apply in My OIS. Allow two weeks and obtain the CPT I-20 before work."
     },
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "screenshots": []
   },
   {
@@ -116,12 +116,12 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
       "state": "November 18: court order under review; further instructions by email",
       "detail": "Cranwell International Center is reviewing the pause of the August guidance with university leadership and will update students by email. CPT must relate to the major and curriculum, with enrollment in the relevant course during training. Follow the school’s forthcoming application instructions."
     },
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "screenshots": []
   },
   {
     "id": "cornell-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Cornell University",
     "href": "https://international.globallearning.cornell.edu/alerts/cpt-applications-reopening-november-20",
     "tone": "continue",
@@ -137,7 +137,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-colorado-colorado-springs",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Colorado Colorado Springs (UCCS)",
     "href": "https://international.uccs.edu/international-students-and-scholars/important-immigration-updates",
     "tone": "tighten",
@@ -153,7 +153,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "cooper-union",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "The Cooper Union",
     "href": "https://cooper.edu/admissions/international/Changes-to-CPT-policy",
     "tone": "pause",
@@ -169,7 +169,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "ohio-state-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "The Ohio State University (OSU)",
     "href": "https://oia.osu.edu/international-students/employment/curricular-practical-training",
     "tone": "continue",
@@ -185,7 +185,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-denver",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Denver",
     "href": "https://internationalization.du.edu/isss/resources/immigration-updates",
     "tone": "continue",
@@ -201,7 +201,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "ucla-extension",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "UCLA Extension",
     "href": "https://www.uclaextension.edu/international-students",
     "tone": "pause",
@@ -217,7 +217,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "unc-charlotte",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of North Carolina at Charlotte (UNC Charlotte)",
     "href": "https://isso.charlotte.edu/our-population/alerts/",
     "tone": "continue",
@@ -233,7 +233,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "brown-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Brown University",
     "href": "https://isss.brown.edu/international-students/currently-brown/f-1-students/employment/cpt",
     "tone": "pause",
@@ -249,7 +249,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "colorado-state-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Colorado State University (CSU)",
     "href": "https://international.colostate.edu/international-student-updates-immigration-visa-travel-information/",
     "tone": "tighten",
@@ -265,7 +265,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "portland-community-college",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Portland Community College (PCC)",
     "href": "https://www.pcc.edu/international-students/student-resources/",
     "tone": "tighten",
@@ -281,7 +281,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "depaul-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "DePaul University",
     "href": "https://offices.depaul.edu/global-engagement/student-resources/student-services/Pages/employment.aspx",
     "tone": "continue",
@@ -297,7 +297,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "case-western-reserve-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Case Western Reserve University (CWRU)",
     "href": "https://case.edu/visa/international-students/international-student-employment/f-1-student-employment-and-training",
     "tone": "pause",
@@ -313,7 +313,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-nebraska-omaha",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Nebraska at Omaha (UNO)",
     "href": "https://web.unomaha.edu/curricular-practical-training-cpt-information",
     "tone": "tighten",
@@ -329,7 +329,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "illinois-institute-of-technology",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Illinois Institute of Technology (Illinois Tech)",
     "href": "https://www.iit.edu/global-services/student-employment/curricular-practical-training-cpt",
     "tone": "continue",
@@ -345,7 +345,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-arizona",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Arizona",
     "href": "https://international.arizona.edu/international-students/cpt",
     "tone": "continue",
@@ -361,7 +361,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-connecticut",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Connecticut (UConn)",
     "href": "https://international.global.uconn.edu/2026/08/30/immigration-changes-regarding-internships/",
     "tone": "tighten",
@@ -377,7 +377,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "queens-college-cuny",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Queens College (CUNY)",
     "href": "https://www.qc.cuny.edu/academics/iss/iss-virtual-office-assistant/cpt/",
     "tone": "pause",
@@ -393,7 +393,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "bowling-green-state-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Bowling Green State University (BGSU)",
     "href": "https://www.bgsu.edu/international-programs-and-partnerships/immigration-updates-f-1-j-1-students",
     "tone": "continue",
@@ -409,7 +409,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-wyoming",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Wyoming",
     "href": "https://www.uwyo.edu/uwgrad/newsletter/isa-immigration-support-fall2026.html",
     "tone": "tighten",
@@ -425,7 +425,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-oklahoma",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Oklahoma",
     "href": "https://www.ou.edu/globalengagement/iss/curricular-practical-training",
     "tone": "pause",
@@ -441,7 +441,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "yale-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Yale University",
     "href": "https://oiss.yale.edu/immigration/immigration-changes/immigration-faqs-for-international-students-and-",
     "tone": "tighten",
@@ -457,7 +457,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-virginia",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Virginia (UVA)",
     "href": "https://issp.virginia.edu/cpt-update",
     "tone": "continue",
@@ -473,7 +473,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-illinois-chicago",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Illinois Chicago (UIC)",
     "href": "https://ois.uic.edu/news-stories/update-on-f-1-curricular-practical-training/",
     "tone": "continue",
@@ -489,7 +489,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'carnegie-mellon-university',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'Carnegie Mellon University (CMU)',
     href: 'https://www.cmu.edu/oie/news-and-events/2026-2027/october/cpt-lawsuit.html',
     tone: 'tighten',
@@ -505,7 +505,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'pacific-lutheran-university',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'Pacific Lutheran University',
     href: 'https://www.plu.edu/iss/announcements/',
     tone: 'continue',
@@ -521,7 +521,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "indiana-university-iu-global",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Indiana University (IU Global)",
     "href": "https://www.oid.iu.edu/resources/visa-immigration-updates.html",
     "tone": "pause",
@@ -537,7 +537,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "rutgers-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Rutgers University (Rutgers Global)",
     "href": "https://global.rutgers.edu/all-alerts",
     "tone": "tighten",
@@ -553,7 +553,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-central-florida",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Central Florida",
     "href": "https://global.ucf.edu/immigrationupdates/",
     "tone": "continue",
@@ -569,7 +569,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'texas-state-university',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'Texas State University',
     href: 'https://www.international.txst.edu/current-f1-students/work-authorization/cpt.html',
     tone: 'tighten',
@@ -587,7 +587,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'vanderbilt-university',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'Vanderbilt University',
     href: 'https://www.vanderbilt.edu/isss/2026/09/15/updates-to-curricular-practical-training-eligibility/',
     tone: 'tighten',
@@ -606,7 +606,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'stony-brook-university',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'Stony Brook University',
     href: 'https://www.stonybrook.edu/visa/resources/news-and-events/immigration-policy-updates/cpt-new-guidance.html',
     tone: 'tighten',
@@ -625,7 +625,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'kennesaw-state-university',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'Kennesaw State University',
     href: 'https://campus.kennesaw.edu/current-students/academics/global-education/international-student-scholar-services/f-1/curricular-practical-training.php',
     tone: 'tighten',
@@ -644,7 +644,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'university-of-toledo',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'University of Toledo',
     href: 'https://www.utoledo.edu/cisp/international/immigration-update/',
     tone: 'tighten',
@@ -663,7 +663,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "william-and-mary",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "William & Mary",
     "href": "https://www.wm.edu/offices/revescenter/issp/visasandimmigration/f1student/employment/cpt/",
     "tone": "continue",
@@ -679,7 +679,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'university-of-rochester',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'University of Rochester',
     href: 'https://www.rochester.edu/provost/important-update-for-international-students-on-cpt/',
     tone: 'pause',
@@ -698,7 +698,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "purdue-university-iss",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Purdue University (ISS)",
     "href": "https://www.purdue.edu/gpp/iss/student/f1/employment/cpt.html",
     "tone": "continue",
@@ -720,7 +720,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'bryn-mawr-college',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'Bryn Mawr College',
     href: 'https://www.brynmawr.edu/inside/offices-services/impact-center/international-advising/issa-announcements',
     tone: 'pause',
@@ -738,7 +738,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-at-buffalo",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University at Buffalo",
     "href": "https://www.buffalo.edu/international-student-services/immigration-visa/f-1-student/curricular-practical-training--cpt-.html",
     "tone": "continue",
@@ -754,7 +754,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-michigan-dearborn",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Michigan–Dearborn",
     "href": "https://umdearborn.edu/office-international-affairs/important-updates",
     "tone": "pause",
@@ -770,7 +770,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "uc-berkeley",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "UC Berkeley",
     "href": "https://internationaloffice.berkeley.edu/students/employment/cpt",
     "tone": "continue",
@@ -786,7 +786,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'uc-davis',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'UC Davis',
     href: 'https://siss.ucdavis.edu/news/federal-government-updates-international-students-and-scholars',
     tone: 'continue',
@@ -803,7 +803,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'boston-university',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'Boston University',
     href: 'https://www.bu.edu/isso/2026/11/17/judge-issues-preliminary-injunction-in-lawsuit-challenging-sevp-cpt-guidance/',
     tone: 'pause',
@@ -820,7 +820,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "uiuc",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Illinois Urbana-Champaign (UIUC)",
     "href": "https://blogs.illinois.edu/view/8569/687632551",
     "tone": "continue",
@@ -842,7 +842,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "texas-a-m",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Texas A&M",
     "href": "https://global.tamu.edu/isss/employment-internships/curricular-practical-training.html",
     "tone": "continue",
@@ -858,26 +858,23 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'ut-dallas',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'UT Dallas',
-    href: 'https://isso.utdallas.edu/2026/09/17/update-on-cpt-policy-sevp-broadcast/',
-    tone: 'tighten',
-    zh: {
-      state: '9·17 起只批学位目录要求的实习课',
-      detail:
-        'ISSO 9·17 通知说，和学校法律顾问确认后，整体 CPT 政策不变，但按 SEVP 的澄清收紧了一点：只有学位目录写明要修实习课的学生才能批 CPT，没有这项要求的不能批，也没有个案例外。需要在校外完成论文研究的研究生，可以申请 Academic CPT。',
+    href: 'https://isso.utdallas.edu/2026/11/17/federal-cpt-policy-change-blocked-by-courts/',
+    tone: "continue",
+    "zh": {
+      "state": "恢复按 8 月前的标准审核，实习学分须计入学业进度",
+      "detail": "UT Dallas ISSO 恢复按 8 月前的标准审核 CPT。学生须符合 F-1 和院系条件，所在项目须有可选的实习课程，学分须计入学业进度。先由所在学院的职业服务中心和院系审核实习并办理选课，再由 ISSO 审核 CPT。曾按 8 月指引被拒、仍有有效实习邀请的学生，可通过 Orion 向职业服务中心重新提交。"
     },
-    en: {
-      state:
-        'From September 17, only internship courses the catalog requires',
-      detail:
-        'ISSO said on September 17 that, after checking with university counsel, its overall CPT policy is unchanged except for one tightening under the SEVP clarification: only students whose degree catalog requires an internship course can get CPT, with no case-by-case exceptions. Graduate students who must do thesis or dissertation research off campus can use Academic CPT.',
+    "en": {
+      "state": "Pre-August CPT review resumes when internship credits count toward the degree",
+      "detail": "UT Dallas ISSO has resumed CPT review under its pre-August criteria. Students must meet the F-1 and academic requirements, have an internship course available in their program, and earn credit that counts toward degree progress. Start with your career center and academic department for internship and course approval. ISSO then reviews the CPT request. Students denied under the August guidance who still have an active offer can resubmit through their career center in Orion."
     },
     screenshots: [],
   },
   {
     "id": "university-of-michigan",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Michigan",
     "href": "https://internationalcenter.umich.edu/about/news/federal-court-temporarily-blocks-sevp-guidance-curricular-practical-training-cpt",
     "tone": "tighten",
@@ -899,7 +896,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "northwestern-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Northwestern University",
     "href": "https://www.northwestern.edu/international/international-students/student-employment/f-1-practical-training/curricular-practical-training/",
     "tone": "continue",
@@ -921,7 +918,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "columbia-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Columbia University",
     "href": "https://immigration.columbia.edu/news/important-updates-cpt-opt-duration-status",
     "tone": "continue",
@@ -943,7 +940,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'harvard-university',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'Harvard University',
     href: 'https://www.hio.harvard.edu/employment-training/curricular-practical-training',
     tone: 'tighten',
@@ -961,7 +958,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-washington",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Washington (UW)",
     "href": "https://iss.washington.edu/update-to-cpt-lawsuit-uw-policies/",
     "tone": "continue",
@@ -977,7 +974,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'university-of-maryland-college-park',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'University of Maryland, College Park',
     href: 'https://marylandglobal.umd.edu/global-learning-all/international-students-scholars/employment-taxes/employment-f-1-international-students/curricular-practical-training-cpt',
     tone: 'pause',
@@ -996,7 +993,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "trine-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Trine University",
     "href": "https://www.trine.edu/international/hybrid/experiential-learning/cpt-information.aspx",
     "tone": "tighten",
@@ -1012,17 +1009,17 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "mit",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Massachusetts Institute of Technology (MIT)",
     "href": "https://iso.mit.edu/employment/f-1-curricular-practical-training/",
     "tone": "continue",
     "zh": {
       "state": "12·05：恢复 8·24 前的 CPT 资格标准",
-      "detail": "MIT ISO 将于 12·05 恢复 8·24 前的标准。除项目所有学生都必须完成的实践外，由 MIT 教师评估、学分计入毕业要求的实习也可按校方标准申请。学生须在 CPT 当期注册并完成相关课程，实践须与学位专业直接相关。"
+      "detail": "MIT ISO 自 12·05 起恢复 8·24 前的标准。除项目所有学生都必须完成的实践外，由 MIT 教师评估、学分计入毕业要求的实习也可按校方标准申请。学生须在 CPT 当期注册并完成相关课程，实践须与学位专业直接相关。"
     },
     "en": {
       "state": "December 5: MIT returns to its pre-August 24 CPT eligibility policy",
-      "detail": "MIT ISO will return to its pre-August 24 criteria on December 5. In addition to training required for all students in a program, internships evaluated by an MIT professor can qualify when the units count toward graduation under the university’s rules. Enroll in and complete the relevant course in the CPT term. The training must directly relate to the degree field."
+      "detail": "MIT ISO returned to its pre-August 24 criteria on December 5. In addition to training required for all students in a program, internships evaluated by an MIT professor can qualify when the units count toward graduation under the university’s rules. Enroll in and complete the relevant course in the CPT term. The training must directly relate to the degree field."
     },
     "screenshots": [
       {
@@ -1034,7 +1031,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'ucsb',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'UC Santa Barbara (UCSB)',
     href: 'https://oiss.ucsb.edu/curricular-practical-training',
     tone: 'tighten',
@@ -1055,7 +1052,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'new-york-university-tandon-mathematics',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'New York University (Tandon Mathematics)',
     href: 'https://math.nyu.edu/dynamic/sites/tandon/internships/',
     tone: "tighten",
@@ -1074,7 +1071,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'university-of-southern-california',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'University of Southern California',
     href: 'https://ois.usc.edu/important-update-regarding-curricular-practical-training/',
     tone: 'tighten',
@@ -1092,7 +1089,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-alabama",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Alabama",
     "href": "https://international.ua.edu/news/curricular-practical-training-cpt-changes-effective-immediately/",
     "tone": "continue",
@@ -1108,7 +1105,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'uc-irvine',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'UC Irvine (UCI)',
     href: 'https://ic.uci.edu/welcome-students/students-current-students/students-current-employment-information/curricular-practical-training/',
     tone: 'tighten',
@@ -1128,7 +1125,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'university-of-utah',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'University of Utah',
     href: 'https://isss.utah.edu/news/posts/2026/federal-court-temporarily-blocks-guidance-on-cpt.php',
     tone: 'continue',
@@ -1147,7 +1144,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-delaware",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Delaware",
     "href": "https://www.udel.edu/academics/global/isss/announcements/",
     "tone": "continue",
@@ -1163,23 +1160,23 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "uc-san-diego",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "UC San Diego",
     "href": "https://iseo.ucsd.edu/student-services/working-in-us/f1-cpt.html",
-    "tone": "tighten",
+    "tone": "continue",
     "zh": {
-      "state": "官网列出合格专业的 CPT 申请流程",
-      "detail": "ISEO 现行页面已撤下此前 iServices 全部请求暂停的通知，并列出经校内核实的 CPT 项目与申请步骤：实践须为该项目所有学生毕业所必需，学生须有相关职位和课程或合作教育安排，经院系和 ISEO 审核、取得注明 CPT 的 I-20 后才能开工。已列项目包括本科生物工程、电影艺术、环境系统、全球健康、城市规划，以及生物工程硕士；未列项目可请院系申请资格审查。页面还说明了研究生夏季合作教育路径。 ISEO 另公告正与法律顾问、UCOP 和其他学校讨论法院暂缓后的安排，将公布进一步说明。"
+      "state": "12·14 起恢复 CPT 申请，须提交合作教育协议",
+      "detail": "ISEO 将于 12 月 14 日重新开放 iServices 的 CPT 申请。学生须有与主修直接相关的职位，并提交合作教育协议。通常须在工作当季修读计学分的 CPT 课程；暑期参加 CPT 且秋季继续就读的研究生可免修该课。院系批准后，ISEO 通常需要 10 个工作日。学校 12 月 23 日至 1 月 1 日关闭。拿到注明 CPT 授权的 I-20 后，按获准日期开始工作。"
     },
     "en": {
-      "state": "Site lists how qualifying programs apply for CPT",
-      "detail": "ISEO has taken down its earlier pause of all iServices CPT requests and now lists verified programs and application steps. Training must be required for every student in the program; students need a related job and a course or cooperative-education arrangement, then department and ISEO review and a CPT-authorized I-20 before work. Listed programs include undergraduate Bioengineering, Cinematic Arts, Environmental Systems, Global Health and Urban Studies, plus the Bioengineering MEng. Departments can request review for unlisted programs, and a graduate summer cooperative-education route is also described. ISEO also announced consultations with Legal Counsel, UCOP and peer institutions about the court’s stay and will publish further clarification."
+      "state": "CPT requests reopen December 14, with a cooperative education agreement",
+      "detail": "ISEO will reopen CPT requests in iServices on December 14. Students need a job directly related to their major and a cooperative education agreement. Enroll in a credit-bearing CPT course in the quarter of employment. Graduate students on summer CPT who continue enrolling in the fall can skip the course. Allow ISEO 10 business days after department approval. Campus closes December 23 through January 1. Start work on the authorized date after receiving your CPT I-20."
     },
     "screenshots": []
   },
   {
     id: 'university-of-maryland-baltimore-county',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'University of Maryland, Baltimore County',
     href: 'https://isss.umbc.edu/updates/',
     tone: 'tighten',
@@ -1198,7 +1195,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'george-washington-university',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'George Washington University',
     href: 'https://internationalservices.gwu.edu/important-update-federal-court-blocks-sevp-cpt-guidance-clarifications-institutional-cpt-policy',
     tone: 'continue',
@@ -1216,7 +1213,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-colorado-boulder",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Colorado Boulder (CU Boulder)",
     "href": "https://www.colorado.edu/isss/2026/08/20/change-cpt-authorization-policy-faqs",
     "tone": "pause",
@@ -1232,7 +1229,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-wisconsin-milwaukee",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Wisconsin-Milwaukee",
     "href": "https://uwm.edu/cie/services/students/employment/curricular-practical-training/",
     "tone": "continue",
@@ -1248,7 +1245,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-oregon",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Oregon",
     "href": "https://isss.uoregon.edu/curricular-practical-training-cpt",
     "tone": "continue",
@@ -1264,7 +1261,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-kansas",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Kansas",
     "href": "https://iss.ku.edu/f-1-cpt-curricular-practical-training",
     "tone": "continue",
@@ -1280,7 +1277,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'george-mason-university',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'George Mason University (GMU)',
     href: 'https://oips.gmu.edu/current-immigration-information/',
     tone: 'pause',
@@ -1299,7 +1296,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'ucla',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'UCLA',
     href: 'https://internationalcenter.ucla.edu/September8message',
     tone: 'pause',
@@ -1320,7 +1317,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "university-of-pennsylvania",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "University of Pennsylvania (UPenn)",
     "href": "https://global.upenn.edu/isss/news-articles/federal-court-stays-august-2026-cpt-guidance/",
     "tone": "tighten",
@@ -1336,7 +1333,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'northeastern-university-coe-masters',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'Northeastern University (COE Master’s)',
     href: "https://coe.northeastern.edu/academics-experiential-learning/co-op-experiential-learning/co-op/graduate-co-op/masters-co-op/",
     tone: 'tighten',
@@ -1355,7 +1352,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "georgetown-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Georgetown University",
     "href": "https://internationalservices.georgetown.edu/immigration-updates/",
     "tone": "tighten",
@@ -1371,7 +1368,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "james-madison-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "James Madison University",
     "href": "https://www.jmu.edu/global/isss/announcements.shtml",
     "tone": "continue",
@@ -1387,7 +1384,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "boston-college",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Boston College",
     "href": "https://www.bc.edu/content/bc-web/sites/global-engagement/sites/office-of-international-students-and-scholars/maintain/jcr%3Acontent/bottompar/bc_padded_section/par/bc_news_notes.newsItems.html",
     "tone": "pause",
@@ -1403,7 +1400,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'johns-hopkins-university',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'Johns Hopkins University',
     href: 'https://ois.jhu.edu/students/current-f-1-students/f-1-training-and-employment/curricular-practical-training/',
     tone: 'tighten',
@@ -1421,7 +1418,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'washington-state-university',
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     school: 'Washington State University',
     href: 'https://ip.wsu.edu/august-7th-2026-special-immigration-advisory/',
     tone: 'tighten',
@@ -1440,7 +1437,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "adelphi-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Adelphi University",
     "href": "https://www.adelphi.edu/policies/curricular-practical-training-cpt-policy/",
     "tone": "tighten",
@@ -1456,7 +1453,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "north-carolina-state-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "North Carolina State University (NC State)",
     "href": "https://internationalservices.ncsu.edu/curricular-practical-training/",
     "tone": "continue",
@@ -1472,7 +1469,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "western-michigan-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Western Michigan University (WMU)",
     "href": "https://wmich.edu/international/immigration/news",
     "tone": "continue",
@@ -1488,7 +1485,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "georgia-institute-of-technology",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Georgia Institute of Technology (Georgia Tech)",
     "href": "https://isss.oie.gatech.edu/curricular-practical-training-cpt",
     "tone": "continue",
@@ -1504,7 +1501,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "stanford-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Stanford University",
     "href": "https://bechtel.stanford.edu/students/current-students/employment/f-1-student-employment/curricular-practical-training-cpt",
     "tone": "continue",
@@ -1520,7 +1517,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "suffolk-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Suffolk University",
     "href": "https://www.suffolk.edu/global/international-students/isso/immigration-news-announcements",
     "tone": "continue",
@@ -1536,7 +1533,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "bentley-university",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Bentley University",
     "href": "https://www.bentley.edu/offices/center-international-student-scholars/curricular-practical-training",
     "tone": "continue",
@@ -1552,7 +1549,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     "id": "washington-university-in-st-louis",
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "school": "Washington University in St. Louis (WashU)",
     "href": "https://oiss.washu.edu/curricular-practical-training/",
     "tone": "continue",
@@ -1566,6 +1563,22 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
     },
     "screenshots": []
   },
+  {
+    "id": "pace-university",
+    "checkedOn": "2026-12-05",
+    "school": "Pace University",
+    "href": "https://www.pace.edu/iss/immigration-updates",
+    "tone": "continue",
+    "zh": {
+      "state": "计入课程学分的选修实习可申请 CPT",
+      "detail": "Pace 国际学生办公室 11 月 17 日说明，F-1 学生可以用计学分的选修实习申请 CPT。学生须符合两学期的入学要求，实习须与主修直接相关并属于课程的一部分。获得学校授权和更新后的 I-20 后才能开工。"
+    },
+    "en": {
+      "state": "Elective internships for course credit can qualify for CPT",
+      "detail": "Pace’s International Students and Scholars office said on November 17 that a credit-bearing elective internship can qualify for CPT. F-1 students must meet the two-semester enrollment requirement. The internship must directly relate to the major and be part of the curriculum. Obtain school approval and an updated I-20 before starting."
+    },
+    "screenshots": []
+  }
 ];
 
 export const communitySchools: CommunitySchoolRecord[] = [

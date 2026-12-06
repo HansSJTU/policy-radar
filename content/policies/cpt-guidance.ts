@@ -5,7 +5,7 @@ export const cptGuidance: PolicyContent = {
   path: 'CPT',
   tone: 'red',
   effectState: 'not-in-effect',
-  checkedOn: "2026-12-04",
+  checkedOn: "2026-12-05",
   related: ['duration-status', 'opt-fee'],
   schoolLink: true,
   process: {

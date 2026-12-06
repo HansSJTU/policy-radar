@@ -225,6 +225,15 @@ export const briefingEntries: BriefingEntry[] = [
     "en": "Comments close on the proposal to stop deferring to earlier I-129 approvals at extension time, before midnight ET; file on regulations.gov under docket USCIS-2026-0529."
   },
   {
+    "id": "duration-appeal-first-circuit-pause-november13",
+    "date": "2026-11-13",
+    "policyId": "duration-status",
+    "timing": "recent",
+    "availableOn": "2026-12-05",
+    "zh": "第一巡回法院 11 月 13 日暂停审理针对 9 月初步命令的上诉 30 天，并取消原书面提交日期。期满后双方须报告案件进展。",
+    "en": "On November 13, the First Circuit paused the appeal of the September preliminary order for 30 days and canceled the briefing schedule. The parties must file a status report at the end of the pause."
+  },
+  {
     "id": "h1b-entry-fee-expedited-calendar",
     "date": "2026-11-12",
     "zh": "第九巡回法院同意加快审理，将加州入境费案列入 2027 年 3 月排期。",
@@ -288,6 +297,7 @@ export const briefingEntries: BriefingEntry[] = [
   {
     "id": "duration-appeal-opening-november9",
     "date": "2026-11-09",
+    "supersededOn": "2026-11-13",
     "policyId": "duration-status",
     "timing": "upcoming",
     "availableOn": "2026-10-26",

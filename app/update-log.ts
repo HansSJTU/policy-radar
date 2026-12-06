@@ -23,6 +23,75 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-05",
+    "changes": [
+      {
+        "id": "duration-first-circuit-pause-december5",
+        "category": "#03 D/S 固定期限",
+        "title": "第一巡回法院暂停审理 D/S 旧上诉 30 天",
+        "summary": "针对 9 月初步命令的旧上诉暂停。11 月撤销整项规则的判决继续有效。",
+        "before": "政府上诉书和附录原定 11 月 9 日提交。",
+        "after": "第一巡回法院 11 月 13 日暂停审理针对 9 月初步命令的上诉 30 天，并取消原书面提交日期。期满后双方须报告案件进展。",
+        "sources": [
+          {
+            "label": "第一巡回法院 · 26-2112 公开案卷",
+            "href": "https://www.courtlistener.com/docket/74908049/feed/"
+          },
+          {
+            "label": "原告高校联盟 · 旧上诉进展",
+            "href": "https://www.presidentsalliance.org/duration-of-status-litigation/"
+          }
+        ]
+      },
+      {
+        "id": "uc-san-diego-cpt-december5",
+        "category": "#05 CPT 学校追踪",
+        "title": "UC San Diego 12 月 14 日恢复 CPT 申请",
+        "summary": "iServices 将重新开放 CPT 表单。学生须提交合作教育协议，通常还须修读计学分的课程。",
+        "before": "校方列出要求所有学生完成实习的项目，表示将公布法院暂缓后的安排。",
+        "after": "校方定于 12 月 14 日重新开放申请。申请须有与主修相关的职位和合作教育协议。暑期参加 CPT 且秋季继续就读的研究生可免修 CPT 课程。",
+        "sources": [
+          {
+            "label": "UC San Diego ISEO · CPT 申请页",
+            "href": "https://iseo.ucsd.edu/student-services/working-in-us/f1-cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "ut-dallas-cpt-december5",
+        "category": "#05 CPT 学校追踪",
+        "title": "UT Dallas 恢复按 8 月前的标准审理 CPT",
+        "summary": "实习学分计入学业进度即可按校方要求申请。",
+        "before": "只处理学位目录要求的实习课程。",
+        "after": "满足学生身份和院系条件、所在项目有可选实习课程，并且学分计入学业进度的学生可以申请。",
+        "sources": [
+          {
+            "label": "UT Dallas ISSO · 11·17 CPT 说明",
+            "href": "https://isso.utdallas.edu/2026/11/17/federal-cpt-policy-change-blocked-by-courts/"
+          },
+          {
+            "label": "UT Dallas ISSO · 12·02 月报",
+            "href": "https://isso.utdallas.edu/2026/12/02/immigration-news-december-2026/"
+          }
+        ]
+      },
+      {
+        "id": "pace-university-cpt-added",
+        "category": "#05 CPT 学校追踪",
+        "title": "新增 Pace University 的 CPT 记录",
+        "summary": "计学分的选修实习可申请 CPT。",
+        "before": "93 条记录：89 条校方网页、4 条社区截图；91 所不同学校。",
+        "after": "94 条记录：90 条校方网页、4 条社区截图；92 所不同学校。",
+        "sources": [
+          {
+            "label": "Pace 国际学生办公室 · 11·17 说明",
+            "href": "https://www.pace.edu/iss/immigration-updates"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "changes": [
       {
@@ -3456,6 +3525,75 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-05",
+    "changes": [
+      {
+        "id": "duration-first-circuit-pause-december5",
+        "category": "#03 D/S fixed admission period",
+        "title": "First Circuit pauses the earlier D/S appeal for 30 days",
+        "summary": "The appeal of the September preliminary order is on hold. The November judgment vacating the rule remains in force.",
+        "before": "The government’s appeal brief and appendix were originally due November 9.",
+        "after": "On November 13, the First Circuit paused the appeal of the September preliminary order for 30 days and canceled the briefing schedule. The parties must file a status report at the end of the pause.",
+        "sources": [
+          {
+            "label": "First Circuit · 26-2112 public docket",
+            "href": "https://www.courtlistener.com/docket/74908049/feed/"
+          },
+          {
+            "label": "Plaintiffs’ coalition · earlier appeal",
+            "href": "https://www.presidentsalliance.org/duration-of-status-litigation/"
+          }
+        ]
+      },
+      {
+        "id": "uc-san-diego-cpt-december5",
+        "category": "#05 CPT school tracker",
+        "title": "UC San Diego reopens CPT requests December 14",
+        "summary": "The CPT form will reopen in iServices. Applicants need a cooperative education agreement and usually a course for credit.",
+        "before": "UC San Diego listed programs requiring internships of all students and said it would announce procedures after the court’s stay.",
+        "after": "Requests reopen December 14. Applicants need a job related to their major and a cooperative education agreement. Graduate students on summer CPT who enroll in the fall can skip the CPT course.",
+        "sources": [
+          {
+            "label": "UC San Diego ISEO · CPT application page",
+            "href": "https://iseo.ucsd.edu/student-services/working-in-us/f1-cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "ut-dallas-cpt-december5",
+        "category": "#05 CPT school tracker",
+        "title": "UT Dallas resumes pre-August CPT review",
+        "summary": "Internship credits that count toward degree progress can support CPT.",
+        "before": "The school limited CPT to internship courses required by the degree catalog.",
+        "after": "Students meeting F-1 and academic requirements can apply when the program offers an internship course and the credits count toward degree progress.",
+        "sources": [
+          {
+            "label": "UT Dallas ISSO · November 17 CPT update",
+            "href": "https://isso.utdallas.edu/2026/11/17/federal-cpt-policy-change-blocked-by-courts/"
+          },
+          {
+            "label": "UT Dallas ISSO · December 2 newsletter",
+            "href": "https://isso.utdallas.edu/2026/12/02/immigration-news-december-2026/"
+          }
+        ]
+      },
+      {
+        "id": "pace-university-cpt-added",
+        "category": "#05 CPT school tracker",
+        "title": "Added Pace University to the CPT tracker",
+        "summary": "Elective internships for course credit can qualify for CPT.",
+        "before": "93 evidence entries: 89 public university pages and 4 community reports; 91 distinct institutions.",
+        "after": "94 evidence entries: 90 public university pages and 4 community reports; 92 distinct institutions.",
+        "sources": [
+          {
+            "label": "Pace International Students and Scholars · November 17 update",
+            "href": "https://www.pace.edu/iss/immigration-updates"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-04",
     "changes": [
