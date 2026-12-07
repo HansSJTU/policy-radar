@@ -23,6 +23,29 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-06",
+    "changes": [
+      {
+        "id": "illinois-tech-spring-cpt-deadlines-december6",
+        "category": "#05 CPT 学校追踪",
+        "title": "Illinois Tech 公布春季 CPT 申请截止日",
+        "summary": "走校本部流程且要延续现有实习的学生，最早一道截止日是 12 月 11 日。",
+        "before": "春季 CPT 恢复受理，截止日期见职业服务页面。",
+        "after": "走校本部流程的学生如要延续现有实习，交实践学习中心的截止日是 12 月 11 日，交 OGS 的截止日是 12 月 14 日。计划 1 月 11 日开始新实习的，两处截止日分别为 12 月 16 日和 1 月 4 日。计学分实习最晚可于 1 月 25 日开始，两处截止日分别为 1 月 13 日和 1 月 18 日。商学院、法学院和心理学学生按各自流程申请。",
+        "sources": [
+          {
+            "label": "Illinois Tech 职业服务 · 2027 年春季 CPT 截止日",
+            "href": "https://www.iit.edu/career-services/students/internships/application-procedure"
+          },
+          {
+            "label": "Illinois Tech 全球服务办公室 · 恢复受理说明",
+            "href": "https://www.iit.edu/global-services/student-employment/curricular-practical-training-cpt"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "changes": [
       {
@@ -3525,6 +3548,29 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-06",
+    "changes": [
+      {
+        "id": "illinois-tech-spring-cpt-deadlines-december6",
+        "category": "#05 CPT school tracker",
+        "title": "Illinois Tech posts spring CPT deadlines",
+        "summary": "December 11 is the first deadline for students continuing an internship through the Mies Campus process.",
+        "before": "Spring CPT processing resumed. Career Services lists the deadlines.",
+        "after": "Under the Mies Campus process, students continuing an internship must submit to the Experiential Learning Center by December 11 and to OGS by December 14. For a new January 11 start, those deadlines are December 16 and January 4. For-credit internships starting on the last available date, January 25, have deadlines of January 13 and January 18. Business, law and psychology students follow their own application processes.",
+        "sources": [
+          {
+            "label": "Illinois Tech Career Services · Spring 2027 CPT deadlines",
+            "href": "https://www.iit.edu/career-services/students/internships/application-procedure"
+          },
+          {
+            "label": "Illinois Tech Office of Global Services · CPT processing update",
+            "href": "https://www.iit.edu/global-services/student-employment/curricular-practical-training-cpt"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-05",
     "changes": [
