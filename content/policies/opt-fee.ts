@@ -5,7 +5,7 @@ export const optFee: PolicyContent = {
   path: 'OPT',
   tone: 'blue',
   effectState: 'not-in-effect',
-  checkedOn: "2026-12-05",
+  checkedOn: "2026-12-06",
   related: ['h1b-fee', 'duration-status'],
   process: {
     kind: 'federal-rulemaking',

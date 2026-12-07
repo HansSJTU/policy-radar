@@ -5,7 +5,7 @@ export const h4Ead: PolicyContent = {
   path: 'H-1B',
   tone: 'gray',
   effectState: 'not-in-effect',
-  checkedOn: "2026-12-05",
+  checkedOn: "2026-12-06",
   related: [
     "ead-auto-extension",
     "ead-discretion",
