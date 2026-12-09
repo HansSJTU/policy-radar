@@ -23,6 +23,71 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-07",
+    "changes": [
+      {
+        "category": "#05 CPT 学校追踪",
+        "id": "rochester-cpt-resumes-december7",
+        "title": "Rochester 恢复按 8 月前标准审核 CPT",
+        "summary": "正式实践课程和论文研究均可作为申请依据。",
+        "before": "8 月 28 日起，只批准学位必需的新 CPT。",
+        "after": "11 月 23 日，ISO 宣布恢复按 8 月前的标准审核。与正式实践课程相连的实习，以及与论文题目和拟研究方向直接相关的实践，都可申请。",
+        "sources": [
+          {
+            "label": "Rochester ISO · 11·23 CPT 通知",
+            "href": "https://www.rochester.edu/iso/important-update-cpt-processing-resumes-under-previous-guidance/"
+          },
+          {
+            "label": "Rochester ISO · 申请条件与流程",
+            "href": "https://www.rochester.edu/iso/current-students/working/f-1-cpt/"
+          }
+        ]
+      },
+      {
+        "category": "#05 CPT 学校追踪",
+        "id": "mit-thesis-cpt-full-time-december7",
+        "title": "MIT 明确论文 CPT 的全职授权时段",
+        "summary": "硕士和博士生以论文研究申请时，全职时段为独立活动期（IAP）和暑假。",
+        "before": "校方的论文 CPT 说明列出了学期次数上限。",
+        "after": "硕士和博士生以论文研究申请 CPT 时，只有在独立活动期（IAP）和暑假才可获准全职工作。",
+        "sources": [
+          {
+            "label": "MIT ISO · 论文 CPT 要求",
+            "href": "https://iso.mit.edu/employment/f-1-curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "category": "#05 CPT 学校追踪",
+        "id": "trine-cpt-work-location-december7",
+        "title": "Trine 更新 CPT 工作地点说明",
+        "summary": "申请须填工作地点，变更已获批的地点须更新 I-20。",
+        "before": "官网写明全远程岗位停批，混合办公逐案审批。",
+        "after": "雇主邀请函须写明工作地点，远程岗位也须填写。已获批的学生如变更工作地点，须取得新 I-20。校方规定远程工作填写当前居住地址，混合办公可在 I-20 上填居住地址或办公室地址。",
+        "sources": [
+          {
+            "label": "Trine University · CPT 申请和工作地址",
+            "href": "https://www.trine.edu/international/hybrid/experiential-learning/cpt-information.aspx"
+          }
+        ]
+      },
+      {
+        "category": "#05 CPT 学校追踪",
+        "id": "ucsd-winter-cpt-webinar-registration",
+        "title": "UC San Diego 开放冬季 CPT 说明会报名",
+        "summary": "说明会于 12 月 11 日中午 12 点（太平洋时间）举行。",
+        "before": "校方已公布说明会时间，报名链接待开放。",
+        "after": "校方已开放 12 月 11 日中午 12 点（太平洋时间）冬季 CPT 说明会的报名。",
+        "sources": [
+          {
+            "label": "UC San Diego ISEO · 冬季 CPT 说明会",
+            "href": "https://iseo.ucsd.edu/student-services/working-in-us/f1-cpt.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "changes": [
       {
@@ -3548,6 +3613,71 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-07",
+    "changes": [
+      {
+        "category": "#05 CPT school tracker",
+        "id": "rochester-cpt-resumes-december7",
+        "title": "Rochester restores its pre-August CPT criteria",
+        "summary": "Training tied to qualifying coursework or thesis research may qualify.",
+        "before": "Since August 28, new approvals were limited to degree-required training.",
+        "after": "ISO announced November 23 that review would resume under its pre-August criteria, including training linked to a formal work component of a course or directly related to a student’s thesis and proposed research.",
+        "sources": [
+          {
+            "label": "Rochester ISO · November 23 CPT notice",
+            "href": "https://www.rochester.edu/iso/important-update-cpt-processing-resumes-under-previous-guidance/"
+          },
+          {
+            "label": "Rochester ISO · CPT eligibility and applications",
+            "href": "https://www.rochester.edu/iso/current-students/working/f-1-cpt/"
+          }
+        ]
+      },
+      {
+        "category": "#05 CPT school tracker",
+        "id": "mit-thesis-cpt-full-time-december7",
+        "title": "MIT specifies when thesis CPT can be full-time",
+        "summary": "Full-time thesis and dissertation CPT is available during IAP and summer vacation.",
+        "before": "The thesis CPT instructions listed the number of terms students can use.",
+        "after": "Master’s and doctoral students applying for CPT for thesis or dissertation research can receive full-time authorization only during the Independent Activities Period (IAP) and summer vacation.",
+        "sources": [
+          {
+            "label": "MIT ISO · thesis and dissertation CPT",
+            "href": "https://iso.mit.edu/employment/f-1-curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "category": "#05 CPT school tracker",
+        "id": "trine-cpt-work-location-december7",
+        "title": "Trine updates its CPT work-location instructions",
+        "summary": "Give the work location in the application and obtain a new I-20 when an authorized location changes.",
+        "before": "Trine’s CPT page ruled out fully remote jobs and reviewed hybrid jobs individually.",
+        "after": "The offer letter must give the work location, including for remote jobs. Students changing an authorized work location need a new I-20. Trine lists the current residential address for remote work and either the residential or office address for hybrid work.",
+        "sources": [
+          {
+            "label": "Trine University · CPT applications and work locations",
+            "href": "https://www.trine.edu/international/hybrid/experiential-learning/cpt-information.aspx"
+          }
+        ]
+      },
+      {
+        "category": "#05 CPT school tracker",
+        "id": "ucsd-winter-cpt-webinar-registration",
+        "title": "UC San Diego opens winter CPT webinar registration",
+        "summary": "The webinar is December 11 at noon Pacific.",
+        "before": "ISEO listed the time and said a registration link was coming.",
+        "after": "Registration is open for ISEO’s winter CPT webinar on December 11 at noon Pacific.",
+        "sources": [
+          {
+            "label": "UC San Diego ISEO · winter CPT webinar",
+            "href": "https://iseo.ucsd.edu/student-services/working-in-us/f1-cpt.html"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-06",
     "changes": [
