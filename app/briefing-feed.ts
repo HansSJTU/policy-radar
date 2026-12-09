@@ -65,12 +65,30 @@ export const briefingEntries: BriefingEntry[] = [
     "availableOn": "2026-12-03"
   },
   {
+    "id": "opt-fee-pra-comments-closed",
+    "date": "2026-12-07",
+    "policyId": "opt-fee",
+    "timing": "recent",
+    "availableOn": "2026-12-08",
+    "zh": "OPT 收费提案的新表格和数据收集意见期结束。DHS 接下来审阅意见，再决定是否发布最终规则。学生照现有流程申请 OPT。",
+    "en": "Comments closed on forms and data collection for the OPT fee proposal. DHS next reviews comments and decides whether to publish a final rule. Students continue applying for OPT under the current process."
+  },
+  {
     "id": "opt-fee-pra-comment-deadline",
     "date": "2026-12-07",
     "policyId": "opt-fee",
     "timing": "upcoming",
     "zh": "OPT 收费提案里新表格和数据收集部分（PRA）的评论截止。规则本身的评论已在 11·09 截止。",
     "en": "Comments close on the new forms and data collection (PRA) in the OPT-fee proposal. Comments on the rule itself closed November 9."
+  },
+  {
+    "id": "h1b-perm-oig-audit",
+    "date": "2026-12-04",
+    "policyId": "h1b-program-integrity",
+    "timing": "recent",
+    "availableOn": "2026-12-08",
+    "zh": "劳工部督察长办公室宣布已启动 H-1B 和 PERM 审计，重点检查美国工人能否公平竞争已发出 PERM 劳工证的岗位。",
+    "en": "DOL’s Office of Inspector General announced an H-1B and PERM audit focusing on whether U.S. workers could fairly compete for jobs DOL certified under PERM."
   },
   {
     "id": "h1b-separate-fee-appeal-answering-brief",
@@ -90,6 +108,24 @@ export const briefingEntries: BriefingEntry[] = [
     "availableOn": "2026-12-01",
     "zh": "10 万美元入境费案：地区法院会议记录排定双方提交拟议书面审理时间表的截止日。",
     "en": "$100,000 entry fee case: deadline set in the district court’s minutes for the parties’ proposed briefing schedule."
+  },
+  {
+    "id": "ead-renewal-massachusetts-complaint",
+    "date": "2026-12-02",
+    "policyId": "ead-auto-extension",
+    "timing": "recent",
+    "availableOn": "2026-12-08",
+    "zh": "三家组织和两位庇护申请人在麻省联邦法院起诉，请求撤销取消工卡自动延期的两条规则。现有续期规定继续适用。",
+    "en": "Three organizations and two asylum seekers sued in Massachusetts federal court to overturn both rules ending automatic EAD extensions. Current renewal rules still apply."
+  },
+  {
+    "id": "duration-status-senate-motion-rejected",
+    "date": "2026-12-02",
+    "policyId": "duration-status",
+    "timing": "recent",
+    "availableOn": "2026-12-08",
+    "zh": "参议院以 46 票赞成、52 票反对，否决开始审议推翻 D/S 新规的决议。法院撤销新规的判决继续有效。",
+    "en": "The Senate voted 46–52 against taking up a resolution to overturn the D/S rule. The judgment setting aside the rule remains in force."
   },
   {
     "id": "h1b-entry-fee-district-order-december2",

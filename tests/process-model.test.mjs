@@ -172,17 +172,20 @@ test('all tracks keep completed, active and future stages disjoint and languages
   }
 });
 
-test('OPT separates closed rule comments from ongoing PRA comments without an effective rule', () => {
+test('OPT records both comment deadlines as complete while the final rule is pending', () => {
   for (const language of ['zh', 'en']) {
     const track = getProcessTrack('opt-fee', language);
-    assert.equal(track.lastCompletedStage, 2);
-    assert.equal(track.activeStage, 3);
+    assert.equal(track.lastCompletedStage, 3);
+    assert.equal(track.activeStage, null);
+    assert.equal(track.nextStage, 4);
     assert.equal(getProcessStageState(track, 2), 'complete');
+    assert.equal(getProcessStageState(track, 3), 'complete');
     assert.equal(getProcessStageState(track, 4), 'upcoming');
     assert.equal(getProcessStageState(track, 5), 'upcoming');
     assert.match(track.detail, /11 月 9 日|November 9/);
-    assert.match(track.waitingFor, /12·07|December 7/);
-    assert.match(track.currentSummary, /PRA/);
+    assert.match(track.detail, /12 月 7 日|December 7/);
+    assert.match(track.waitingFor, /最终规则|final rule/);
+    assert.match(track.currentSummary, /均已结束|have closed/);
   }
 });
 

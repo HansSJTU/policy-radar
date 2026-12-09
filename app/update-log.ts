@@ -23,6 +23,109 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-08",
+    "changes": [
+      {
+        "id": "ead-renewal-massachusetts-complaint",
+        "category": "#09 EAD 自动延期",
+        "title": "麻省新诉讼请求恢复 EAD 自动延期",
+        "summary": "三家组织和两位庇护申请人在 12 月 2 日起诉。",
+        "before": "加州法院的初步禁令保护 Jane Doe 案起诉的七个人。",
+        "after": "麻省原告请求撤销 2025 年临时规则和 2026 年最终规则，并为符合条件的续期恢复最长 540 天的自动延期。现行续期规定继续适用。",
+        "sources": [
+          {
+            "label": "麻省联邦法院 · 12·02 起诉书",
+            "href": "https://www.citizen.org/wp-content/uploads/2026.12.02_1_Complaint.pdf"
+          }
+        ]
+      },
+      {
+        "id": "duration-status-senate-motion-rejected",
+        "category": "#03 D/S 固定停留期限",
+        "title": "参议院否决开始审议 D/S 决议",
+        "summary": "12 月 2 日以 46 票赞成、52 票反对否决动议。",
+        "before": "要求推翻 D/S 新规的决议已列入参议院日程。",
+        "after": "参议院未启动审议。法院撤销新规的判决继续有效，F-1 学生照原来的 D/S 制度维持身份。",
+        "sources": [
+          {
+            "label": "参议院 · 12·02 表决记录",
+            "href": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00285.htm"
+          }
+        ]
+      },
+      {
+        "id": "opt-fee-pra-comments-closed",
+        "category": "#01 OPT 收费提案",
+        "title": "OPT 收费提案两轮意见征集均已结束",
+        "summary": "新表格和数据收集部分的意见征集于 12 月 7 日截止。",
+        "before": "规则本身的评论已于 11 月 9 日结束，表格部分还在征求意见。",
+        "after": "DHS 接下来审阅意见，再决定是否发布最终规则。OPT 照常申请。",
+        "sources": [
+          {
+            "label": "联邦公报 · 10·08 提案及两个截止日",
+            "href": "https://www.federalregister.gov/d/2026-20660"
+          }
+        ]
+      },
+      {
+        "id": "uccs-cpt-pre-august-process",
+        "category": "#05 CPT 学校追踪",
+        "title": "UCCS 恢复 8 月前的 CPT 流程",
+        "summary": "校方于 12 月 8 日解除暂停。",
+        "before": "只处理大学目录规定全体学生必修实习的申请。",
+        "after": "UCCS 恢复按 8 月指引发布前的校内流程处理 CPT。",
+        "sources": [
+          {
+            "label": "UCCS · 12·08 CPT 更新",
+            "href": "https://international.uccs.edu/international-students-and-scholars/important-immigration-updates"
+          }
+        ]
+      },
+      {
+        "id": "stanford-summer-cpt-law-gsb-date",
+        "category": "#05 CPT 学校追踪",
+        "title": "Stanford 法学院和商学院暑期 CPT 可提早开始",
+        "summary": "2027 年暑期最早开始日为 6 月 6 日。",
+        "before": "Stanford 公布的最早开始日为 6 月 10 日。",
+        "after": "法学院和商学院最早 6 月 6 日可以开始，其他项目仍从 6 月 10 日起。",
+        "sources": [
+          {
+            "label": "Stanford Bechtel · CPT 授权日期",
+            "href": "https://bechtel.stanford.edu/students/current-students/employment/f-1-student-employment/curricular-practical-training-cpt"
+          }
+        ]
+      },
+      {
+        "id": "washu-cpt-course-certificate-date",
+        "category": "#05 CPT 学校追踪",
+        "title": "WashU 要求上传新版 CPT 课程结业证明",
+        "summary": "11 月 24 日起提交的申请须上传 11 月 24 日或之后取得的证明。",
+        "before": "学校要求在 MyOISS 提交课程结业证明。",
+        "after": "证明日期早于 11 月 24 日的学生要先补修课程，再在 MyOISS 上传新证明。",
+        "sources": [
+          {
+            "label": "WashU OISS · CPT 结业证明",
+            "href": "https://oiss.washu.edu/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "h1b-perm-oig-audit",
+        "category": "#13 H-1B 行政命令",
+        "title": "劳工部督察长办公室启动 H-1B 和 PERM 审计",
+        "summary": "12 月 4 日公告说，审计会检查美国工人能否公平竞争已发出 PERM 劳工证的岗位。",
+        "before": "督察长办公室 7 月启动 H-1B 和 PERM 欺诈调查。",
+        "after": "新审计检查劳工部的 H-1B 和 PERM 项目，并为 7 月的调查提供材料。申请条件和表格照旧。",
+        "sources": [
+          {
+            "label": "劳工部督察长办公室 · 12·04 公告",
+            "href": "https://www.oig.dol.gov/public/Press%20Releases/OIG-Press-Release-120426.htm"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "changes": [
       {
@@ -3613,6 +3716,109 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-08",
+    "changes": [
+      {
+        "id": "ead-renewal-massachusetts-complaint",
+        "category": "#09 EAD automatic extension",
+        "title": "New Massachusetts lawsuit seeks to restore automatic EAD extensions",
+        "summary": "Three organizations and two asylum seekers filed their complaint on December 2.",
+        "before": "A California preliminary injunction protects the seven Jane Doe plaintiffs.",
+        "after": "The Massachusetts plaintiffs seek to overturn the 2025 interim rule and the 2026 final rule and to restore up to 540 days of automatic extension for eligible renewals. Current renewal rules still apply.",
+        "sources": [
+          {
+            "label": "Massachusetts federal court · December 2 complaint",
+            "href": "https://www.citizen.org/wp-content/uploads/2026.12.02_1_Complaint.pdf"
+          }
+        ]
+      },
+      {
+        "id": "duration-status-senate-motion-rejected",
+        "category": "#03 D/S fixed stay periods",
+        "title": "Senate votes against taking up the D/S resolution",
+        "summary": "The December 2 motion failed, 46 votes to 52.",
+        "before": "The resolution seeking to overturn the D/S rule was on the Senate calendar.",
+        "after": "The Senate did not take up the resolution. The court judgment setting aside the rule remains in force, and F-1 students continue under the existing D/S framework.",
+        "sources": [
+          {
+            "label": "U.S. Senate · December 2 roll call",
+            "href": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00285.htm"
+          }
+        ]
+      },
+      {
+        "id": "opt-fee-pra-comments-closed",
+        "category": "#01 OPT fee proposal",
+        "title": "Both comment periods close on the OPT fee proposal",
+        "summary": "The comment period for new forms and data collection closed December 7.",
+        "before": "Rule comments closed November 9. The forms comment period was still open.",
+        "after": "DHS next reviews the comments and decides whether to issue a final rule. OPT applications continue as usual.",
+        "sources": [
+          {
+            "label": "Federal Register · October 8 proposal and both deadlines",
+            "href": "https://www.federalregister.gov/d/2026-20660"
+          }
+        ]
+      },
+      {
+        "id": "uccs-cpt-pre-august-process",
+        "category": "#05 CPT school tracker",
+        "title": "UCCS restores its pre-August CPT process",
+        "summary": "The university lifted its suspension on December 8.",
+        "before": "UCCS only processed CPT for internships required of every student by the university catalog.",
+        "after": "UCCS returned to the campus CPT process it used before the August guidance.",
+        "sources": [
+          {
+            "label": "UCCS · December 8 CPT update",
+            "href": "https://international.uccs.edu/international-students-and-scholars/important-immigration-updates"
+          }
+        ]
+      },
+      {
+        "id": "stanford-summer-cpt-law-gsb-date",
+        "category": "#05 CPT school tracker",
+        "title": "Stanford Law and Business students can start summer CPT earlier",
+        "summary": "The earliest start date for summer 2027 is June 6 for these two schools.",
+        "before": "Stanford listed June 10 as the earliest start date.",
+        "after": "Law and Business can start June 6. The date for other programs stays June 10.",
+        "sources": [
+          {
+            "label": "Stanford Bechtel · CPT authorization dates",
+            "href": "https://bechtel.stanford.edu/students/current-students/employment/f-1-student-employment/curricular-practical-training-cpt"
+          }
+        ]
+      },
+      {
+        "id": "washu-cpt-course-certificate-date",
+        "category": "#05 CPT school tracker",
+        "title": "WashU requires the updated CPT course certificate",
+        "summary": "Applications filed from November 24 need a certificate dated November 24 or later.",
+        "before": "WashU required a course completion certificate in MyOISS.",
+        "after": "Students with an older certificate must retake the course and upload their new certificate to MyOISS.",
+        "sources": [
+          {
+            "label": "WashU OISS · CPT course certificate",
+            "href": "https://oiss.washu.edu/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "h1b-perm-oig-audit",
+        "category": "#13 H-1B executive order",
+        "title": "Labor Department watchdog launches H-1B and PERM audit",
+        "summary": "The December 4 announcement says the audit will check whether U.S. workers could fairly compete for certified jobs.",
+        "before": "The inspector general’s office began investigating H-1B and PERM fraud in July.",
+        "after": "The audit examines the department’s H-1B and PERM programs and supports the July investigation. Application requirements and forms remain the same.",
+        "sources": [
+          {
+            "label": "DOL Office of Inspector General · December 4 announcement",
+            "href": "https://www.oig.dol.gov/public/Press%20Releases/OIG-Press-Release-120426.htm"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-07",
     "changes": [

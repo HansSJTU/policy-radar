@@ -76,12 +76,12 @@
     "changedOn": "2026-11-17"
   },
   "https://bechtel.stanford.edu/students/current-students/employment/f-1-student-employment/curricular-practical-training-cpt": {
-    "hash": "067118889d26f87e",
-    "changedOn": "2026-12-04"
+    "hash": "968ef5fff695b48d",
+    "changedOn": "2026-12-08"
   },
   "https://blogs.illinois.edu/view/8569/687632551": {
-    "hash": "b809c86793852056",
-    "changedOn": "2026-12-07"
+    "hash": "90f6a31ef117a084",
+    "changedOn": "2026-12-08"
   },
   "https://campus.kennesaw.edu/current-students/academics/global-education/international-student-scholar-services/f-1/curricular-practical-training.php": {
     "hash": "1458c2febf3e5e7c",
@@ -144,8 +144,8 @@
     "changedOn": "2026-12-02"
   },
   "https://international.uccs.edu/international-students-and-scholars/important-immigration-updates": {
-    "hash": "d28411556d861127",
-    "changedOn": "2026-11-18"
+    "hash": "13341e8758a631b6",
+    "changedOn": "2026-12-08"
   },
   "https://international.vt.edu/employment/cpt.html": {
     "hash": "f773a7134a02c4f0",
@@ -280,8 +280,8 @@
     "changedOn": "2026-11-24"
   },
   "https://oiss.washu.edu/curricular-practical-training/": {
-    "hash": "1e75b72e0406bbde",
-    "changedOn": "2026-12-04"
+    "hash": "198aa55bab8ed1eb",
+    "changedOn": "2026-12-08"
   },
   "https://oiss.yale.edu/immigration/immigration-changes/immigration-faqs-for-international-students-and-": {
     "hash": "a16ce3bf093372a1",
@@ -420,8 +420,8 @@
     "changedOn": "2026-11-24"
   },
   "https://www.bu.edu/isso/2026/11/17/judge-issues-preliminary-injunction-in-lawsuit-challenging-sevp-cpt-guidance/": {
-    "hash": "9ebab45713a3fa00",
-    "changedOn": "2026-12-05"
+    "hash": "c468798b5d548f93",
+    "changedOn": "2026-12-08"
   },
   "https://www.buffalo.edu/international-student-services/immigration-visa/f-1-student/curricular-practical-training--cpt-.html": {
     "hash": "9a13861ceb91e405",
@@ -468,8 +468,8 @@
     "changedOn": "2026-11-16"
   },
   "https://www.fragomen.com/insights/united-states-dhs-proposal-to-eliminate-60-day-nonimmigrant-grace-period-clears-federal-review.html": {
-    "hash": "024539e1ddeed713",
-    "changedOn": "2026-12-04"
+    "hash": "972f41b605c34d44",
+    "changedOn": "2026-12-08"
   },
   "https://www.govinfo.gov/app/details/BILLS-119hjres215ih": {
     "hash": "d6b5a30f00a0c84f",
@@ -552,12 +552,12 @@
     "changedOn": "2026-11-16"
   },
   "https://www.justice.gov/opa/pr/civil-rights-division-secures-settlement-openai-discriminating-against-us-workers": {
-    "hash": "4cd95a8312a8577b",
-    "changedOn": "2026-12-03"
+    "hash": "fbfc9733b6498bad",
+    "changedOn": "2026-12-08"
   },
   "https://www.justice.gov/opa/pr/us-departments-justice-and-labor-secure-settlement-cloudera-enforce-two-year-perm-debarment": {
-    "hash": "40542d864c3a2ec6",
-    "changedOn": "2026-12-03"
+    "hash": "238af6103cc3962f",
+    "changedOn": "2026-12-08"
   },
   "https://www.nafsa.org/sites/default/files/media/document/CPT%20Complaint%20AAU%20v.%20DHS%20.pdf": {
     "hash": "5c9a492a38dbe82a",
@@ -578,6 +578,10 @@
   "https://www.oid.iu.edu/resources/visa-immigration-updates.html": {
     "hash": "b297c71169a0c7cc",
     "changedOn": "2026-11-19"
+  },
+  "https://www.oig.dol.gov/public/Press%20Releases/OIG-Press-Release-120426.htm": {
+    "hash": "eecf81e94e0debe4",
+    "changedOn": "2026-12-08"
   },
   "https://www.ois.pitt.edu/curricular-practical-training": {
     "hash": "0a475bc64aa011f9",
@@ -800,16 +804,16 @@
     "changedOn": "2026-11-16"
   },
   "https://www.whitehouse.gov/videos/vice-president-jd-vance-holds-press-conference-on-fighting-visa-fraud/": {
-    "hash": "4dc524f3a0285d38",
-    "changedOn": "2026-11-18"
+    "hash": "cf583968ec58e6b8",
+    "changedOn": "2026-12-08"
   },
   "https://www.wm.edu/offices/revescenter/issp/visasandimmigration/f1student/employment/cpt/": {
     "hash": "44efe5bc9f140c3a",
     "changedOn": "2026-12-04"
   },
-  "regulations:ICEB-2026-0100-0001": {
-    "hash": "3d38e26c7b39181c",
-    "changedOn": "2026-11-16"
+  "regulations:ICEB-2026-0100": {
+    "hash": "e19b872bd0097468",
+    "changedOn": "2026-12-08"
   },
   "regulations:USCIS-2026-0067-0001": {
     "hash": "4e0d4ae503fab9b1",
