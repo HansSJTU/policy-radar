@@ -5,7 +5,7 @@ export const h1bProgramIntegrity: PolicyContent = {
   path: 'H-1B',
   tone: 'amber',
   effectState: 'executive-order-issued',
-  checkedOn: "2026-12-07",
+  checkedOn: "2026-12-08",
   related: ['h1b-reform', 'h1b-fee', 'prevailing-wage', 'perm-modernization'],
   process: {
     kind: 'executive-order',
@@ -40,6 +40,11 @@ export const h1bProgramIntegrity: PolicyContent = {
       "en": "Cloudera settlement · Part III, paragraph 17 (PDF p. 7)"
     },
     {
+      href: 'https://www.oig.dol.gov/public/Press%20Releases/OIG-Press-Release-120426.htm',
+      zh: '劳工部督察长办公室 · 12·04 H-1B 与 PERM 审计',
+      en: 'DOL Office of Inspector General · December 4 H-1B and PERM audit',
+    },
+    {
       href: 'https://www.uscardforum.com/t/topic/533107',
       zh: '美卡论坛 · 裁员、面签和入境讨论',
       en: 'USCardForum · Layoffs, visa stamping and entry discussion',
@@ -54,7 +59,7 @@ export const h1bProgramIntegrity: PolicyContent = {
     effectLabel: '已签署 · 各部门落实中',
     agency: '总统 / 国务院 / DOL / DHS',
     documentId: '行政命令 14431',
-    tldr: "总统 9 月 18 日签署行政命令：国务院、劳工部和 DHS 审 H-1B 时要互相共享信息，并且要考虑担保雇主最近的相关裁员。“相关”有三个条件，同时满足才算：同一家雇主、同类岗位、过去一年内或已经计划的裁员。最可能当面被问到的是面签和入境。裁员是审查时要考虑的一项因素，怎么权衡由审查官员个案判断。劳工部还要复查雇主以前提交的 LCA。",
+    tldr: "总统 9 月 18 日签署行政命令：国务院、劳工部和 DHS 审 H-1B 时要互相共享信息，并且要考虑担保雇主最近的相关裁员。“相关”有三个条件，同时满足才算：同一家雇主、同类岗位、过去一年内或已经计划的裁员。最可能当面被问到的是面签和入境。裁员是审查时要考虑的一项因素，怎么权衡由审查官员个案判断。劳工部还要复查雇主以前提交的 LCA。劳工部督察长办公室 12 月 4 日另行公布 H-1B 和 PERM 审计，重点看美国工人能否公平竞争已经发出 PERM 劳工证的岗位。",
     tags: ['H-1B', 'LCA', '签证与入境'],
     summary:
       "命令要求国务院（管签证）、劳工部（管 LCA）和 DHS（管 H-1B 申请和入境）借助其他部门的工资、就业和学历数据核查 H-1B，并在审查时考虑担保雇主过去一年或计划中的相关裁员。“相关”有三个条件：就是为你递交申请的这家雇主、裁的是和你同类的岗位、时间在过去一年内或已经列入计划。命令重点写的是入境或准备入境的 H-1B 人员。另外，劳工部工资工时司要在 30 天内开始复查雇主以前提交的 LCA，看有没有需要执法的地方。",
@@ -63,7 +68,7 @@ export const h1bProgramIntegrity: PolicyContent = {
     caveat:
       "裁员是审查时要考虑的一项，怎么权衡由各部门和审查官员决定；已经拿到的 H-1B 身份照常有效。",
     background:
-      "总统 2026-09-18 签署这份行政命令，英文名是 Enhancing Program Integrity and Interagency Coordination in the Administration of the H-1B Nonimmigrant Visa Program，9 月 23 日刊登在联邦公报上，编号第 14431 号。行政命令是总统给政府部门下的工作指示：各部门要按它调整做法，但它本身不改联邦法规，所以不用走提案和公众评论。\n命令分几节：第 2 节要求各部门协作、共享数据；第 3 节讲裁员审查、复查 LCA 和执法；第 4 节说一切要在现有法律和预算范围内执行。具体的审查标准、材料清单和时限，由各部门在之后的执行文件里规定。\n同一时期还有两件针对具体公司的 PERM 执法。PERM 是办职业移民绿卡的第一步（劳工证）。10·08 白宫发布会上，劳工部官员宣布暂停微软、Adobe 等点名公司的新 PERM 申请，也暂停处理它们在办的申请；其他公司的 PERM 照常。10·16 司法部（DOJ）公布和 Cloudera 公司的和解：Cloudera 要撤回用失效招聘邮箱办理的在办 PERM，并且从最近一次撤回日起 24 个月内不得办 PERM，既不能递交 PERM 申请表（ETA Form 9089），也不能登 PERM 招聘广告。\nPERM 执法、H-1B 的 LCA 复查和 #12 PERM 改革（1205-AC29）是三件不同的事。",
+      "总统 2026-09-18 签署这份行政命令，英文名是 Enhancing Program Integrity and Interagency Coordination in the Administration of the H-1B Nonimmigrant Visa Program，9 月 23 日刊登在联邦公报上，编号第 14431 号。行政命令是总统给政府部门下的工作指示：各部门要按它调整做法，但它本身不改联邦法规，所以不用走提案和公众评论。\n命令分几节：第 2 节要求各部门协作、共享数据；第 3 节讲裁员审查、复查 LCA 和执法；第 4 节说一切要在现有法律和预算范围内执行。具体的审查标准、材料清单和时限，由各部门在之后的执行文件里规定。\n同一时期还有两件针对具体公司的 PERM 执法。PERM 是办职业移民绿卡的第一步（劳工证）。10·08 白宫发布会上，劳工部官员宣布暂停微软、Adobe 等点名公司的新 PERM 申请，也暂停处理它们在办的申请；其他公司的 PERM 照常。10·16 司法部（DOJ）公布和 Cloudera 公司的和解：Cloudera 要撤回用失效招聘邮箱办理的在办 PERM，并且从最近一次撤回日起 24 个月内不得办 PERM，既不能递交 PERM 申请表（ETA Form 9089），也不能登 PERM 招聘广告。\n劳工部督察长办公室 12 月 4 日宣布已启动 H-1B 和 PERM 审计。审计检查劳工部自己的外国劳工认证项目，重点看美国工人能否公平竞争劳工部已为 H-1B 持有人批准 PERM 劳工证的岗位。审计将为该办公室 7 月启动的欺诈调查提供材料。",
     teaser:
       "9·18 行政命令让雇主的裁员成为 H-1B 审查要看的一项，但只限三种情况；具体怎么用，看各部门执行。",
     headline: '雇主裁员，成了 H-1B 审查要看的一项。',
@@ -167,6 +172,10 @@ export const h1bProgramIntegrity: PolicyContent = {
         "date": "2026-10-16",
         "text": "DOJ 公布 Cloudera 和解：从最近一次撤回 PERM 起 24 个月内不得办 PERM。"
       },
+      {
+        date: "2026-12-04",
+        text: "劳工部督察长办公室宣布已启动 H-1B 和 PERM 审计，重点检查美国工人能否公平竞争已经发出 PERM 劳工证的岗位。",
+      },
     ],
     next: [
       {
@@ -177,7 +186,7 @@ export const h1bProgramIntegrity: PolicyContent = {
     ],
     process: {
       detail:
-        "总统 2026-09-18 签署命令，要求各部门协作并考虑雇主的相关裁员。各部门正在落实，下一步是发布执行文件和审查标准。",
+        "总统 2026-09-18 签署命令，要求各部门协作并考虑雇主的相关裁员。各部门正在落实。12 月 4 日，劳工部督察长办公室宣布另行启动 H-1B 和 PERM 审计。",
       currentSummary: '已签署，各部门落实中',
       waitingFor:
         "劳工部开始复查以前的 LCA，以及国务院、DHS 和劳工部的执行文件。",
@@ -193,7 +202,7 @@ export const h1bProgramIntegrity: PolicyContent = {
       'Signed · Agencies implementing',
     agency: 'President / State / DOL / DHS',
     documentId: 'Executive Order 14431',
-    tldr: "A September 18 executive order tells the State Department, the Department of Labor and DHS to share information when reviewing H-1B cases, and to consider the sponsoring employer’s recent relevant layoffs. “Relevant” means all three: the same employer, similar jobs, and within the past year or already planned. You are most likely to be asked about it at the visa interview or at the border. Layoffs are one factor in the review, and the reviewing officer weighs them case by case. DOL will also re-check employers’ past LCAs.",
+    tldr: "A September 18 executive order tells the State Department, the Department of Labor and DHS to share information when reviewing H-1B cases, and to consider the sponsoring employer’s recent relevant layoffs. “Relevant” means all three: the same employer, similar jobs, and within the past year or already planned. You are most likely to be asked about it at the visa interview or at the border. Layoffs are one factor in the review, and the reviewing officer weighs them case by case. DOL will also re-check employers’ past LCAs. On December 4, DOL’s Office of Inspector General announced a separate H-1B and PERM audit focusing on whether U.S. workers could fairly compete for certified jobs.",
     tags: ['H-1B', 'LCA', 'Visa and entry'],
     summary:
       "The order tells the State Department (visas), DOL (LCAs) and DHS (H-1B petitions and entry) to use other agencies’ wage, employment and education data to check H-1B cases, and to consider the sponsor’s relevant layoffs from the past year or planned. “Relevant” has three conditions: the employer filing for you, jobs similar to yours, and timing within the past year or already planned. The order focuses on H-1B workers entering or about to enter the U.S. DOL’s Wage and Hour Division must also start re-checking employers’ past LCAs within 30 days to see whether enforcement is needed.",
@@ -202,7 +211,7 @@ export const h1bProgramIntegrity: PolicyContent = {
     caveat:
       "Layoffs are one factor in the review, weighed by the agencies and the reviewing officer; H-1B status you already hold stays valid.",
     background:
-      "The President signed the order, Enhancing Program Integrity and Interagency Coordination in the Administration of the H-1B Nonimmigrant Visa Program, on September 18, 2026; it was published in the Federal Register on September 23 as Executive Order 14431. An executive order is the President’s working instruction to federal agencies: they adjust how they operate, but the order itself does not change federal regulations, so it skips the proposal and public-comment steps.\nThe order has several sections: section 2 calls for agencies to coordinate and share data; section 3 covers layoff review, re-checking LCAs and enforcement; section 4 says everything must be done within existing law and budgets. The specific review standards, document lists and timelines will be set in the agencies’ implementing documents.\nAround the same time came two PERM enforcement actions aimed at specific companies. PERM is the labor certification that is the first step of an employment-based green card. At an October 8 White House briefing, a Labor Department official announced a suspension of new and pending PERM applications for named companies including Microsoft and Adobe; other companies’ PERM cases continue as usual. On October 16 the Justice Department (DOJ) announced a settlement with Cloudera: Cloudera must withdraw pending PERM cases that used an inactive recruiting mailbox, and for 24 months from its latest withdrawal it may not file PERM applications (ETA Form 9089) or post PERM job ads.\nPERM enforcement, the H-1B LCA review and the #12 PERM reform (1205-AC29) are three separate matters.",
+      "The President signed the order, Enhancing Program Integrity and Interagency Coordination in the Administration of the H-1B Nonimmigrant Visa Program, on September 18, 2026; it was published in the Federal Register on September 23 as Executive Order 14431. An executive order is the President’s working instruction to federal agencies: they adjust how they operate, but the order itself does not change federal regulations, so it skips the proposal and public-comment steps.\nThe order has several sections: section 2 calls for agencies to coordinate and share data; section 3 covers layoff review, re-checking LCAs and enforcement; section 4 says everything must be done within existing law and budgets. The specific review standards, document lists and timelines will be set in the agencies’ implementing documents.\nAround the same time came two PERM enforcement actions aimed at specific companies. PERM is the labor certification that is the first step of an employment-based green card. At an October 8 White House briefing, a Labor Department official announced a suspension of new and pending PERM applications for named companies including Microsoft and Adobe; other companies’ PERM cases continue as usual. On October 16 the Justice Department (DOJ) announced a settlement with Cloudera: Cloudera must withdraw pending PERM cases that used an inactive recruiting mailbox, and for 24 months from its latest withdrawal it may not file PERM applications (ETA Form 9089) or post PERM job ads.\nOn December 4, DOL’s Office of Inspector General announced that it had started an H-1B and PERM audit. The audit examines DOL’s own foreign labor certification programs. It focuses on whether U.S. workers could fairly compete for jobs certified for H-1B holders and supports a fraud investigation the office started in July.",
     teaser:
       "The September 18 order makes an employer’s layoffs something H-1B reviewers look at, within three conditions; how it’s used is up to the agencies.",
     headline:
@@ -313,6 +322,10 @@ export const h1bProgramIntegrity: PolicyContent = {
         "date": "2026-10-16",
         "text": "DOJ announced the Cloudera settlement: no PERM filings for 24 months from its latest withdrawal."
       },
+      {
+        date: "2026-12-04",
+        text: "DOL’s Office of Inspector General announced its H-1B and PERM audit, focusing on whether U.S. workers could fairly compete for certified jobs.",
+      },
     ],
     next: [
       {
@@ -323,7 +336,7 @@ export const h1bProgramIntegrity: PolicyContent = {
     ],
     process: {
       detail:
-        "The President signed the order on September 18, 2026, directing agencies to coordinate and consider relevant layoffs. Agencies are putting it into practice; implementing documents and review standards come next.",
+        "The President signed the order on September 18, 2026, directing agencies to coordinate and consider relevant layoffs. Agencies are putting it into practice. On December 4, DOL’s Office of Inspector General announced a separate H-1B and PERM audit.",
       currentSummary: 'Signed; agencies implementing',
       waitingFor:
         "DOL starting its review of past LCAs, and State, DHS and DOL implementing documents.",
