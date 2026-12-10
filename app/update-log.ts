@@ -23,6 +23,95 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-09",
+    "changes": [
+      {
+        "id": "prevailing-wage-review-complete-dec8",
+        "category": "#06 H-1B / PERM 最低工资",
+        "title": "H‑1B 和 PERM 工资规则完成白宫审查",
+        "summary": "OIRA 12 月 8 日完成审查，劳工部下一步公布最终规则。",
+        "before": "劳工部 11 月 6 日将最终规则草案交给 OIRA 审查。",
+        "after": "OIRA 记录显示草案经修改后通过审查。现行工资标准继续适用，最终的工资等级、过渡安排和生效日期由劳工部公布。",
+        "sources": [
+          {
+            "label": "OIRA · 1205-AC30 审查结果",
+            "href": "https://www.reginfo.gov/public/Forward?SearchTarget=RegReview&textfield=1205-AC30"
+          }
+        ]
+      },
+      {
+        "id": "case-western-spring-cpt-eligibility",
+        "category": "#05 CPT 学校追踪",
+        "title": "Case Western 公布 2027 年春季 CPT 资格",
+        "summary": "实习能满足学位或毕业要求时，即使有其他办法满足该要求，也可以申请。",
+        "before": "学校正在更新 CPT 流程和培训。",
+        "after": "春季有两类实习可申请：项目全体学生的必修实习，以及能满足学位要求、有其他完成方式的实习。院系认定项目要求。",
+        "sources": [
+          {
+            "label": "Case Western · 春季 CPT 办理说明",
+            "href": "https://case.edu/visa/international-students/international-student-employment/f-1-student-employment-and-training"
+          }
+        ]
+      },
+      {
+        "id": "cmu-cpt-elective-degree-credit",
+        "category": "#05 CPT 学校追踪",
+        "title": "CMU 恢复计入学位要求的选修实习 CPT",
+        "summary": "实习或实践课的学分须计入学位要求。",
+        "before": "校方仍在审阅法院命令、表格和办理流程。",
+        "after": "学生可凭计入学位要求的选修实习课程申请。已完成论文以外全部要求的博士生也可按论文所需工作申请，并附合作雇佣协议。",
+        "sources": [
+          {
+            "label": "CMU · CPT 申请条件",
+            "href": "https://www.cmu.edu/oie/employment/f1-students/curricular-practical-training.html"
+          }
+        ]
+      },
+      {
+        "id": "berkeley-thesis-cpt-adviser-letter",
+        "category": "#05 CPT 学校追踪",
+        "title": "UC Berkeley 细化论文 CPT 导师信要求",
+        "summary": "导师须说明研究方法和数据采集计划。",
+        "before": "论文 CPT 须有导师书面说明。",
+        "after": "导师信须用学校或院系抬头纸，说明研究方法、数据为何必需且无替代方案、采集起止日和预计完成或答辩日期。",
+        "sources": [
+          {
+            "label": "Berkeley International Office · CPT 申请",
+            "href": "https://internationaloffice.berkeley.edu/students/employment/cpt"
+          }
+        ]
+      },
+      {
+        "id": "mit-thesis-cpt-adviser-letter",
+        "category": "#05 CPT 学校追踪",
+        "title": "MIT 论文 CPT 须另交导师支持信",
+        "summary": "学生仍须交院系支持信。",
+        "before": "申请 CPT 须提交院系支持信。",
+        "after": "以论文或博士论文申请 CPT 时，还须提交论文导师的支持信。",
+        "sources": [
+          {
+            "label": "MIT ISO · CPT 申请材料",
+            "href": "https://iso.mit.edu/employment/f-1-curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "washu-cpt-course-certificate-recommendation",
+        "category": "#05 CPT 学校追踪",
+        "title": "WashU 更新早期 CPT 课程证书的处理方式",
+        "summary": "学校仍要求在 MyOISS 上传结业证明。",
+        "before": "11 月 24 日之前完成课程的学生须重修并取得新证明。",
+        "after": "学校建议较早结业的学生在申请前重看课程。结业证明仍须上传。",
+        "sources": [
+          {
+            "label": "WashU OISS · CPT 课程与结业证明",
+            "href": "https://oiss.washu.edu/curricular-practical-training/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "changes": [
       {
@@ -3716,6 +3805,95 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-09",
+    "changes": [
+      {
+        "id": "prevailing-wage-review-complete-dec8",
+        "category": "#06 H-1B / PERM wage floors",
+        "title": "H-1B and PERM wage rule clears White House review",
+        "summary": "OIRA completed its review December 8. DOL next publishes the final rule.",
+        "before": "DOL submitted a draft final rule to OIRA for review on November 6.",
+        "after": "OIRA recorded that the draft cleared with changes. Current wages still apply. DOL will publish the final wage levels, transition terms and effective date.",
+        "sources": [
+          {
+            "label": "OIRA · 1205-AC30 review conclusion",
+            "href": "https://www.reginfo.gov/public/Forward?SearchTarget=RegReview&textfield=1205-AC30"
+          }
+        ]
+      },
+      {
+        "id": "case-western-spring-cpt-eligibility",
+        "category": "#05 CPT school tracker",
+        "title": "Case Western publishes spring 2027 CPT eligibility",
+        "summary": "Training that meets a degree requirement can qualify even when students can fulfill that requirement another way.",
+        "before": "The university was updating CPT procedures and training.",
+        "after": "Two routes qualify for spring: training required for everyone in the program, and training that satisfies a degree requirement with alternative ways to complete it. The department determines program requirements.",
+        "sources": [
+          {
+            "label": "Case Western · Spring CPT instructions",
+            "href": "https://case.edu/visa/international-students/international-student-employment/f-1-student-employment-and-training"
+          }
+        ]
+      },
+      {
+        "id": "cmu-cpt-elective-degree-credit",
+        "category": "#05 CPT school tracker",
+        "title": "CMU accepts CPT for electives that count toward the degree",
+        "summary": "The internship or practicum credit must count toward degree requirements.",
+        "before": "The university was reviewing the court order, forms and processing procedures.",
+        "after": "Elective internship credit that counts toward the degree can support CPT. Doctoral students who have finished all other requirements can also apply for necessary dissertation work with a cooperative employment agreement.",
+        "sources": [
+          {
+            "label": "CMU · CPT eligibility",
+            "href": "https://www.cmu.edu/oie/employment/f1-students/curricular-practical-training.html"
+          }
+        ]
+      },
+      {
+        "id": "berkeley-thesis-cpt-adviser-letter",
+        "category": "#05 CPT school tracker",
+        "title": "UC Berkeley specifies what thesis CPT adviser letters must cover",
+        "summary": "The adviser must explain the research method and data collection plan.",
+        "before": "Thesis CPT required written documentation from the adviser.",
+        "after": "The letter must use university or department letterhead and explain the research methods, why the data are needed and unavailable another way, collection dates and the planned completion or defense date.",
+        "sources": [
+          {
+            "label": "Berkeley International Office · CPT applications",
+            "href": "https://internationaloffice.berkeley.edu/students/employment/cpt"
+          }
+        ]
+      },
+      {
+        "id": "mit-thesis-cpt-adviser-letter",
+        "category": "#05 CPT school tracker",
+        "title": "MIT requires a separate adviser letter for thesis CPT",
+        "summary": "The department support letter remains required.",
+        "before": "A department support letter was required for CPT.",
+        "after": "Thesis or dissertation CPT also requires a support letter from the thesis adviser.",
+        "sources": [
+          {
+            "label": "MIT ISO · CPT documentation",
+            "href": "https://iso.mit.edu/employment/f-1-curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "washu-cpt-course-certificate-recommendation",
+        "category": "#05 CPT school tracker",
+        "title": "WashU updates instructions for older CPT course certificates",
+        "summary": "Students still upload a course certificate in MyOISS.",
+        "before": "Students who completed the course before November 24 had to retake it and get a new certificate.",
+        "after": "WashU now recommends reviewing the updated course before applying if it was completed earlier. Students still upload a course completion certificate.",
+        "sources": [
+          {
+            "label": "WashU OISS · CPT course and certificate",
+            "href": "https://oiss.washu.edu/curricular-practical-training/"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-08",
     "changes": [

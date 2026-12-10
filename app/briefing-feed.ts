@@ -65,6 +65,15 @@ export const briefingEntries: BriefingEntry[] = [
     "availableOn": "2026-12-03"
   },
   {
+    "id": "prevailing-wage-review-complete-dec8",
+    "date": "2026-12-08",
+    "policyId": "prevailing-wage",
+    "timing": "recent",
+    "availableOn": "2026-12-09",
+    "zh": "白宫完成 H‑1B 和 PERM 工资最终规则审查，草案经修改后通过。劳工部下一步公布条文、生效日期和过渡安排。现行工资标准继续适用。",
+    "en": "The White House completed review of the H-1B and PERM final wage rule, with changes to the draft. DOL next publishes the text, effective date and transition terms. Current wage levels still apply."
+  },
+  {
     "id": "opt-fee-pra-comments-closed",
     "date": "2026-12-07",
     "policyId": "opt-fee",
