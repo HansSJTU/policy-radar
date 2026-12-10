@@ -46,7 +46,7 @@ test('comment-closed proposals complete comments while the final rule remains a 
 });
 
 
-test('wage final-rule review is active before publication and effectiveness', async () => {
+test('wage final rule awaits publication after White House review', async () => {
   const { getPolicy } = await import('../app/policy-data.ts');
   for (const language of ['zh', 'en']) {
     const track = getProcessTrack('prevailing-wage', language);
@@ -58,7 +58,9 @@ test('wage final-rule review is active before publication and effectiveness', as
     assert.equal(getProcessStageState(track, 5), 'upcoming');
     const policy = getPolicy('prevailing-wage', language);
     assert.equal(policy.effectState, 'not-in-effect');
-    assert.match(policy.sources[0].href, /rrid=1596562/);
+    assert.match(policy.sources[0].href, /textfield=1205-AC30/);
+    assert.ok(policy.milestones.some(({ date }) => date === '2026-12-08'));
+    assert.match(track.waitingFor, /公布最终规则|publishing the final rule/);
     assert.ok(policy.milestones.some(({ date }) => date === '2026-11-06'));
     const cpt = getProcessTrack('cpt-guidance', language);
     assert.equal(cpt.litigation.at(-1).status, 'filed');

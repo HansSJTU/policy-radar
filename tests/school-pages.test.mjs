@@ -35,7 +35,9 @@ test('school page titles lead with the school and CPT, as readers search', () =>
   assert.equal(ucsb.title, 'UC Santa Barbara (UCSB) CPT Policy: Tighter review | Stay Path Radar');
   assert.equal(ucsb.url, `${POLICY_SITE_URL}/schools/ucsb?lang=en`);
   const cmu = schoolMetadata(getSchoolPage('carnegie-mellon-university', 'zh'), 'zh');
-  assert.match(cmu.title, /^Carnegie Mellon University \(CMU\) CPT 政策：收紧｜留美路径雷达$/);
+  assert.equal(cmu.title, 'Carnegie Mellon University (CMU) CPT 政策：暂未改变｜留美路径雷达');
+  const cwru = schoolMetadata(getSchoolPage('case-western-reserve-university', 'zh'), 'zh');
+  assert.equal(cwru.title, 'Case Western Reserve University (CWRU) CPT 政策：收紧｜留美路径雷达');
   // An email-screenshot record states no status in its title.
   const caltech = schoolMetadata(getSchoolPage('caltech', 'en'), 'en');
   assert.equal(caltech.title, 'Caltech CPT Policy | Stay Path Radar');
