@@ -38,6 +38,15 @@ export const briefingEntries: BriefingEntry[] = [
     "en": "California district court hearing on the parties’ requests for a decision on the written record and plaintiffs’ request to proceed as a class, at 2 p.m. Pacific."
   },
   {
+    "id": "prevailing-wage-expected-effective-feb9",
+    "date": "2027-02-09",
+    "policyId": "prevailing-wage",
+    "timing": "upcoming",
+    "availableOn": "2026-12-10",
+    "zh": "按 12 月 11 日正式刊登计算，H-1B 和 PERM 工资新规预计生效。",
+    "en": "Expected effective date for the H-1B and PERM wage rule if formal publication takes place December 11."
+  },
+  {
     "id": "h1b-entry-fee-district-plaintiffs-motions-january27",
     "date": "2027-01-27",
     "policyId": "h1b-fee",
@@ -63,6 +72,24 @@ export const briefingEntries: BriefingEntry[] = [
     "policyId": "h1b-fee",
     "timing": "upcoming",
     "availableOn": "2026-12-03"
+  },
+  {
+    "id": "prevailing-wage-final-publication-dec11",
+    "date": "2026-12-11",
+    "policyId": "prevailing-wage",
+    "timing": "upcoming",
+    "availableOn": "2026-12-10",
+    "zh": "联邦公报排定正式刊登 H-1B 和 PERM 工资最终规则。",
+    "en": "The Federal Register schedules formal publication of the final H-1B and PERM wage rule."
+  },
+  {
+    "id": "prevailing-wage-final-text-dec10",
+    "date": "2026-12-10",
+    "policyId": "prevailing-wage",
+    "timing": "recent",
+    "availableOn": "2026-12-10",
+    "zh": "劳工部上调 H-1B 和 PERM 四档现行工资的最终文本已预公开。入门档从约第 17 百分位提高到第 34 百分位。正式刊登后 60 天生效。",
+    "en": "DOL’s final text raising all four H-1B and PERM wage levels went on public inspection. The entry-level floor rises from about the 17th to the 34th percentile. The rule takes effect 60 days after publication."
   },
   {
     "id": "prevailing-wage-review-complete-dec8",

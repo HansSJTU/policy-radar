@@ -5,7 +5,7 @@ export const prevailingWage: PolicyContent = {
   path: 'H-1B',
   tone: 'amber',
   effectState: 'not-in-effect',
-  checkedOn: "2026-12-09",
+  checkedOn: "2026-12-10",
   related: ['h1b-weighted-selection', 'h1b-fee'],
   process: {
     kind: 'federal-rulemaking',
@@ -14,6 +14,11 @@ export const prevailingWage: PolicyContent = {
     nextStage: 5,
   },
   sources: [
+    {
+      href: 'https://public-inspection.federalregister.gov/2026-25225.pdf',
+      zh: '联邦公报 · 12·10 最终规则预公开文本',
+      en: 'Federal Register · December 10 final-rule public inspection copy',
+    },
     {
       "href": "https://www.reginfo.gov/public/Forward?SearchTarget=RegReview&textfield=1205-AC30",
       "zh": "OIRA · 12·08 完成最终规则审查（1205-AC30）",
@@ -26,8 +31,8 @@ export const prevailingWage: PolicyContent = {
     },
     {
       href: 'https://www.dol.gov/newsroom/releases/eta/eta20260326-0',
-      zh: 'DOL 规则说明',
-      en: 'DOL rule summary',
+      zh: 'DOL 3 月提案说明',
+      en: 'DOL summary of the March proposal',
     },
     {
       href: 'https://www.uscardforum.com/t/topic/439546',
@@ -36,26 +41,23 @@ export const prevailingWage: PolicyContent = {
     },
   ],
   zh: {
-    title: 'H-1B / PERM 最低工资要求拟上调',
+    title: "H-1B / PERM 最低工资上调",
     short: 'H-1B / PERM 最低工资',
-    searchTitle: "H-1B / PERM 最低工资拟上调：入门级门槛大幅提高",
-    searchDescription: "H-1B 和 PERM 工资规则已完成白宫审查，现行工资线继续适用。提案拟将入门级门槛从约第 17 百分位提高到第 34 百分位。",
-    status: "白宫已审完最终规则 · 等待公布",
+    searchTitle: "H-1B / PERM 最低工资上调：四档标准和生效时间",
+    searchDescription: "H-1B 和 PERM 最低工资最终文本已公开。入门档从约第 17 百分位提高到第 34 百分位。新标准在正式刊登后 60 天生效。",
+    status: "最终文本已公开 · 尚未生效",
     effectLabel: '尚未生效',
     agency: 'DOL',
-    documentId: '1205-AC30',
-    tldr: "雇主办 H-1B 或 PERM 绿卡，给你的工资不能低于劳工部（DOL）定的最低线。DOL 提议大幅抬高这条线：入门级岗位的最低工资，从“同地区同职业里比约 17% 的人高”提高到“比约 34% 的人高”，其余三级也一起上调。白宫 12 月 8 日完成审查。现行工资标准继续适用。",
+    documentId: '1205-AC30 · 2026-25225',
+    tldr: "劳工部上调 H-1B 和 PERM 担保使用的四档最低工资。入门档从同地区同职业约第 17 百分位提高到第 34 百分位。最终文本已在 12 月 10 日公开，排定 12 月 11 日正式刊登。刊登后 60 天生效，之前按现行标准办理。",
     tags: ['OPT → H-1B', 'H-1B', 'PERM'],
-    summary:
-      "H-1B、H-1B1、E-3 和 PERM 都要求雇主付的工资不低于一条最低线，这条线分四个等级，按岗位要求的经验和职责高低来定。DOL 打算把四个等级从同地区同职业工资的约第 17、34、50、67 百分位，提高到第 34、52、70、88 百分位。“第 34 百分位”的意思是：把同地区做这份工作的人按工资从低到高排，这个数比其中 34% 的人高。白宫 12 月 8 日完成审查。劳工部接下来公布最终条文、生效日和过渡安排。",
+    summary: "最终规则把 H-1B、H-1B1、E-3 和 PERM 使用的四档工资标准从同地区同职业约第 17、34、50、67 百分位，提高到约第 34、52、70、88 百分位。第 34 百分位就是把同地区做同一职业的人按工资从低到高排，门槛高于其中约 34% 的人。新标准用于生效日起提交的相关工资认定和 LCA。已批准的工资认定、PERM 和 LCA 按原结果执行。",
     audience: "H-1B、H-1B1（新加坡、智利公民的工作签证）、E-3（澳大利亚公民的工作签证）和 PERM 绿卡的申请人，以及要付工资的雇主。OPT 期间准备找 H-1B 担保的同学尤其要留意。",
-    caveat: "这项提案定的是雇主必须付的最低工资。H-1B 抽签按工资等级加权（#04）是另一套规则，已经在执行。上面的百分位来自 3·27 提案；最终幅度、适用申请和过渡安排由公布的最终规则确定。",
-    background:
-      "雇主为 H-1B 员工递交 LCA（劳工条件申请）、为 PERM 绿卡申请工资认定时，都要先确定这个岗位的“现行工资”，也就是最低线。DOL 用劳工统计局的 OEWS 工资数据，把每个职业、每个地区的工资分成四个等级：一级对应入门岗位，四级对应资深岗位。雇主按岗位要求选等级，工资至少要达到那一级。\n2025 年 9 月 19 日，总统公告要求 DOL 着手调整这些等级。2026 年 3 月 27 日，DOL 公布提案（RIN 1205-AC30），60 天的公众评论 5 月 26 日截止。2026 年 8 月的政府规则计划表仍把它列为提案阶段。DOL 发最终规则之前，工资等级仍按现在的方法算。\n11 月 6 日，OIRA 收到 DOL 的最终规则草案（RIN 1205-AC30），进入公布前审查。这是白宫对重要规则发布前的审查。12 月 8 日，OIRA 完成审查，记录显示审查期间草案有修改。劳工部下一步公布最终条文和生效日期。",
+    caveat: "已批准的工资认定、PERM 和 LCA 按原结果执行。需要递交新 LCA 的延期或换雇主申请，要按新递交的情形判断。",
+    background: "雇主为 H-1B 递交 LCA（劳工条件申请）、为 PERM 绿卡申请工资认定时，都须先确定岗位的最低工资。劳工部用劳工统计局的 OEWS 工资数据，按职业和地区分四档，一级对应入门岗位，四级对应资深岗位。新规则用第 34 和第 88 百分位定一级和四级，再把两档的工资差额等分，得出中间两级，约为第 52 和第 70 百分位。\n2025 年 9 月 19 日，总统公告要求劳工部调整工资等级。劳工部 2026 年 3 月 27 日公布提案，公众评论于 5 月 26 日截止。白宫 OIRA 11 月 6 日收到最终规则草案，12 月 8 日完成审查。劳工部 12 月 10 日公开最终文本，保留 3 月提案的法规条文。\n新算法从生效日开始一次性适用。自该日起提交的工资认定请求按新规则处理。生效日起递交的 LCA 分两种情形用新算法。一是用 OEWS 工资数据。二是雇主在生效日或之后拿到劳工部工资认定，或到递交 LCA 时仍没有这份认定。要求复核工资认定时，以原申请日适用的算法为准。",
     teaser: "除了一次性费用，每年多付的工资也会让雇主更不愿担保。",
     headline: "多年的工资成本，可能成为又一道担保门槛。",
-    analysis:
-      "如果定稿，雇主多出的是每年的工资，而且会持续好几年，而不只是一笔申请费。对本来就卡在预算边上的岗位，雇主只有三个选择：涨工资、调整招聘计划，或者不再担保。入门级岗位受的冲击最大，因为一级工资的涨幅最大（从约第 17 百分位翻倍到第 34 百分位）。",
+    analysis: "雇主因新标准增加的是持续的工资成本。入门岗位如果原先按较低的工资档位做预算，雇主可能需要提高 offer 或调整招聘计划。实际差额由岗位、地区、工资数据和雇主现有薪资决定。",
     impacts: [
       {
         title: '对求职者：有些岗位可能不再担保',
@@ -70,56 +72,53 @@ export const prevailingWage: PolicyContent = {
         text: '延期或换雇主需要新的 LCA 时，也要按当时的规则重新核工资，不只是第一次担保才受影响。',
         examples: [
           '小陈上次办 H-1B 时工资符合当时的要求。现在他跳槽，新公司给同样的工资。如果新标准已经生效、这个岗位的最低工资涨了，新公司就得把 offer 提上去。上次够，这次不一定够。',
-          '小王的 H-1B 和原来的 LCA（劳工条件申请）都快到期，公司准备帮他续三年，得重新办一份 LCA。公司、岗位、地点都没变，但如果新标准适用于这次申请，就得按新标准重新核他的工资；低于新的最低工资，公司就必须给他涨薪，不愿意加预算就没法按现在的工资续。哪些延期会受影响，要等最终规则和过渡安排。',
+          '小王的 H-1B 和原来的 LCA（劳工条件申请）都快到期，公司准备帮他续三年，得重新办一份 LCA。公司、岗位、地点都没变，但如果新标准适用于这次申请，就得按新标准重新核他的工资；低于新的最低工资，公司就必须给他涨薪，不愿意加预算就没法按现在的工资续。公司须看新 LCA 的递交日，以及生效前是否拿到了工资认定。',
         ],
       },
       {
         title: '对绿卡：PERM 预算也要重算',
-        text: '如果 PERM 也一起调整，公司从工作签证到绿卡这几年的工资预算都要重算。',
+        text: '生效日起提交 PERM 工资认定时，雇主需要按新工资档位重新做预算。',
         examples: [
           '小李的公司准备给他办 PERM 绿卡，用人预算按现在的工资定的。如果新标准提高了这个岗位的最低工资，公司就得重算今后的人工成本。这是每年都要多付的工资，不是一次性费用，公司可能会重新考虑还办不办。',
         ],
       },
     ],
-    outlook:
-      "我们的判断：影响会因职业、地区和雇主预算差别很大。最终涨多少、有没有过渡期，决定成本是一下子压下来，还是随着新申请逐步落地。",
+    outlook: "接下来看正式刊登日期和劳工部办理指引。预计生效日按正式刊登后 60 天计算。",
     scenarios: [
       {
-        name: '按提案上调',
-        headline: '预算边上的岗位更难维持担保',
-        assumption: '提案里的四级工资基本不变。',
-        effects:
-          '有的雇主会涨工资，有的会减少担保岗位。资金充裕的公司更容易消化。',
-        signals: '最终的工资算法、适用范围和企业的薪资预算。',
+        "name": "新岗位担保",
+        "headline": "入门岗位的工资预算可能上调",
+        "assumption": "雇主在生效日后提交适用新算法的 LCA。",
+        "effects": "雇主用岗位所在地的新工资数据核算最低线。有些岗位会涨薪，有些雇主会缩减担保。",
+        "signals": "LCA 递交日期、所用工资数据、岗位和地区。"
       },
       {
-        name: '涨幅或过渡期调整',
-        headline: '成本照样上升，但有更多时间调整',
-        assumption: '最终规则降低涨幅，或者给出像样的过渡期。',
-        effects:
-          '雇主可以分阶段调整招聘和工资；什么时候递交申请，会影响你按哪套标准算。',
-        signals: '是否分阶段实施、在办申请怎么算、从哪天开始。',
+        "name": "延期或换雇主",
+        "headline": "需要新的 LCA 时再核工资",
+        "assumption": "现有 H-1B 员工办延期或换雇主，雇主需要提交新的 LCA。",
+        "effects": "新递交的 LCA 如果符合新规则的适用条件，雇主须按新工资计算。",
+        "signals": "是否需要新的 LCA、递交日期和已有工资认定。"
       },
       {
-        name: '暂未定稿',
-        headline: '工资成本暂时不变，雇主留有余地',
-        assumption: 'DOL 继续审阅或重写提案。',
-        effects: '眼前压力小一些，但做多年担保计划时仍要预留涨薪空间。',
-        signals: "劳工部何时公布最终条文和过渡安排。",
-      },
+        "name": "PERM 工资认定",
+        "headline": "生效日决定用哪套算法",
+        "assumption": "雇主准备向劳工部提交工资认定。",
+        "effects": "生效日起提交的请求用新算法。生效前已经批准的工资认定继续按原结果执行。",
+        "signals": "工资认定原申请的递交日期和有效期。"
+      }
     ],
     scope: [
       {
-        "label": "涉及哪些签证",
-        "text": "H-1B、H-1B1、E-3 和 PERM 的最低工资要求。"
+        "label": "适用范围",
+        "text": "H-1B、H-1B1、E-3 的 LCA 和 PERM 工资认定。"
       },
       {
-        "label": "提议的新标准",
-        "text": "四个等级提高到同地区同职业工资的约第 34、52、70、88 百分位。"
+        "label": "四档新标准",
+        "text": "一级和四级为第 34、88 百分位。二级和三级在两者的工资之间等距计算，约为第 52、70 百分位。"
       },
       {
-        "label": "现在用哪个标准",
-        "text": "现行工资标准照常适用。新标准从哪天起、对哪些申请适用，由最终规则写明。"
+        "label": "哪些申请按新标准",
+        "text": "生效日起递交的工资认定请求用新算法。此后递交的 LCA，若使用 OEWS 数据，或劳工部的工资认定是在生效日或之后发出、或仍待签发，也用新算法。"
       }
     ],
     milestones: [
@@ -142,51 +141,50 @@ export const prevailingWage: PolicyContent = {
       {
         "date": "2026-12-08",
         "text": "OIRA 完成最终规则审查，登记结果为草案经修改后通过。"
+      },
+      {
+        "date": "2026-12-10",
+        "text": "联邦公报预公开最终文本，保留 3 月提案的四档工资算法和适用条件。"
       }
     ],
     next: [
       {
-        "date": "日期未定",
-        "text": "DOL 公布最终条文、过渡安排和生效日期。"
+        "date": "2026-12-11",
+        "text": "联邦公报排定正式刊登最终规则。"
       },
       {
-        "date": "日期未定",
-        "text": "最终规则公布、到了生效日，新工资标准才开始适用。",
+        "date": "2027-02-09",
+        "text": "若按 12 月 11 日刊登，预计 60 天后生效。",
         "estimate": true
       }
     ],
     process: {
-      detail:
-        "公众评论 5 月 26 日结束。OIRA 12 月 8 日完成最终规则公布前的审查。现行工资标准继续适用。",
-      currentSummary: "白宫审查已完成，等待劳工部公布",
-      waitingFor: "劳工部公布最终规则和生效日期。",
+      "detail": "OIRA 12 月 8 日审完。最终文本 12 月 10 日预公开，排定次日正式刊登。按刊登日算 60 天后生效。",
+      "currentSummary": "最终文本预公开，等待联邦公报正式刊登",
+      "waitingFor": "联邦公报排定 12 月 11 日刊登。按该日期计算，预计 2027 年 2 月 9 日生效。"
     },
   },
   en: {
-    title: 'Proposed Increase to H-1B / PERM Wage Floors',
+    title: "Higher H-1B / PERM Prevailing Wage Floors",
     short: 'H-1B / PERM Wage Floors',
-    searchTitle: "H-1B & PERM Prevailing Wage Increase: Higher DOL Wage Levels",
-    searchDescription: "The H-1B and PERM wage rule cleared White House review. Current levels still apply. The proposal would raise the entry level from about the 17th to the 34th percentile.",
-    status: "White House review complete · Awaiting publication",
+    searchTitle: "H-1B and PERM Prevailing Wages: New Levels and Start Date",
+    searchDescription: "The final H-1B and PERM wage text raises the entry level from about the 17th to the 34th percentile. The rule takes effect 60 days after publication.",
+    status: "Final text released · Not yet in effect",
     effectLabel: 'Not in effect',
     agency: 'DOL',
-    documentId: '1205-AC30',
-    tldr: "When an employer sponsors you for H-1B or a PERM green card, your pay cannot fall below a minimum set by the Department of Labor (DOL). DOL proposes raising that minimum sharply: for entry-level jobs, from “more than about 17% of people in the same job and area earn” to “more than about 34%,” with the other three levels rising too. The White House finished its review on December 8. Current wage levels continue to apply.",
+    documentId: '1205-AC30 · 2026-25225',
+    tldr: "DOL is raising all four wage floors used for H-1B and PERM sponsorship. The entry-level floor rises from about the 17th to the 34th percentile for the same occupation and area. The final text went on public inspection December 10 and is scheduled for publication December 11. The rule takes effect 60 days after publication. Current levels apply until then.",
     tags: ['OPT → H-1B', 'H-1B', 'PERM'],
-    summary:
-      "H-1B, H-1B1, E-3 and PERM all require employers to pay at least a minimum wage, set at four levels according to how much experience and responsibility the job requires. DOL plans to move the four levels from roughly the 17th, 34th, 50th and 67th percentiles of local pay for the job to the 34th, 52nd, 70th and 88th. “34th percentile” means: line up everyone doing this job in the area from lowest to highest paid, and the wage is higher than 34% of them. The White House finished its review on December 8. DOL next publishes the final text, effective date and transition arrangements.",
+    summary: "The final rule raises the four wage levels used for H-1B, H-1B1, E-3 and PERM from roughly the 17th, 34th, 50th and 67th percentiles to about the 34th, 52nd, 70th and 88th. The 34th percentile is higher than about 34% of wages for that occupation in the area. The new method applies to wage determination requests and qualifying LCAs filed on or after the effective date. Previously approved wage determinations, PERM applications and LCAs retain their approvals.",
     audience:
       "Applicants for H-1B, H-1B1 (the work visa for citizens of Singapore and Chile), E-3 (the work visa for Australian citizens) and PERM green cards, and the employers paying them. Students on OPT hoping for H-1B sponsorship should pay particular attention.",
-    caveat:
-      "This proposal sets the minimum wage employers must pay. The wage-weighted H-1B lottery (#04) is a separate rule that is already in effect. The percentiles above come from the March 27 proposal; the published final rule will set the final levels, affected filings and transition arrangements.",
-    background:
-      "When an employer files an LCA (Labor Condition Application) for an H-1B worker, or seeks a wage determination for a PERM green card, it first has to find the job’s “prevailing wage,” which is the minimum. DOL uses the Bureau of Labor Statistics’ OEWS wage data to split pay for each occupation and area into four levels: Level I for entry-level jobs up to Level IV for senior ones. The employer picks the level that matches the job’s requirements and must pay at least that much.\nOn September 19, 2025, a presidential proclamation told DOL to start revising those levels. On March 27, 2026, DOL published the proposal (RIN 1205-AC30), and the 60-day comment period closed May 26. The August 2026 government rulemaking plan still lists it at the proposal stage. Until DOL issues a final rule, wage levels are calculated the current way.\nOn November 6, OIRA received DOL’s draft final rule (RIN 1205-AC30) for review before publication. This is the White House’s review of major rules before release. OIRA concluded its review on December 8 and recorded that the draft changed during review. DOL next publishes the final text and effective date.",
+    caveat: "Previously approved wage determinations, PERM applications and LCAs retain their approvals. If an extension or job change requires a new LCA, check which rules apply to the new filing.",
+    background: "When an employer files a Labor Condition Application (LCA) for H-1B or requests a prevailing wage determination for PERM, it needs the applicable minimum wage for the job. DOL uses Bureau of Labor Statistics OEWS data to set four levels by occupation and area. Under the final rule, Levels I and IV use the 34th and 88th percentiles. Levels II and III are spaced evenly in dollars between the two, corresponding to about the 52nd and 70th percentiles.\nA presidential proclamation directed DOL to revise the levels on September 19, 2025. DOL published its proposal March 27, 2026, and comments closed May 26. The White House's OIRA received the draft final rule November 6 and concluded review December 8. DOL released the final text December 10 and kept the March proposal's regulatory text.\nThe new method starts in full on the effective date. It applies to wage determination requests filed on or after that date. For LCAs filed from that date, the new method applies whenever the employer uses OEWS wage data. It also applies if DOL issued the employer’s wage determination on or after the effective date or the employer still has no determination. Requests to review a wage determination use the method that applied on the original filing date.",
     teaser:
       "Beyond one-time fees, paying more every year would make employers less willing to sponsor.",
     headline:
       "Years of higher salary could become another barrier to sponsorship.",
-    analysis:
-      "If adopted, the employer’s extra cost is salary every year, for years, not a one-time filing fee. For jobs already at the edge of the budget, employers have three choices: pay more, change hiring plans or stop sponsoring. Entry-level jobs are hit hardest, because Level I rises the most (roughly doubling, from about the 17th to the 34th percentile).",
+    analysis: "Higher wage floors can raise the employer’s recurring salary costs. Employers that budgeted around a lower entry-level wage may have to increase offers or adjust hiring plans. The dollar difference depends on the job, location, wage source and salary the employer already pays.",
     impacts: [
       {
         title: 'For job seekers: some jobs may stop offering sponsorship',
@@ -202,65 +200,53 @@ export const prevailingWage: PolicyContent = {
         text: 'When an extension or job change needs a new LCA, your pay is checked against the rules in force then, not just at first sponsorship.',
         examples: [
           'Chen’s pay met the minimum for his last H-1B. A new employer now offers the same salary. If the new standard is in effect and the minimum for this job has gone up, the new employer has to raise the offer. Enough last time may not be enough now.',
-          'Wang’s H-1B and his Labor Condition Application (LCA) both expire soon, and the company wants to extend him for three years, which needs a new LCA. Same company, job and location, but if the new standard applies, his pay is checked against it; if he is below the new minimum, the company must give him a raise, or it cannot extend him at his current pay. Which extensions are covered depends on the final rule and its transition terms.',
+          'Wang’s H-1B and his Labor Condition Application (LCA) both expire soon, and the company wants to extend him for three years, which needs a new LCA. Same company, job and location, but if the new standard applies, his pay is checked against it; if he is below the new minimum, the company must give him a raise, or it cannot extend him at his current pay. The employer checks the new LCA’s filing date and whether it obtained a DOL wage determination before the effective date.',
         ],
       },
       {
         title: 'For green cards: PERM budgets need a rethink',
-        text: 'If PERM wages rise too, employers have to redo salary budgets for the years from work visa to green card.',
+        text: 'For a PERM wage request filed from the effective date, an employer may need to revise its budget using the new wage levels.',
         examples: [
           'Li’s company is starting his PERM green card and budgeted at today’s wage. If the new standard raises the minimum for his job, the company has to redo its salary costs. That is extra pay every year, not a one-time fee, and the company may reconsider whether to continue.',
         ],
       },
     ],
-    outlook:
-      "Our view: the effect will vary a lot by occupation, region and employer budget. The final numbers and any transition period will decide whether costs hit all at once or phase in as new filings come in.",
+    outlook: "Watch for formal publication and DOL filing instructions. The expected effective date is 60 days after formal publication.",
     scenarios: [
       {
-        name: 'Raised as proposed',
-        headline:
-          'Jobs at the edge of the budget lose sponsorship',
-        assumption:
-          'The proposed four wage levels stay mostly as written.',
-        effects:
-          'Some employers will pay more; others will sponsor fewer jobs. Well-funded companies cope more easily.',
-        signals:
-          'The final wage method, who it covers and employers’ salary budgets.',
+        "name": "New job sponsorship",
+        "headline": "Employers may need a higher entry-level budget",
+        "assumption": "The employer files an LCA covered by the new method after the effective date.",
+        "effects": "The employer checks the minimum against the new local wage data. Some will raise pay and some may sponsor fewer positions.",
+        "signals": "LCA filing date, wage data source, occupation and work location."
       },
       {
-        name: 'Smaller increase or longer transition',
-        headline:
-          'Costs still rise, with more time to adjust',
-        assumption:
-          'The final rule lowers the increases or gives a real transition period.',
-        effects:
-          'Employers can phase in hiring and pay changes; when you file decides which standard applies to you.',
-        signals:
-          'Whether it phases in, how pending cases are treated and when it starts.',
+        "name": "Extension or job change",
+        "headline": "A new LCA can trigger a new wage check",
+        "assumption": "A current H-1B worker needs an extension or a new employer, and the employer must file a new LCA.",
+        "effects": "If the filing meets the rule’s applicability conditions, the employer uses the new wage method.",
+        "signals": "Whether a new LCA is required, its filing date and any existing wage determination."
       },
       {
-        name: 'No final rule yet',
-        headline:
-          'Wage costs stay put for now',
-        assumption: 'DOL keeps reviewing or rewrites the proposal.',
-        effects:
-          'Less pressure for now, but multiyear sponsorship plans should still leave room for raises.',
-        signals:
-          "When DOL publishes the final text and transition arrangements.",
-      },
+        "name": "PERM wage determination",
+        "headline": "The effective date determines the method",
+        "assumption": "An employer is preparing to request a wage determination from DOL.",
+        "effects": "Requests filed from the effective date use the revised method. A wage determination approved before then retains its approval.",
+        "signals": "The original filing date and validity of the wage determination."
+      }
     ],
     scope: [
       {
-        "label": "Which visas",
-        "text": "Minimum wage requirements for H-1B, H-1B1, E-3 and PERM."
+        "label": "Who it covers",
+        "text": "LCAs for H-1B, H-1B1 and E-3, and wage determinations for PERM."
       },
       {
-        "label": "Proposed levels",
-        "text": "The four levels would move to about the 34th, 52nd, 70th and 88th percentiles of local pay for the job."
+        "label": "New wage levels",
+        "text": "Levels I and IV use the 34th and 88th percentiles. Levels II and III are evenly spaced in dollars between them, at about the 52nd and 70th percentiles."
       },
       {
-        "label": "What applies now",
-        "text": "Current wage levels still apply. The final rule will say from when, and to which filings, new levels apply."
+        "label": "Which filings use the new method",
+        "text": "New wage determination requests and qualifying LCAs filed from the effective date. An LCA qualifies if it uses OEWS data or if DOL issued the wage determination on or after that date or has yet to issue one."
       }
     ],
     milestones: [
@@ -283,25 +269,27 @@ export const prevailingWage: PolicyContent = {
       {
         "date": "2026-12-08",
         "text": "OIRA concluded final-rule review and recorded that the draft passed with changes."
+      },
+      {
+        "date": "2026-12-10",
+        "text": "The Federal Register released the final text for public inspection, retaining the four-level method and applicability terms from the March proposal."
       }
     ],
     next: [
       {
-        "date": "Date unknown",
-        "text": "DOL publishes the final text, transition arrangements and effective date."
+        "date": "2026-12-11",
+        "text": "The Federal Register schedules formal publication of the final rule."
       },
       {
-        "date": "Date unknown",
-        "text": "New wage levels apply only once a final rule is published and its start date arrives.",
+        "date": "2027-02-09",
+        "text": "Expected effective date, 60 days after publication if the December 11 schedule holds.",
         "estimate": true
       }
     ],
     process: {
-      detail:
-        "Comments closed May 26. OIRA finished reviewing the final rule before publication on December 8. Current wage levels continue to apply.",
-      currentSummary: "White House review complete; awaiting DOL publication",
-      waitingFor:
-        "DOL publishing the final rule and its effective date.",
+      "detail": "OIRA concluded review December 8. The final text went on public inspection December 10, with publication scheduled for the next day. The rule takes effect 60 days after publication.",
+      "currentSummary": "Final text on public inspection; formal publication next",
+      "waitingFor": "The Federal Register schedules publication for December 11. That would put the effective date on February 9, 2027."
     },
   },
 };
