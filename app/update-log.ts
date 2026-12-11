@@ -23,6 +23,39 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-10",
+    "changes": [
+      {
+        "id": "prevailing-wage-final-text-dec10",
+        "category": "#06 H-1B / PERM 最低工资",
+        "title": "劳工部工资最终文本已预公开",
+        "summary": "四档工资约为当地同职业第 34、52、70、88 百分位。",
+        "before": "白宫已审完最终规则，等待公布。",
+        "after": "最终文本排定 12 月 11 日正式刊登，60 天后生效，按排期预计为 2027 年 2 月 9 日。已批准的工资认定、PERM 和 LCA 按原结果执行。",
+        "sources": [
+          {
+            "label": "联邦公报 · 12·10 预公开最终文本",
+            "href": "https://public-inspection.federalregister.gov/2026-25225.pdf"
+          }
+        ]
+      },
+      {
+        "id": "iu-global-cpt-review-resumes-dec10",
+        "category": "#05 CPT 学校追踪",
+        "title": "IU Global 恢复审核和处理 CPT",
+        "summary": "冬假和春季申请使用所在校区更新后的表格。",
+        "before": "IU Global 正在评估 CPT 流程，大部分新申请暂停。",
+        "after": "12 月 10 日，IU Global 恢复审核。学校会联系有待审申请的学生。申请冬假或春季 CPT 的学生须提交新申请。",
+        "sources": [
+          {
+            "label": "IU Global · 12·10 CPT 公告",
+            "href": "https://www.oid.iu.edu/resources/visa-immigration-updates.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "changes": [
       {
@@ -3805,6 +3838,39 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-10",
+    "changes": [
+      {
+        "id": "prevailing-wage-final-text-dec10",
+        "category": "#06 H-1B / PERM wage floors",
+        "title": "Final wage rule text goes on public inspection",
+        "summary": "The four wage levels are about the 34th, 52nd, 70th and 88th percentiles for the occupation and area.",
+        "before": "White House review was complete and publication was pending.",
+        "after": "The final text is scheduled for formal publication December 11 and takes effect 60 days later, expected February 9, 2027. Previously approved wage determinations, PERM applications and LCAs retain their approvals.",
+        "sources": [
+          {
+            "label": "Federal Register · December 10 public-inspection copy",
+            "href": "https://public-inspection.federalregister.gov/2026-25225.pdf"
+          }
+        ]
+      },
+      {
+        "id": "iu-global-cpt-review-resumes-dec10",
+        "category": "#05 CPT school tracker",
+        "title": "IU Global resumes CPT review and processing",
+        "summary": "Students seeking winter break or spring CPT use their campus’s updated forms.",
+        "before": "IU Global was reviewing its CPT procedures, and most new requests were paused.",
+        "after": "On December 10, IU Global resumed review. The university will contact students with pending requests. Students seeking winter break or spring CPT should submit a new request.",
+        "sources": [
+          {
+            "label": "IU Global · December 10 CPT notice",
+            "href": "https://www.oid.iu.edu/resources/visa-immigration-updates.html"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-09",
     "changes": [

@@ -44,6 +44,7 @@ export type RadarPolicy = {
   estimateMonths: [number, number] | null;
   timeConfidence: 'low' | 'very-low' | null;
   estimateExpired: boolean;
+  expectedEffectiveDate?: string;
 };
 
 export const stageLabels: Record<SectorKey, Record<Language, string>> = {
@@ -230,6 +231,14 @@ export function refreshRadarEntry(
           ratings === null ? null : ratings[entry.id],
           entry.estimateScore,
         );
+  const effectiveDate = entry.expectedEffectiveDate;
+  if (effectiveDate) {
+    const { ring, expired } = forecastPlacement([effectiveDate, effectiveDate], today);
+    const timing = expired
+      ? (language === 'zh' ? '预计生效日已过' : 'Expected effective date has passed')
+      : `${language === 'zh' ? '预计生效' : 'Expected effective date'} · ${effectiveDate}`;
+    return { ...entry, ...impact, ring, timing, estimateExpired: expired };
+  }
   if (entry.estimateTiming === null) return { ...entry, ...impact };
   const dates = entry.estimateDates;
   const placement = dates
@@ -310,7 +319,7 @@ export function markRadius(inForce: boolean, compact: boolean) {
 }
 export function timeLabelY(g: RadarGeometry, language: Language, i: number) {
   // The narrow English Today label must leave room for in-force family items.
-  const offset = language === 'en' ? (i === 0 && g.width < 440 ? -5 : 9) : -6;
+  const offset = language === 'en' ? (i === 0 && g.width < 440 ? -6 : 9) : -6;
   return g.cy - g.rings[i] + offset;
 }
 export function timeLabelBoxes(
@@ -374,13 +383,8 @@ export function placePolicies(
   measuredWidths?: number[],
 ) {
   const g = radarGeometry(width);
-  // Labels get a little extra air on each side; marks may still use it
-  // when a cell is crowded, but never overlap the text itself.
-  const labels = timeLabelBoxes(g, language, measuredWidths).map((b) => ({
-    ...b,
-    x: b.x - 3,
-    width: b.width + 6,
-  }));
+  // The placement cost prefers extra clearance around each label when space allows.
+  const labels = timeLabelBoxes(g, language, measuredWidths);
   if (width >= 380) {
     const you = language === 'zh' ? 12 : 22;
     labels.push({ x: g.cx - you / 2, y: g.cy + 8, width: you, height: 13 });

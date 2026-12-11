@@ -18,6 +18,7 @@ type Estimate = {
   why: Record<Language, string>;
   months?: [number, number];
   baseline?: string;
+  expectedEffectiveDate?: string;
 };
 export const personalEstimates: Record<PolicyId, Estimate> = {
   'opt-fee': {
@@ -60,7 +61,8 @@ export const personalEstimates: Record<PolicyId, Estimate> = {
   },
   'prevailing-wage': {
     score: 8,
-    months: [3, 12],
+    baseline: '2026-12-10',
+    expectedEffectiveDate: '2027-02-09',
     why: {
       zh: '更高的最低工资要求会明显增加担保成本，有些岗位可能因此不再担保；具体看地区、职业和工资。',
       en: 'Higher minimum wages would raise sponsorship costs a lot, and some jobs may stop sponsoring; it depends on location, occupation and pay.',
@@ -158,6 +160,7 @@ export function buildPersonalPolicies(
     const estimate = personalEstimates[policy.id];
     const estimateBaseline = estimate.baseline ?? ESTIMATE_BASELINE;
     const inForce = policy.effectState !== 'not-in-effect';
+    const effectiveDate = inForce ? undefined : estimate.expectedEffectiveDate;
     const dates: [string, string] | null =
       !inForce && estimate.months
         ? [
@@ -168,7 +171,9 @@ export function buildPersonalPolicies(
     const litigation = policy.id === 'duration-status' || policy.id === 'cpt-guidance';
     const pausedCpt = policy.id === 'cpt-guidance' && !inForce;
     const longTerm = policy.id === 'h4-ead';
-    const timeReason = pausedCpt
+    const timeReason = effectiveDate
+      ? (zh ? '最终文本规定正式刊登后 60 天生效。按联邦公报排定的 12 月 11 日计算，预计 2027 年 2 月 9 日生效。' : 'The final text takes effect 60 days after publication. Based on the scheduled December 11 publication, the expected effective date is February 9, 2027.')
+      : pausedCpt
       ? (zh ? '法院 11·17 在全国暂停指引，恢复执行的日期未定；后续安排取决于法院命令。' : 'The court stayed the guidance nationwide November 17. Any restart date depends on further court orders.')
       : litigation
       ? zh
@@ -203,15 +208,15 @@ export function buildPersonalPolicies(
             ? '已在执行'
             : 'In force'
         : pausedCpt ? (zh ? '法院暂缓 · 日期未定' : 'Court stay · Date unknown') : '',
-      estimateTiming: (inForce || pausedCpt)
+      estimateTiming: (inForce || pausedCpt || effectiveDate)
         ? null
         : `${zh ? (litigation ? 'AI 情景' : 'AI 预估') : 'AI estimate'} · ${dates?.[0].slice(0, 7)} – ${dates?.[1].slice(0, 7)}`,
       timeReason: inForce ? policy.caveat : timeReason,
       timeSources:
-        inForce || litigation
+        inForce || litigation || effectiveDate
           ? policy.sources.filter((s) => !s.href.includes('uscardforum.com'))
           : historySources.map((s) => ({ label: s[language], href: s.href })),
-      estimateBaseline: dates ? estimateBaseline : null,
+      estimateBaseline: dates || effectiveDate ? estimateBaseline : null,
       estimateDates: dates,
       estimateMonths: null,
       timeConfidence: dates
@@ -220,6 +225,7 @@ export function buildPersonalPolicies(
           : 'low'
         : null,
       estimateExpired: false,
+      expectedEffectiveDate: effectiveDate,
     };
     return refreshRadarEntry(entry, ratings, today, language);
   });

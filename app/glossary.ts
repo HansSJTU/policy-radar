@@ -287,6 +287,14 @@ export const glossaryEntries: GlossaryEntry[] = [
     explanationEn: 'The filing in which an H-1B, H-1B1, or E-3 employer attests to the position, worksite, wage, and labor conditions.',
   },
   {
+    term: 'PWD',
+    aliases: ['工资认定', 'prevailing wage determination'],
+    fullName: 'Prevailing Wage Determination（现行工资认定）',
+    explanation: '劳工部根据岗位、地点和工作要求确定的最低工资。雇主办 PERM 时须先取得这项认定。',
+    fullNameEn: 'Prevailing Wage Determination',
+    explanationEn: 'The Labor Department’s determination of the minimum wage for a job based on its occupation, location and requirements. Employers obtain it before filing for PERM.',
+  },
+  {
     term: 'OEWS',
     fullName: 'Occupational Employment and Wage Statistics（职业就业与工资统计）',
     explanation: '劳工统计局按职业和地区发布的工资数据，DOL 用它计算四级 prevailing wage。',

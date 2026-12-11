@@ -138,6 +138,15 @@ test('personal radar counts only genuine rows even when launch seeds exist', asy
   ]);
 });
 
+test('the final wage text supplies the radar’s expected effective date', () => {
+  const wage = buildPersonalPolicies('en', {}, '2026-12-10')
+    .find(({ id }) => id === 'prevailing-wage');
+  assert.equal(wage.inForce, false);
+  assert.equal(wage.ring, 1);
+  assert.equal(wage.timing, 'Expected effective date · 2027-02-09');
+  assert.match(wage.timeSources[0].href, /2026-25225\.pdf$/);
+});
+
 test('forecasts keep a fixed date range and never turn an elapsed estimate into in-force', () => {
   const first = buildPersonalPolicies('en', {}, '2026-09-30');
   const later = buildPersonalPolicies('en', {}, '2027-02-01');
