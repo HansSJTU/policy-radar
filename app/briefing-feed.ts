@@ -38,7 +38,17 @@ export const briefingEntries: BriefingEntry[] = [
     "en": "California district court hearing on the parties’ requests for a decision on the written record and plaintiffs’ request to proceed as a class, at 2 p.m. Pacific."
   },
   {
+    "id": "prevailing-wage-effective-feb9",
+    "date": "2027-02-09",
+    "policyId": "prevailing-wage",
+    "timing": "upcoming",
+    "availableOn": "2026-12-11",
+    "zh": "H-1B 和 PERM 工资新规生效。当天起递交的工资认定请求和符合条件的 LCA 适用新标准。",
+    "en": "The H-1B and PERM wage rule takes effect. The new levels apply to wage determination requests and qualifying LCAs filed from this date."
+  },
+  {
     "id": "prevailing-wage-expected-effective-feb9",
+    "supersededOn": "2026-12-11",
     "date": "2027-02-09",
     "policyId": "prevailing-wage",
     "timing": "upcoming",
@@ -74,7 +84,17 @@ export const briefingEntries: BriefingEntry[] = [
     "availableOn": "2026-12-03"
   },
   {
+    "id": "prevailing-wage-final-rule-dec11",
+    "date": "2026-12-11",
+    "policyId": "prevailing-wage",
+    "timing": "recent",
+    "availableOn": "2026-12-11",
+    "zh": "联邦公报刊登 H-1B 和 PERM 工资最终规则，确定 2027 年 2 月 9 日起使用新标准。入门档提高到同职业、同地区工资的第 34 百分位。",
+    "en": "The Federal Register published the final H-1B and PERM wage rule, effective February 9, 2027. The entry-level floor rises to the 34th percentile for the occupation and area."
+  },
+  {
     "id": "prevailing-wage-final-publication-dec11",
+    "supersededOn": "2026-12-11",
     "date": "2026-12-11",
     "policyId": "prevailing-wage",
     "timing": "upcoming",

@@ -23,6 +23,109 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-11",
+    "changes": [
+      {
+        "id": "prevailing-wage-final-rule-dec11",
+        "category": "#06 H-1B / PERM 最低工资",
+        "title": "工资最终规则正式刊登",
+        "summary": "生效日确定为 2027 年 2 月 9 日。",
+        "before": "最终文本已公开，排定 12 月 11 日刊登。按排期预计 2027 年 2 月 9 日生效。",
+        "after": "联邦公报 12 月 11 日正式刊登最终规则（91 FR 82032），生效日为 2027 年 2 月 9 日。",
+        "sources": [
+          {
+            "label": "联邦公报 · 12·11 最终规则",
+            "href": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25225.pdf"
+          }
+        ]
+      },
+      {
+        "id": "boston-college-cpt-resumes-dec11",
+        "category": "#05 CPT 学校追踪",
+        "title": "Boston College 恢复审批计入毕业学分的 CPT",
+        "summary": "与学位直接相关、属于课程并计入毕业学分的校外实践可申请。",
+        "before": "学校评估是否恢复原 CPT 办法。非全专业必修实践暂停审批。",
+        "after": "学校 12 月 11 日暂时恢复审批计入毕业学分的实践。必修实训、实地实习和临床实践继续审批。",
+        "sources": [
+          {
+            "label": "Boston College · 12·11 CPT 通知",
+            "href": "https://www.bc.edu/content/bc-web/sites/global-engagement/sites/office-of-international-students-and-scholars/maintain/jcr%3Acontent/bottompar/bc_padded_section/par/bc_news_notes.newsItems.html"
+          }
+        ]
+      },
+      {
+        "id": "george-mason-cpt-degree-requirement",
+        "category": "#05 CPT 学校追踪",
+        "title": "George Mason 恢复受理符合学位要求的选修实习 CPT",
+        "summary": "学校 11 月 23 日更新的标准允许用合格实践满足尚未完成的学位要求。",
+        "before": "只审批全专业学生毕业必修的实践。",
+        "after": "实习、实训、论文研究学分或课程目录列明的必修实践可支持申请。秋春学期通常只批兼职 CPT。",
+        "sources": [
+          {
+            "label": "George Mason OIPS · 11·23 更新的 CPT 资格",
+            "href": "https://oips.gmu.edu/cpt/"
+          }
+        ]
+      },
+      {
+        "id": "georgetown-spring-2027-cpt-processing",
+        "category": "#05 CPT 学校追踪",
+        "title": "Georgetown 开始处理 2027 年春季 CPT",
+        "summary": "符合项目课程要求或相关选修课安排的实践可申请。",
+        "before": "OGS 已向法学院以外的在读 F-1 学生发出 12 月 8 日的资格更新。",
+        "after": "OGS 已开始办理春季申请，要求提交录用信和 CPT 合作协议。",
+        "sources": [
+          {
+            "label": "Georgetown OGS · 春季 CPT 办理说明",
+            "href": "https://internationalservices.georgetown.edu/students/employment/cpt/"
+          }
+        ]
+      },
+      {
+        "id": "ucsd-cpt-webinar-slides-summer-form",
+        "category": "#05 CPT 学校追踪",
+        "title": "UC San Diego 发布冬季 CPT 说明会资料和暑期完成要求",
+        "summary": "暑期用免课方式参加 CPT 的研究生须在秋季开学前提交完成表。",
+        "before": "12 月 11 日冬季 CPT 说明会开放报名。暑期符合条件的研究生可免修 CPT 课程。",
+        "after": "校方已发布说明会幻灯片。暑期免修 CPT 课程的研究生在实习结束后须通过 iServices 提交暑期实习完成表。",
+        "sources": [
+          {
+            "label": "UC San Diego ISEO · CPT 申请说明",
+            "href": "https://iseo.ucsd.edu/student-services/working-in-us/f1-cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "washu-cpt-law-school-research",
+        "category": "#05 CPT 学校追踪",
+        "title": "WashU 更新法学院 CPT 路径",
+        "summary": "JD 学生可修读获准的校外实习课或导师指导的研究课。",
+        "before": "WashU 的 JD 要求列出获准的校外实习课。",
+        "after": "JD 可通过校外实习课或导师指导的研究课申请。JSD 和 LLM 学生走导师指导的研究课，由学院逐项批准。",
+        "sources": [
+          {
+            "label": "WashU OISS · CPT 院系要求",
+            "href": "https://oiss.washu.edu/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "caltech-cpt-public-evidence",
+        "category": "#05 CPT 学校追踪",
+        "title": "Caltech 的 CPT 暂停有校方公开材料",
+        "summary": "秋季说明会资料确认，学校在 8 月联邦指引发布后暂停发出新的 CPT 授权。",
+        "before": "94 条记录：90 条校方公开来源、4 条社区截图。Caltech 暂停有邮件截图。",
+        "after": "94 条记录：91 条校方公开来源、3 条社区截图，涉及 92 所不同学校。Caltech 改用校方公开资料，保留原截图。",
+        "sources": [
+          {
+            "label": "Caltech 国际学生办公室 · 秋季说明会",
+            "href": "https://international.caltech.edu/documents/35614/Planning_for_Summer_Internships.pdf#page=3"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "changes": [
       {
@@ -3838,6 +3941,109 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-11",
+    "changes": [
+      {
+        "id": "prevailing-wage-final-rule-dec11",
+        "category": "#06 H-1B / PERM wage floors",
+        "title": "Final wage rule published",
+        "summary": "The rule sets February 9, 2027 as its effective date.",
+        "before": "The final text was on public inspection, with publication scheduled December 11 and effectiveness expected February 9, 2027.",
+        "after": "The Federal Register published the final rule on December 11 (91 FR 82032). It takes effect February 9, 2027.",
+        "sources": [
+          {
+            "label": "Federal Register · December 11 final rule",
+            "href": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25225.pdf"
+          }
+        ]
+      },
+      {
+        "id": "boston-college-cpt-resumes-dec11",
+        "category": "#05 CPT school tracker",
+        "title": "Boston College resumes approvals for credit-bearing CPT",
+        "summary": "Off-campus training can qualify when it is part of the curriculum, directly related to the degree and earns credit toward it.",
+        "before": "Boston College was reviewing whether to restore its former policy. Training not required of all program students remained paused.",
+        "after": "On December 11, Boston College temporarily resumed approving qualifying credit-bearing training. Required practicums, field placements and clinical placements continue.",
+        "sources": [
+          {
+            "label": "Boston College · December 11 CPT notice",
+            "href": "https://www.bc.edu/content/bc-web/sites/global-engagement/sites/office-of-international-students-and-scholars/maintain/jcr%3Acontent/bottompar/bc_padded_section/par/bc_news_notes.newsItems.html"
+          }
+        ]
+      },
+      {
+        "id": "george-mason-cpt-degree-requirement",
+        "category": "#05 CPT school tracker",
+        "title": "George Mason considers electives that fulfill a degree requirement",
+        "summary": "The November 23 policy update allows qualifying training that meets an outstanding degree requirement.",
+        "before": "Only training required of all students in the degree program was approved.",
+        "after": "Internship, practicum, fieldwork or thesis credit and required training listed in the catalog can qualify. Fall and spring CPT are usually part-time.",
+        "sources": [
+          {
+            "label": "George Mason OIPS · CPT criteria updated November 23",
+            "href": "https://oips.gmu.edu/cpt/"
+          }
+        ]
+      },
+      {
+        "id": "georgetown-spring-2027-cpt-processing",
+        "category": "#05 CPT school tracker",
+        "title": "Georgetown is processing spring 2027 CPT requests",
+        "summary": "Training can qualify through a program’s curriculum requirements or eligible electives.",
+        "before": "OGS had sent a December 8 eligibility update to current F-1 students outside the Law Center.",
+        "after": "OGS is processing spring requests. Applicants submit an offer letter and a CPT cooperative agreement.",
+        "sources": [
+          {
+            "label": "Georgetown OGS · Spring CPT instructions",
+            "href": "https://internationalservices.georgetown.edu/students/employment/cpt/"
+          }
+        ]
+      },
+      {
+        "id": "ucsd-cpt-webinar-slides-summer-form",
+        "category": "#05 CPT school tracker",
+        "title": "UC San Diego posts winter CPT slides and summer completion instructions",
+        "summary": "Graduate students using the summer CPT course exemption must file the completion request before fall classes start.",
+        "before": "Registration was open for the December 11 webinar. Eligible graduate students could use a summer CPT course exemption.",
+        "after": "ISEO posted the webinar slides. Graduate students using the exemption submit the Summer Coop Completion Request in iServices after their employment ends.",
+        "sources": [
+          {
+            "label": "UC San Diego ISEO · CPT instructions",
+            "href": "https://iseo.ucsd.edu/student-services/working-in-us/f1-cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "washu-cpt-law-school-research",
+        "category": "#05 CPT school tracker",
+        "title": "WashU updates Law School CPT pathways",
+        "summary": "JD students can use an eligible externship course or Supervised Research.",
+        "before": "WashU listed an eligible externship course for JD students.",
+        "after": "JD students can use an externship course or Supervised Research. JSD and LLM students can use Supervised Research with case-by-case approval.",
+        "sources": [
+          {
+            "label": "WashU OISS · CPT requirements by school",
+            "href": "https://oiss.washu.edu/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "caltech-cpt-public-evidence",
+        "category": "#05 CPT school tracker",
+        "title": "Caltech’s CPT pause has public university documentation",
+        "summary": "A fall briefing confirms that Caltech paused new CPT authorizations after the August federal guidance.",
+        "before": "94 evidence entries: 90 public university sources and four community reports. The Caltech entry relied on an email screenshot.",
+        "after": "94 evidence entries: 91 public university sources and three community reports, covering 92 distinct institutions. The Caltech entry links the public briefing and retains the screenshot.",
+        "sources": [
+          {
+            "label": "Caltech International Student Programs · Fall briefing",
+            "href": "https://international.caltech.edu/documents/35614/Planning_for_Summer_Internships.pdf#page=3"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-10",
     "changes": [

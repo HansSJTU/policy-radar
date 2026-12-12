@@ -44,7 +44,7 @@ export type RadarPolicy = {
   estimateMonths: [number, number] | null;
   timeConfidence: 'low' | 'very-low' | null;
   estimateExpired: boolean;
-  expectedEffectiveDate?: string;
+  scheduledEffectiveDate?: string;
 };
 
 export const stageLabels: Record<SectorKey, Record<Language, string>> = {
@@ -231,12 +231,12 @@ export function refreshRadarEntry(
           ratings === null ? null : ratings[entry.id],
           entry.estimateScore,
         );
-  const effectiveDate = entry.expectedEffectiveDate;
+  const effectiveDate = entry.scheduledEffectiveDate;
   if (effectiveDate) {
     const { ring, expired } = forecastPlacement([effectiveDate, effectiveDate], today);
     const timing = expired
-      ? (language === 'zh' ? '预计生效日已过' : 'Expected effective date has passed')
-      : `${language === 'zh' ? '预计生效' : 'Expected effective date'} · ${effectiveDate}`;
+      ? (language === 'zh' ? '公布的生效日已过' : 'Published effective date has passed')
+      : `${language === 'zh' ? '公布的生效日' : 'Published effective date'} · ${effectiveDate}`;
     return { ...entry, ...impact, ring, timing, estimateExpired: expired };
   }
   if (entry.estimateTiming === null) return { ...entry, ...impact };

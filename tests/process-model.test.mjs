@@ -46,24 +46,25 @@ test('comment-closed proposals complete comments while the final rule remains a 
 });
 
 
-test('wage final text is available before formal publication and effectiveness', async () => {
+test('wage final rule is published and awaits effectiveness', async () => {
   const { getPolicy } = await import('../app/policy-data.ts');
   for (const language of ['zh', 'en']) {
     const track = getProcessTrack('prevailing-wage', language);
-    assert.equal(track.lastCompletedStage, 3);
-    assert.equal(track.activeStage, 4);
+    assert.equal(track.lastCompletedStage, 4);
+    assert.equal(track.activeStage, null);
     assert.equal(track.nextStage, 5);
     assert.equal(getProcessStageState(track, 3), 'complete');
-    assert.equal(getProcessStageState(track, 4), 'active');
+    assert.equal(getProcessStageState(track, 4), 'complete');
     assert.equal(getProcessStageState(track, 5), 'upcoming');
     const policy = getPolicy('prevailing-wage', language);
     assert.equal(policy.effectState, 'not-in-effect');
-    assert.match(policy.sources[0].href, /public-inspection\.federalregister\.gov\/2026-25225\.pdf$/);
+    assert.match(policy.sources[0].href, /govinfo\.gov\/content\/pkg\/FR-2026-12-11\/pdf\/2026-25225\.pdf$/);
     assert.ok(policy.milestones.some(({ date }) => date === '2026-12-08'));
     assert.ok(policy.milestones.some(({ date }) => date === '2026-12-10'));
-    assert.ok(policy.next.some(({ date }) => date === '2026-12-11'));
-    assert.ok(policy.next.some(({ date, estimate }) => date === '2027-02-09' && estimate));
-    assert.match(track.waitingFor, /12 月 11 日|December 11/);
+    assert.ok(policy.milestones.some(({ date }) => date === '2026-12-11'));
+    assert.ok(!policy.next.some(({ date }) => date === '2026-12-11'));
+    assert.ok(policy.next.some(({ date, estimate }) => date === '2027-02-09' && !estimate));
+    assert.match(track.waitingFor, /2027 年 2 月 9 日|February 9, 2027/);
     assert.ok(policy.milestones.some(({ date }) => date === '2026-11-06'));
     const cpt = getProcessTrack('cpt-guidance', language);
     assert.equal(cpt.litigation.at(-1).status, 'filed');

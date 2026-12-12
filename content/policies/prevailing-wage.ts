@@ -5,15 +5,20 @@ export const prevailingWage: PolicyContent = {
   path: 'H-1B',
   tone: 'amber',
   effectState: 'not-in-effect',
-  checkedOn: "2026-12-10",
+  checkedOn: "2026-12-11",
   related: ['h1b-weighted-selection', 'h1b-fee'],
   process: {
     kind: 'federal-rulemaking',
-    lastCompletedStage: 3,
-    activeStage: 4,
+    lastCompletedStage: 4,
+    activeStage: null,
     nextStage: 5,
   },
   sources: [
+    {
+      href: 'https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25225.pdf',
+      zh: '联邦公报 · 12·11 最终规则（91 FR 82032）',
+      en: 'Federal Register · December 11 final rule (91 FR 82032)',
+    },
     {
       href: 'https://public-inspection.federalregister.gov/2026-25225.pdf',
       zh: '联邦公报 · 12·10 最终规则预公开文本',
@@ -44,17 +49,17 @@ export const prevailingWage: PolicyContent = {
     title: "H-1B / PERM 最低工资上调",
     short: 'H-1B / PERM 最低工资',
     searchTitle: "H-1B / PERM 最低工资上调：四档标准和生效时间",
-    searchDescription: "H-1B 和 PERM 最低工资最终文本已公开。入门档从约第 17 百分位提高到第 34 百分位。新标准在正式刊登后 60 天生效。",
-    status: "最终文本已公开 · 尚未生效",
+    searchDescription: "H-1B 和 PERM 最低工资最终规则已刊登。入门档从约第 17 百分位提高到第 34 百分位。新标准于 2027 年 2 月 9 日生效。",
+    status: "最终规则已刊登 · 2027 年 2 月 9 日生效",
     effectLabel: '尚未生效',
     agency: 'DOL',
-    documentId: '1205-AC30 · 2026-25225',
-    tldr: "劳工部上调 H-1B 和 PERM 担保使用的四档最低工资。入门档从同地区同职业约第 17 百分位提高到第 34 百分位。最终文本已在 12 月 10 日公开，排定 12 月 11 日正式刊登。刊登后 60 天生效，之前按现行标准办理。",
+    documentId: '91 FR 82032 · 1205-AC30',
+    tldr: "劳工部上调 H-1B 和 PERM 担保使用的四档最低工资。入门档从同地区同职业约第 17 百分位提高到第 34 百分位。联邦公报 12 月 11 日刊登最终规则。新标准于 2027 年 2 月 9 日生效，此前按现行标准办理。",
     tags: ['OPT → H-1B', 'H-1B', 'PERM'],
-    summary: "最终规则把 H-1B、H-1B1、E-3 和 PERM 使用的四档工资标准从同地区同职业约第 17、34、50、67 百分位，提高到约第 34、52、70、88 百分位。第 34 百分位就是把同地区做同一职业的人按工资从低到高排，门槛高于其中约 34% 的人。新标准用于生效日起提交的相关工资认定和 LCA。已批准的工资认定、PERM 和 LCA 按原结果执行。",
+    summary: "最终规则把 H-1B、H-1B1、E-3 和 PERM 使用的四档工资标准从同地区同职业约第 17、34、50、67 百分位，提高到约第 34、52、70、88 百分位。第 34 百分位就是把同地区做同一职业的人按工资从低到高排，门槛高于其中约 34% 的人。新标准用于 2027 年 2 月 9 日起提交的相关工资认定和 LCA。已批准的工资认定、PERM 和 LCA 按原结果执行。",
     audience: "H-1B、H-1B1（新加坡、智利公民的工作签证）、E-3（澳大利亚公民的工作签证）和 PERM 绿卡的申请人，以及要付工资的雇主。OPT 期间准备找 H-1B 担保的同学尤其要留意。",
     caveat: "已批准的工资认定、PERM 和 LCA 按原结果执行。需要递交新 LCA 的延期或换雇主申请，要按新递交的情形判断。",
-    background: "雇主为 H-1B 递交 LCA（劳工条件申请）、为 PERM 绿卡申请工资认定时，都须先确定岗位的最低工资。劳工部用劳工统计局的 OEWS 工资数据，按职业和地区分四档，一级对应入门岗位，四级对应资深岗位。新规则用第 34 和第 88 百分位定一级和四级，再把两档的工资差额等分，得出中间两级，约为第 52 和第 70 百分位。\n2025 年 9 月 19 日，总统公告要求劳工部调整工资等级。劳工部 2026 年 3 月 27 日公布提案，公众评论于 5 月 26 日截止。白宫 OIRA 11 月 6 日收到最终规则草案，12 月 8 日完成审查。劳工部 12 月 10 日公开最终文本，保留 3 月提案的法规条文。\n新算法从生效日开始一次性适用。自该日起提交的工资认定请求按新规则处理。生效日起递交的 LCA 分两种情形用新算法。一是用 OEWS 工资数据。二是雇主在生效日或之后拿到劳工部工资认定，或到递交 LCA 时仍没有这份认定。要求复核工资认定时，以原申请日适用的算法为准。",
+    background: "雇主为 H-1B 递交 LCA（劳工条件申请）、为 PERM 绿卡申请工资认定时，都须先确定岗位的最低工资。劳工部用劳工统计局的 OEWS 工资数据，按职业和地区分四档，一级对应入门岗位，四级对应资深岗位。新规则用第 34 和第 88 百分位定一级和四级，再把两档的工资差额等分，得出中间两级，约为第 52 和第 70 百分位。\n2025 年 9 月 19 日，总统公告要求劳工部调整工资等级。劳工部 2026 年 3 月 27 日公布提案，公众评论于 5 月 26 日截止。白宫 OIRA 11 月 6 日收到最终规则草案，12 月 8 日完成审查。劳工部 12 月 10 日公开最终文本，联邦公报于次日正式刊登。最终规则保留 3 月提案的法规条文。\n新算法从生效日开始一次性适用。自该日起提交的工资认定请求按新规则处理。生效日起递交的 LCA 分两种情形用新算法。一是用 OEWS 工资数据。二是雇主在生效日或之后拿到劳工部工资认定，或到递交 LCA 时仍没有这份认定。要求复核工资认定时，以原申请日适用的算法为准。",
     teaser: "除了一次性费用，每年多付的工资也会让雇主更不愿担保。",
     headline: "多年的工资成本，可能成为又一道担保门槛。",
     analysis: "雇主因新标准增加的是持续的工资成本。入门岗位如果原先按较低的工资档位做预算，雇主可能需要提高 offer 或调整招聘计划。实际差额由岗位、地区、工资数据和雇主现有薪资决定。",
@@ -83,7 +88,7 @@ export const prevailingWage: PolicyContent = {
         ],
       },
     ],
-    outlook: "接下来看正式刊登日期和劳工部办理指引。预计生效日按正式刊登后 60 天计算。",
+    outlook: "接下来看劳工部何时更新申请指引和工资查询工具。新标准从 2027 年 2 月 9 日起适用。",
     scenarios: [
       {
         "name": "新岗位担保",
@@ -145,41 +150,40 @@ export const prevailingWage: PolicyContent = {
       {
         "date": "2026-12-10",
         "text": "联邦公报预公开最终文本，保留 3 月提案的四档工资算法和适用条件。"
+      },
+      {
+        "date": "2026-12-11",
+        "text": "联邦公报正式刊登最终规则（91 FR 82032），生效日为 2027 年 2 月 9 日。"
       }
     ],
     next: [
       {
-        "date": "2026-12-11",
-        "text": "联邦公报排定正式刊登最终规则。"
-      },
-      {
         "date": "2027-02-09",
-        "text": "若按 12 月 11 日刊登，预计 60 天后生效。",
-        "estimate": true
+        "text": "新工资标准开始适用于当天及以后递交的相关工资认定和 LCA。"
       }
     ],
     process: {
-      "detail": "OIRA 12 月 8 日审完。最终文本 12 月 10 日预公开，排定次日正式刊登。按刊登日算 60 天后生效。",
-      "currentSummary": "最终文本预公开，等待联邦公报正式刊登",
-      "waitingFor": "联邦公报排定 12 月 11 日刊登。按该日期计算，预计 2027 年 2 月 9 日生效。"
+      "detail": "OIRA 12 月 8 日审完。最终文本 12 月 10 日预公开，联邦公报于 12 月 11 日正式刊登。",
+      "currentSummary": "最终规则已刊登，等待生效",
+      "waitingFor": "2027 年 2 月 9 日生效。此前按现行工资标准办理。"
     },
   },
   en: {
     title: "Higher H-1B / PERM Prevailing Wage Floors",
     short: 'H-1B / PERM Wage Floors',
     searchTitle: "H-1B and PERM Prevailing Wages: New Levels and Start Date",
-    searchDescription: "The final H-1B and PERM wage text raises the entry level from about the 17th to the 34th percentile. The rule takes effect 60 days after publication.",
-    status: "Final text released · Not yet in effect",
+    searchDescription: "The final H-1B and PERM wage rule raises the entry level from about the 17th to the 34th percentile. It takes effect February 9, 2027.",
+    status: "Final rule published · Effective February 9, 2027",
     effectLabel: 'Not in effect',
     agency: 'DOL',
-    documentId: '1205-AC30 · 2026-25225',
-    tldr: "DOL is raising all four wage floors used for H-1B and PERM sponsorship. The entry-level floor rises from about the 17th to the 34th percentile for the same occupation and area. The final text went on public inspection December 10 and is scheduled for publication December 11. The rule takes effect 60 days after publication. Current levels apply until then.",
+    documentId: '91 FR 82032 · 1205-AC30',
+    tldr: "DOL is raising all four wage floors used for H-1B and PERM sponsorship. The entry-level floor rises from about the 17th to the 34th percentile for the same occupation and area. The Federal Register published the final rule December 11. It takes effect February 9, 2027. Current levels apply until then.",
     tags: ['OPT → H-1B', 'H-1B', 'PERM'],
-    summary: "The final rule raises the four wage levels used for H-1B, H-1B1, E-3 and PERM from roughly the 17th, 34th, 50th and 67th percentiles to about the 34th, 52nd, 70th and 88th. The 34th percentile is higher than about 34% of wages for that occupation in the area. The new method applies to wage determination requests and qualifying LCAs filed on or after the effective date. Previously approved wage determinations, PERM applications and LCAs retain their approvals.",
+    summary: "The final rule raises the four wage levels used for H-1B, H-1B1, E-3 and PERM from roughly the 17th, 34th, 50th and 67th percentiles to about the 34th, 52nd, 70th and 88th. The 34th percentile is higher than about 34% of wages for that occupation in the area. The new method applies to wage determination requests and qualifying LCAs filed on or after February 9, 2027. Previously approved wage determinations, PERM applications and LCAs retain their approvals.",
     audience:
       "Applicants for H-1B, H-1B1 (the work visa for citizens of Singapore and Chile), E-3 (the work visa for Australian citizens) and PERM green cards, and the employers paying them. Students on OPT hoping for H-1B sponsorship should pay particular attention.",
     caveat: "Previously approved wage determinations, PERM applications and LCAs retain their approvals. If an extension or job change requires a new LCA, check which rules apply to the new filing.",
-    background: "When an employer files a Labor Condition Application (LCA) for H-1B or requests a prevailing wage determination for PERM, it needs the applicable minimum wage for the job. DOL uses Bureau of Labor Statistics OEWS data to set four levels by occupation and area. Under the final rule, Levels I and IV use the 34th and 88th percentiles. Levels II and III are spaced evenly in dollars between the two, corresponding to about the 52nd and 70th percentiles.\nA presidential proclamation directed DOL to revise the levels on September 19, 2025. DOL published its proposal March 27, 2026, and comments closed May 26. The White House's OIRA received the draft final rule November 6 and concluded review December 8. DOL released the final text December 10 and kept the March proposal's regulatory text.\nThe new method starts in full on the effective date. It applies to wage determination requests filed on or after that date. For LCAs filed from that date, the new method applies whenever the employer uses OEWS wage data. It also applies if DOL issued the employer’s wage determination on or after the effective date or the employer still has no determination. Requests to review a wage determination use the method that applied on the original filing date.",
+    background: "When an employer files a Labor Condition Application (LCA) for H-1B or requests a prevailing wage determination for PERM, it needs the applicable minimum wage for the job. DOL uses Bureau of Labor Statistics OEWS data to set four levels by occupation and area. Under the final rule, Levels I and IV use the 34th and 88th percentiles. Levels II and III are spaced evenly in dollars between the two, corresponding to about the 52nd and 70th percentiles.\nA presidential proclamation directed DOL to revise the levels on September 19, 2025. DOL published its proposal March 27, 2026, and comments closed May 26. The White House's OIRA received the draft final rule November 6 and concluded review December 8. DOL released the final text December 10. The Federal Register published it the next day. The final rule kept the March proposal's regulatory text.\nThe new method starts in full on the effective date. It applies to wage determination requests filed on or after that date. For LCAs filed from that date, the new method applies whenever the employer uses OEWS wage data. It also applies if DOL issued the employer’s wage determination on or after the effective date or the employer still has no determination. Requests to review a wage determination use the method that applied on the original filing date.",
     teaser:
       "Beyond one-time fees, paying more every year would make employers less willing to sponsor.",
     headline:
@@ -211,7 +215,7 @@ export const prevailingWage: PolicyContent = {
         ],
       },
     ],
-    outlook: "Watch for formal publication and DOL filing instructions. The expected effective date is 60 days after formal publication.",
+    outlook: "Watch for updates to DOL filing instructions and the wage lookup tool. The new levels apply starting February 9, 2027.",
     scenarios: [
       {
         "name": "New job sponsorship",
@@ -273,23 +277,22 @@ export const prevailingWage: PolicyContent = {
       {
         "date": "2026-12-10",
         "text": "The Federal Register released the final text for public inspection, retaining the four-level method and applicability terms from the March proposal."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "The Federal Register published the final rule (91 FR 82032) with a February 9, 2027 effective date."
       }
     ],
     next: [
       {
-        "date": "2026-12-11",
-        "text": "The Federal Register schedules formal publication of the final rule."
-      },
-      {
         "date": "2027-02-09",
-        "text": "Expected effective date, 60 days after publication if the December 11 schedule holds.",
-        "estimate": true
+        "text": "The new wage levels start to apply to wage determination requests and qualifying LCAs filed on or after this date."
       }
     ],
     process: {
-      "detail": "OIRA concluded review December 8. The final text went on public inspection December 10, with publication scheduled for the next day. The rule takes effect 60 days after publication.",
-      "currentSummary": "Final text on public inspection; formal publication next",
-      "waitingFor": "The Federal Register schedules publication for December 11. That would put the effective date on February 9, 2027."
+      "detail": "OIRA concluded review December 8. The final text went on public inspection December 10. The Federal Register published it December 11.",
+      "currentSummary": "Final rule published, awaiting effective date",
+      "waitingFor": "The new levels take effect February 9, 2027. Current levels apply until then."
     },
   },
 };
