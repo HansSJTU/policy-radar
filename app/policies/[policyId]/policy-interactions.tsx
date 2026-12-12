@@ -1,9 +1,10 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { List as ListIcon, X } from 'lucide-react';
 import { GlossaryText } from '../../glossary-text';
 import type { Language } from '../../language';
+import { useActiveSection } from '../../use-active-section';
 import { useEnterOnChange } from '../../motion';
 import {
   getProcessStageState,
@@ -240,47 +241,9 @@ export function PolicyPicker({
   );
 }
 
-/** The section whose top has passed the reading line, updated on scroll and resize. */
-function useActiveSection(sections: [string, string][]) {
-  const [active, setActive] = useState(sections[0]?.[0]);
-  useEffect(() => {
-    const elements = sections
-      .map(([id]) => document.getElementById(id))
-      .filter((el): el is HTMLElement => el !== null);
-    let frame = 0;
-    const update = () => {
-      frame = 0;
-      const readingLine = Math.min(window.innerHeight * 0.3, 180);
-      let current = elements[0]?.id;
-      for (const element of elements) {
-        if (element.getBoundingClientRect().top <= readingLine)
-          current = element.id;
-        else break;
-      }
-      // At the end of the page the last short sections never reach the line.
-      const bottom = window.innerHeight + window.scrollY;
-      if (bottom >= document.documentElement.scrollHeight - 4)
-        current = elements[elements.length - 1]?.id ?? current;
-      if (current) setActive(current);
-    };
-    const schedule = () => {
-      if (!frame) frame = requestAnimationFrame(update);
-    };
-    const observer = new ResizeObserver(schedule);
-    elements.forEach((element) => observer.observe(element));
-    window.addEventListener('scroll', schedule, { passive: true });
-    window.addEventListener('resize', schedule);
-    window.addEventListener('hashchange', schedule);
-    schedule();
-    return () => {
-      cancelAnimationFrame(frame);
-      observer.disconnect();
-      window.removeEventListener('scroll', schedule);
-      window.removeEventListener('resize', schedule);
-      window.removeEventListener('hashchange', schedule);
-    };
-  }, [sections]);
-  return active;
+function usePolicySection(sections: [string, string][]) {
+  const ids = useMemo(() => sections.map(([id]) => id), [sections]);
+  return useActiveSection(ids);
 }
 
 export function PolicyDirectory({
@@ -290,7 +253,7 @@ export function PolicyDirectory({
   sections: [string, string][];
   language: Language;
 }) {
-  const active = useActiveSection(sections);
+  const active = usePolicySection(sections);
   return (
     <nav
       className="pd-directory"
@@ -359,7 +322,7 @@ export function PolicyReadingPill({
   sections: [string, string][];
   language: Language;
 }) {
-  const active = useActiveSection(sections);
+  const active = usePolicySection(sections);
   const progress = useReadingProgress('.pd-main');
   const sheet = useRef<HTMLDialogElement>(null);
   const pill = useRef<HTMLButtonElement>(null);

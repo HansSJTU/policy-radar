@@ -1,5 +1,4 @@
 import type { ReactNode } from 'react';
-import { Radar } from 'lucide-react';
 
 import { GitHubProjectLink } from './github-link';
 import type { Language } from './language';
@@ -17,7 +16,7 @@ export function SiteFooter({
   return (
     <footer className="site-footer">
       <div className="site-footer-brand">
-        <span className="brand-mark"><Radar aria-hidden="true" /></span>
+        <span className="brand-mark" aria-hidden="true" />
         <strong>{ui.brand}</strong>
       </div>
       {children ? <div className="footer-notes">{children}</div> : null}

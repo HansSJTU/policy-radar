@@ -5,15 +5,15 @@
   --ink-soft: #40524d;
   --muted: #5d6e69;
   --faint: #84958f;
-  --paper: #f6f8f3;
-  --paper-2: #eaf1ec;
+  --paper: #f9f9f5;
+  --paper-2: #edf2ee;
   --card: #ffffff;
-  --line: #dfe8e2;
+  --line: #dfe6df;
   --line-strong: #c3d2ca;
 
   /* Accent: fills, text on light, and the soft tint behind it. */
-  --accent: #0a8572;
-  --accent-ink: #0a6b5c;
+  --accent: #087b69;
+  --accent-ink: #086758;
   --accent-soft: #d9f3ec;
   /* Older rules call the accent --blue (links, focus, current). */
   --blue: var(--accent-ink);
@@ -70,6 +70,7 @@
   --scrim-filter: blur(10px) saturate(1.4);
 
   /* Type. Monospace is for dates, identifiers and values only. */
+  --font-display: Georgia, "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "STSong", "SimSun", serif;
   --font-ui: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
   --font-num: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
   --fs-display: clamp(2rem, 1.45rem + 2.4vw, 3.25rem);
@@ -85,7 +86,7 @@
   --page-max: 1192px;
   --page-gutter: 24px;
   --page-inline: max(var(--page-gutter), calc((100vw - var(--page-max)) / 2));
-  --site-header-height: 64px;
+  --site-header-height: 72px;
 
   /* Motion. */
   --motion-ease: cubic-bezier(.22, 1, .36, 1);

@@ -1,19 +1,21 @@
 'use client';
 
-import { useEffect, useState, type ReactNode } from 'react';
+import { Fragment, useEffect, useState, type ReactNode } from 'react';
 import { flushSync } from 'react-dom';
-import { ArrowUpRight, ChevronDown } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, CalendarDays, ChevronDown, FileText, History, Landmark, Radar } from 'lucide-react';
 import { animateDisclosure } from './disclosure-animation';
 import { GlossaryText } from './glossary-text';
+import { Harbor } from './harbor';
 import { VisitorTracker } from '@/components/visitor-tracker';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import { LanguageProvider } from './language-context';
 import type { Language } from './language';
 import { policyHref, legacyPolicyHref } from './policy-links';
-import { filterByPath, POLICY_PATHS, type PathFilter } from './policy-paths';
+import { filterByPath, POLICY_PATHS, type PathFilter, type PolicyPath } from './policy-paths';
 import { ShareButton } from '@/app/share-button';
 import { SiteFooter } from './site-footer';
 import { SiteHeader } from './site-header';
+import { useActiveSection } from './use-active-section';
 import {
   CommunityImpactRating,
   useCommunityImpactRatings,
@@ -25,6 +27,22 @@ import { PolicyCard } from './policy-card';
 import { homeCopy } from './home-copy';
 import type { CommunitySchool, VerifiedSchool } from './cpt-schools';
 import type { HomeBriefingRow, HomePathColumn, HomeView } from './home-view';
+
+const HOME_SECTIONS = ['top', 'ranking', 'cpt-schools'];
+
+function HomeHeader({ language, path }: { language: Language; path: PathFilter }) {
+  const section = useActiveSection(HOME_SECTIONS);
+  return (
+    <SiteHeader
+      language={language}
+      current="home"
+      homeSection={section === 'ranking' ? 'policies' : section === 'cpt-schools' ? 'schools' : 'home'}
+      languageAction="/"
+      languageHidden={path === 'all' ? {} : { path }}
+      share={<ShareButton language={language} />}
+    />
+  );
+}
 
 function BriefingRow({ item, view, language, selectedPath }: {
   item: HomeBriefingRow;
@@ -40,7 +58,7 @@ function BriefingRow({ item, view, language, selectedPath }: {
     >
       <time dateTime={item.date}>{item.date.slice(5).replace('-', '·')}</time>
       <strong>
-        <span className="briefing-title-text">#{String(item.rank).padStart(2, '0')} {item.policy}</span>
+        <span className="briefing-title-text">{item.policy}</span>
         <span className="briefing-tag" data-path={item.path}>{item.path}</span>
       </strong>
       <span><GlossaryText text={item.summary} /></span>
@@ -86,12 +104,76 @@ function RoutePolicyLink({ policy, language, onNavigate }: {
       }}
       className="route-policy"
     >
-      <span>#{String(policy.rank).padStart(2, '0')}</span>
-      <strong>{policy.short}</strong>
-      <span className="route-policy-kind" data-kind={policy.kind}>{policy.label}</span>
+      <span className="route-policy-meta">
+        <span>#{String(policy.rank).padStart(2, '0')}</span>
+        {policy.label}
+      </span>
+      <strong>{policy.short}<ArrowUpRight aria-hidden="true" /></strong>
       <small><GlossaryText text={policy.status} /></small>
-      <ArrowUpRight aria-hidden="true" />
     </a>
+  );
+}
+
+function RouteMap({ paths, language, selected, onSelect, onNavigate }: {
+  paths: HomePathColumn[];
+  language: Language;
+  selected: PathFilter;
+  onSelect: (path: PathFilter) => void;
+  onNavigate: (id: string) => void;
+}) {
+  const [expanded, setExpanded] = useState<PolicyPath | null>(null);
+  const ui = homeCopy[language];
+  return (
+    <div className="route-map-shell">
+      <div className="route-map-head">
+        <div><h2>{ui.routeTitle}</h2><span>{ui.routeHint}</span></div>
+        <button type="button" onClick={() => onSelect('all')}>{ui.showAll}<ArrowRight aria-hidden="true" /></button>
+      </div>
+      <section className="route-map" aria-label={ui.routeAria}>
+        {paths.map(({ key, policies, subtitle }) => {
+          const [first, ...rest] = policies;
+          const open = expanded === key;
+          return (
+            <Fragment key={key}>
+              <section className="route-stage-column" data-path={key} aria-label={key}>
+                <button
+                  type="button"
+                  className={`route-stage ${selected === key ? 'active' : ''}`}
+                  aria-pressed={selected === key}
+                  onClick={() => onSelect(key)}
+                >
+                  <strong>{key}<ArrowRight aria-hidden="true" /></strong>
+                  <small>{subtitle}</small>
+                </button>
+                <div className="stage-policies">
+                  {first && <RoutePolicyLink policy={first} language={language} onNavigate={onNavigate} />}
+                  {rest.length > 0 && (
+                    <button
+                      type="button"
+                      className="route-more"
+                      aria-controls={`more-${key}`}
+                      aria-expanded={open}
+                      onClick={() => setExpanded(open ? null : key)}
+                    >
+                      <span className="visually-hidden">{key} </span>
+                      {open ? ui.collapse : ui.morePolicies(rest.length)}
+                      <ChevronDown aria-hidden="true" />
+                    </button>
+                  )}
+                </div>
+              </section>
+              {rest.length > 0 && (
+                <div className="route-expanded" id={`more-${key}`} data-path={key} hidden={!open}>
+                  {rest.map((policy) => (
+                    <RoutePolicyLink policy={policy} language={language} onNavigate={onNavigate} key={policy.id} />
+                  ))}
+                </div>
+              )}
+            </Fragment>
+          );
+        })}
+      </section>
+    </div>
   );
 }
 
@@ -134,6 +216,7 @@ export default function Home({ view, language, initialPath = 'all' }: {
     const url = new URL(window.location.href);
     if (path === 'all') url.searchParams.delete('path');
     else url.searchParams.set('path', path);
+    url.hash = 'ranking';
     window.history.replaceState(null, '', url);
     window.requestAnimationFrame(() => {
       document.getElementById('ranking')?.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
@@ -151,65 +234,52 @@ export default function Home({ view, language, initialPath = 'all' }: {
     <TooltipProvider closeDelay={40} delay={0}>
       <VisitorTracker />
       <NiulaiEffect triggerToken={niulaiTriggerToken} />
-      <main>
-      <SiteHeader
-        language={language}
-        current="home"
-        languageAction="/"
-        languageHidden={selectedPath === 'all' ? {} : { path: selectedPath }}
-        share={<ShareButton language={language} />}
-        checkedOn={view.updatedOn}
-      />
+      <main lang={language === 'zh' ? 'zh-CN' : 'en'}>
+      <HomeHeader language={language} path={selectedPath} />
 
       <section className="workspace-hero" id="top">
         <div className="workspace-title">
-          <h1>{ui.heroTitle}<em>{ui.heroTitleAccent}</em></h1>
-          <p>{ui.heroCount(view.policies.length, view.schools.verified.length + view.schools.community.length)}</p>
+          <Harbor />
+          <div className="workspace-copy">
+            <p className="workspace-date">
+              {ui.updated} <time dateTime={view.updatedOn}>{view.updatedOn.replaceAll('-', '.')}</time> · {ui.eastern}
+            </p>
+            <h1>{ui.heroTitle}<em>{ui.heroTitleAccent}</em></h1>
+            <div className="workspace-counts">
+              <a href={selectedPath === 'all' ? '#ranking' : `/?lang=${language}#ranking`} onClick={(event) => {
+                if (selectedPath === 'all' || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                selectRankingPath('all');
+              }}>
+                <FileText aria-hidden="true" />
+                <strong>{view.policies.length}</strong> {ui.policies}
+              </a>
+              <a href="#cpt-schools">
+                <Landmark aria-hidden="true" />
+                <strong>{view.schools.verified.length + view.schools.community.length}</strong> {ui.records}
+              </a>
+            </div>
+            <a className="workspace-radar" href={`/radar?lang=${language}`}>
+              <Radar aria-hidden="true" />
+              {ui.myRadar}
+              <ArrowRight aria-hidden="true" />
+            </a>
+          </div>
         </div>
 
-        <div className="route-map-shell">
-          <div className="route-map-head">
-            <div><strong>{ui.routeTitle}</strong><span>{ui.routeHint}</span></div>
-            {selectedPath !== 'all' && <button type="button" onClick={() => selectRankingPath('all')}>{ui.showAll}</button>}
-          </div>
-          <div className="route-map" aria-label={ui.routeAria}>
-            {view.paths.map((stage) => (
-              <section className="route-stage-column" data-path={stage.key} key={stage.key}>
-                <button
-                  type="button"
-                  className={`route-stage ${selectedPath === stage.key ? 'active' : ''}`}
-                  aria-pressed={selectedPath === stage.key}
-                  onClick={() => selectRankingPath(stage.key)}
-                >
-                  <span>{stage.number}</span>
-                  <strong>{stage.key}</strong>
-                  <small>{stage.subtitle}</small>
-                </button>
-                <div className="stage-policies">
-                  {stage.policies.slice(0, 2).map((policy) => (
-                    <RoutePolicyLink policy={policy} language={language} onNavigate={navigateToPolicy} key={policy.id} />
-                  ))}
-                  {stage.policies.length > 2 && (
-                    <details className="route-more" ref={animateDisclosure}>
-                      <summary>{ui.morePolicies(stage.policies.length - 2)}<ChevronDown aria-hidden="true" /></summary>
-                      <div className="disclosure-content">
-                        {stage.policies.slice(2).map((policy) => (
-                          <RoutePolicyLink policy={policy} language={language} onNavigate={navigateToPolicy} key={policy.id} />
-                        ))}
-                      </div>
-                    </details>
-                  )}
-                </div>
-              </section>
-            ))}
-          </div>
-        </div>
+        <RouteMap
+          paths={view.paths}
+          language={language}
+          selected={selectedPath}
+          onSelect={selectRankingPath}
+          onNavigate={navigateToPolicy}
+        />
       </section>
 
       <section className="briefing-board" aria-label={ui.briefingAria}>
         <article className="briefing-panel briefing-recent">
           <header>
-            <h2>{ui.recent}</h2>
+            <h2><History aria-hidden="true" />{ui.recent}</h2>
             <small>{view.briefing.dates.recent}</small>
           </header>
           <BriefingList
@@ -223,7 +293,7 @@ export default function Home({ view, language, initialPath = 'all' }: {
 
         <article className="briefing-panel briefing-upcoming">
           <header>
-            <h2>{ui.upcoming}</h2>
+            <h2><CalendarDays aria-hidden="true" />{ui.upcoming}</h2>
             <small>{view.briefing.dates.upcoming}</small>
           </header>
           <BriefingList
