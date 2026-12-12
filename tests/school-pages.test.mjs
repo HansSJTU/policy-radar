@@ -38,9 +38,11 @@ test('school page titles lead with the school and CPT, as readers search', () =>
   assert.equal(cmu.title, 'Carnegie Mellon University (CMU) CPT 政策：暂未改变｜留美路径雷达');
   const cwru = schoolMetadata(getSchoolPage('case-western-reserve-university', 'zh'), 'zh');
   assert.equal(cwru.title, 'Case Western Reserve University (CWRU) CPT 政策：收紧｜留美路径雷达');
-  // An email-screenshot record states no status in its title.
   const caltech = schoolMetadata(getSchoolPage('caltech', 'en'), 'en');
-  assert.equal(caltech.title, 'Caltech CPT Policy | Stay Path Radar');
+  assert.equal(caltech.title, 'Caltech CPT Policy: Some CPT paused | Stay Path Radar');
+  // An email-screenshot record states no status in its title.
+  const purdueEce = schoolMetadata(getSchoolPage('purdue-ece', 'en'), 'en');
+  assert.equal(purdueEce.title, 'Purdue ECE CPT Policy | Stay Path Radar');
 
   for (const id of SCHOOL_IDS) {
     for (const language of ['zh', 'en']) {
@@ -71,7 +73,9 @@ test('school structured data names the school and its last check', () => {
   assert.equal(data.about.name, 'Massachusetts Institute of Technology (MIT)');
   assert.equal(data.dateModified, school.checkedOn);
   assert.equal(data.citation[0].url, school.href);
-  assert.equal('citation' in schoolJsonLd(getSchoolPage('caltech', 'en'), 'en'), false);
+  const caltech = getSchoolPage('caltech', 'en');
+  assert.equal(schoolJsonLd(caltech, 'en').citation[0].url, caltech.href);
+  assert.equal('citation' in schoolJsonLd(getSchoolPage('purdue-ece', 'en'), 'en'), false);
 });
 
 test('the home CPT tracker links to the school pages without bundling school data', async () => {

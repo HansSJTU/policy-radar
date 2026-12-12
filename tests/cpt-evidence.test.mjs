@@ -8,12 +8,12 @@ const source = await readFile(new URL('../app/home-copy.ts', import.meta.url), '
 
 const screenshotEvidence = {
   'UNC–Chapel Hill': ['/cpt-evidence/cpt_unc.jpeg'],
-  Caltech: ['/cpt-evidence/cpt_caltech.jpeg'],
   'Purdue ECE': ['/cpt-evidence/cpt_purdue.jpeg'],
   'Goldey-Beacom College': ['/cpt-evidence/cpt_goldey_beacom.jpeg'],
 };
 
 const verifiedForumEvidence = {
+  Caltech: ['/cpt-evidence/cpt_caltech.jpeg'],
   'Purdue University (ISS)': ['/cpt-evidence/cpt_purdue_iss.jpeg'],
 
   UCLA: ['/cpt-evidence/cpt_ucla.jpeg'],
@@ -88,6 +88,9 @@ test('current CPT status evidence is grouped without overstating public verifica
   assert.ok(verifiedSchools.some(({ school }) => school === 'Trine University'));
   assert.ok(verifiedSchools.some(({ school }) => school === 'Massachusetts Institute of Technology (MIT)'));
   assert.equal(communitySchools.some(({ school }) => school === 'Massachusetts Institute of Technology (MIT)'), false);
+  const caltech = verifiedSchools.find(({ id }) => id === 'caltech');
+  assert.equal(caltech.href, 'https://international.caltech.edu/documents/35614/Planning_for_Summer_Internships.pdf#page=3');
+  assert.equal(communitySchools.some(({ id }) => id === 'caltech'), false);
   assert.ok(communitySchools.some(({ school }) => school === 'Purdue ECE'));
   assert.ok(verifiedSchools.some(({ school }) => school === 'Purdue University (ISS)'));
   assert.equal(communitySchools.some(({ school }) => school === 'Purdue University (ISS)'), false);
