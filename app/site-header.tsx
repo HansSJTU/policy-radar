@@ -1,5 +1,4 @@
 import type { ReactNode } from 'react';
-import { Radar } from 'lucide-react';
 
 import { GitHubProjectLink } from './github-link';
 import { brandHomeLabel, type Language } from './language';
@@ -12,6 +11,7 @@ export type SitePage = 'home' | 'radar' | 'updates' | 'stats' | 'policy' | 'scho
 type SiteHeaderProps = {
   language: Language;
   current: SitePage;
+  homeSection?: 'home' | 'policies' | 'schools';
   /** Path the language form submits to when JavaScript is unavailable. */
   languageAction: string;
   /** Query values to keep when the language changes. */
@@ -25,16 +25,19 @@ type SiteHeaderProps = {
 export function SiteHeader({
   language,
   current,
+  homeSection = 'home',
   languageAction,
   languageHidden,
   share,
   checkedOn,
 }: SiteHeaderProps) {
   const ui = siteCopy[language];
+  const active = current === 'home' ? homeSection : current === 'policy' ? 'policies' : current;
   const home = `/?lang=${language}`;
   // On the home page these are same-document anchors, so they scroll instead of reloading.
   const homeAnchor = (id: string) => (current === 'home' ? `#${id}` : `${home}#${id}`);
   const links: { id: string; href: string; label: string }[] = [
+    { id: 'home', href: homeAnchor('top'), label: ui.home },
     { id: 'policies', href: homeAnchor('ranking'), label: ui.policies },
     { id: 'schools', href: homeAnchor('cpt-schools'), label: ui.cptSchools },
     { id: 'radar', href: `/radar?lang=${language}`, label: ui.radar },
@@ -49,7 +52,7 @@ export function SiteHeader({
         href={current === 'home' ? '#top' : home}
         aria-label={brandHomeLabel(language)}
       >
-        <span className="brand-mark"><Radar aria-hidden="true" /></span>
+        <span className="brand-mark" aria-hidden="true" />
         <span>{ui.brand}</span>
       </a>
       <nav className="nav-links" aria-label={ui.nav}>
@@ -57,7 +60,7 @@ export function SiteHeader({
           <a
             key={link.id}
             href={link.href}
-            aria-current={link.id === current ? 'page' : undefined}
+            aria-current={link.id === active ? (current === 'home' ? 'location' : 'page') : undefined}
           >
             {link.label}
           </a>
@@ -73,7 +76,8 @@ export function SiteHeader({
           hidden={languageHidden}
         />
         <MobileSiteMenu
-          current={current === 'policy' ? 'home' : current}
+          current={active}
+          homeHref={current === 'home' ? '' : home}
           language={language}
         />
         {checkedOn && (

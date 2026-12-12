@@ -8,12 +8,14 @@ import {
   FileText,
   GitFork,
   GraduationCap,
+  House,
   Menu,
   Radar,
 } from 'lucide-react';
 
 import { getGitHubProjectLink } from '@/app/github-project';
 import type { Language } from '@/app/language';
+import { siteCopy } from '@/app/site-copy';
 import {
   Popover,
   PopoverContent,
@@ -21,7 +23,8 @@ import {
 } from '@/components/ui/popover';
 
 type MobileSiteMenuProps = {
-  current: 'home' | 'updates' | 'stats' | 'radar' | 'schools';
+  current: 'home' | 'updates' | 'stats' | 'radar' | 'schools' | 'policies';
+  homeHref: string;
   language: Language;
 };
 
@@ -34,31 +37,36 @@ type MenuItem = {
   external?: boolean;
 };
 
-export function MobileSiteMenu({ current, language }: MobileSiteMenuProps) {
+export function MobileSiteMenu({ current, language, homeHref }: MobileSiteMenuProps) {
   const [open, setOpen] = useState(false);
   const english = language === 'en';
-  const home = `/?lang=${language}`;
   const github = getGitHubProjectLink(language);
-  const copy = english
-    ? { label: 'Open site menu', title: 'Navigate', policies: 'Policies', schools: 'CPT Schools', updates: 'Updates', stats: 'Traffic' }
-    : { label: '打开网站菜单', title: '页面导航', policies: '政策', schools: 'CPT 学校', updates: '更新记录', stats: '访问统计' };
+  const copy = siteCopy[language];
   const items: MenuItem[] = [
+    {
+      id: 'home',
+      label: copy.home,
+      href: `${homeHref}#top`,
+      icon: <House aria-hidden="true" />,
+      current: current === 'home',
+    },
     {
       id: 'policies',
       label: copy.policies,
-      href: `${home}#ranking`,
+      href: `${homeHref}#ranking`,
       icon: <FileText aria-hidden="true" />,
+      current: current === 'policies',
     },
     {
       id: 'schools',
-      label: copy.schools,
-      href: `${home}#cpt-schools`,
+      label: copy.cptSchools,
+      href: `${homeHref}#cpt-schools`,
       icon: <GraduationCap aria-hidden="true" />,
       current: current === 'schools',
     },
     {
       id: 'radar',
-      label: english ? 'My radar' : '我的雷达',
+      label: copy.radar,
       href: `/radar?lang=${language}`,
       icon: <Radar aria-hidden="true" />,
       current: current === 'radar',
@@ -91,7 +99,7 @@ export function MobileSiteMenu({ current, language }: MobileSiteMenuProps) {
       <PopoverTrigger
         id="site-menu-trigger"
         className="mobile-menu-trigger"
-        aria-label={copy.label}
+        aria-label={english ? 'Open site menu' : '打开网站菜单'}
       >
         <Menu aria-hidden="true" />
       </PopoverTrigger>
@@ -101,8 +109,8 @@ export function MobileSiteMenu({ current, language }: MobileSiteMenuProps) {
         side="bottom"
         sideOffset={10}
       >
-        <strong className="mobile-site-menu-title">{copy.title}</strong>
-        <nav aria-label={copy.title}>
+        <strong className="mobile-site-menu-title">{copy.nav}</strong>
+        <nav aria-label={copy.nav}>
           {items.map((item) => (
             <a
               className={item.current ? 'active' : undefined}
@@ -110,7 +118,7 @@ export function MobileSiteMenu({ current, language }: MobileSiteMenuProps) {
               key={item.id}
               target={item.external ? '_blank' : undefined}
               rel={item.external ? 'noreferrer' : undefined}
-              aria-current={item.current ? 'page' : undefined}
+              aria-current={item.current ? (homeHref ? 'page' : 'location') : undefined}
               onClick={() => setOpen(false)}
             >
               <span>{item.icon}</span>

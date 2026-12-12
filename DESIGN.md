@@ -62,6 +62,8 @@ H-1B 的子阶段划分：
 
 风格约定：
 
+- 2026-12-12 延续薄荷配色，页首采用衬线标题和港湾版画。首页的航线和刻度只作装饰。按阶段查看政策时，先显示各阶段排名最高的一项，其他政策可就地展开。点击阶段标题仍可筛选完整列表。七扇区和时间圈见「我的雷达」。
+- 版画使用 `public/harbor.webp` 和 `public/stages.webp`。阶段图按 F-1、CPT、OPT、H-1B 从左到右等宽排列。插图不承载日期、数量、政策状态或评分。
 - 浅色为主，不用大面积黑色，不用粗黑边框。卡片是白底、1px 细线、圆角，阴影很轻。
 - 青绿 `--accent` 是唯一的主色：主按钮、当前流程节点、时间线上的「现在」、选中状态、首页标题后半句。文字用 `--accent-ink`，浅底用 `--accent-soft`。
 - 每个路径阶段有一组颜色（亮色、文字色、浅底），用在路径图、阶段标签和筛选上。
@@ -71,8 +73,8 @@ H-1B 的子阶段划分：
 | 类别 | 变量 | 值与用途 |
 | --- | --- | --- |
 | 文字 | `--ink`、`--ink-soft`、`--muted`、`--faint` | #142521、#40524d、#5d6e69、#84958f。`--faint` 只用于图标和装饰 |
-| 底色与线 | `--paper`、`--paper-2`、`--card`、`--line`、`--line-strong` | #f6f8f3、#eaf1ec、#ffffff、#dfe8e2、#c3d2ca |
-| 主色 | `--accent`、`--accent-ink`、`--accent-soft` | #0a8572（填充）、#0a6b5c（文字）、#d9f3ec（浅底）。旧规则里的 `--blue` 指向 `--accent-ink` |
+| 底色与线 | `--paper`、`--paper-2`、`--card`、`--line`、`--line-strong` | #f9f9f5、#edf2ee、#ffffff、#dfe6df、#c3d2ca |
+| 主色 | `--accent`、`--accent-ink`、`--accent-soft` | #087b69（填充）、#086758（文字）、#d9f3ec（浅底）。旧规则里的 `--blue` 指向 `--accent-ink` |
 | 状态色 | `--red`、`--red-dark`、`--amber`、`--green`、`--gray` 及 `--tone-*-bg` | 状态标签的文字色和浅底；蓝色状态用主色 |
 | 阶段色 | `--stage-f1`、`--stage-cpt`、`--stage-opt`、`--stage-h1b`，各带 `-ink` 和 `-bg` | 青绿 #0f9a84、蓝 #3b82c4、珊瑚 #ef6a5b、黄 #d39a1a。经 `[data-path]` 写入 `--path-color`、`--path-ink`、`--path-bg` |
 | 字重 | `--w-normal`、`--w-strong` | 400、600 |
@@ -80,9 +82,9 @@ H-1B 的子阶段划分：
 | 阴影 | `--elev-1`、`--elev-2`、`--elev-3` | 卡片、悬浮与吸顶、弹层 |
 | 磨砂玻璃 | `--glass`、`--glass-strong`、`--glass-sheen`、`--glass-filter`、`--glass-edge`、`--glass-shadow`、`--glass-hover` | 白 42%（薄，顶栏和胶囊）、白 62%（厚，文字多的面板）、上沿渐变高光（白 32% 起）、模糊 18px 加饱和 1.8、高光与描边、悬浮胶囊的阴影、玻璃上的悬停与浅底（墨色 5%） |
 | 遮罩 | `--scrim`、`--scrim-filter` | 墨色 26%；模糊 10px，用于评分面板和证据图片弹窗后面 |
-| 字体 | `--font-ui`、`--font-num` | 系统无衬线、等宽（只用于日期、编号、数值） |
+| 字体 | `--font-display`、`--font-ui`、`--font-num` | 页首标题用 Georgia、宋体等系统衬线体，界面与正文用系统无衬线，等宽只用于日期、编号、数值 |
 | 字号 | `--fs-display`、`--fs-h2`、`--fs-h3`、`--fs-body`、`--fs-sm`、`--fs-xs`、`--fs-2xs` | 前三个随视口缩放；其余为 16、14、13、12px |
-| 版心 | `--page-max`、`--page-gutter`、`--site-header-height` | 1192px、24px（手机 16px）、64px（手机 56px） |
+| 版心 | `--page-max`、`--page-gutter`、`--site-header-height` | 1192px、24px（手机 16px）、72px（手机 56px） |
 
 这次重构对规则的处理：
 
