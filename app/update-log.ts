@@ -23,6 +23,81 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-14",
+    "changes": [
+      {
+        "id": "cpt-umn-twin-cities-dec14",
+        "category": "#05 CPT 学校追踪",
+        "title": "明尼苏达大学双城分校公布 CPT 新流程",
+        "summary": "按学期申请，必修和选修实习均须提交雇主协议。",
+        "before": "学校 11 月 23 日恢复处理必修和选修 CPT，并预告申请流程调整。",
+        "after": "跨学期实习须逐学期申请和选课。必修和选修实习都须上传雇主填写的协议。秋春学期，符合条件的学生每周可分别做最多 20 小时 CPT 和 20 小时校内工作。",
+        "sources": [
+          {
+            "label": "明尼苏达大学 ISSS · 12·14 CPT 新流程",
+            "href": "https://isss.umn.edu/new-cpt-policies-december-2026"
+          }
+        ]
+      },
+      {
+        "id": "cpt-virginia-tech-dec14",
+        "category": "#05 CPT 学校追踪",
+        "title": "Virginia Tech 明确两类可申请的 CPT",
+        "summary": "全项目必修的实践，或通过预考后为毕业必需的雇主研究，可申请 CPT。",
+        "before": "Cranwell 表示正在研究法院命令，申请流程待公布。",
+        "after": "符合两类条件之一的学生可通过 IntlHokies 申请，提交导师或学业顾问及雇主提供的材料。",
+        "sources": [
+          {
+            "label": "Virginia Tech Cranwell · 12·14 CPT 通知",
+            "href": "https://international.vt.edu/employment/cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "cpt-uc-berkeley-dec14",
+        "category": "#05 CPT 学校追踪",
+        "title": "UC Berkeley 明确转学和升读学生的首学期 CPT 限制",
+        "summary": "转学或升读的 F-1 学生从新学位项目第二学期起可申请学分型 CPT。",
+        "before": "申请页列明学分型 CPT 的专业、课程和时间要求。",
+        "after": "新增首学期限制。此前在其他学校或 Berkeley 另一学位项目已有一学年 F-1 身份的学生也按这个时间办理。",
+        "sources": [
+          {
+            "label": "UC Berkeley BIO · 学分型 CPT 资格",
+            "href": "https://internationaloffice.berkeley.edu/students/employment/cpt"
+          }
+        ]
+      },
+      {
+        "id": "cpt-uc-san-diego-dec14",
+        "category": "#05 CPT 学校追踪",
+        "title": "UC San Diego 更新 CPT 申请步骤",
+        "summary": "12 月 14 日起恢复申请，提交前要完成 Homebase 课程并下载结业证明。",
+        "before": "学校已公布恢复日期、合作教育协议和暑期研究生免课条件。",
+        "after": "递交前须完成 Homebase 的 CPT 课程和测验并下载结业证明。每个工作学季须单独申请。ISEO 建议至少在开工前三周提交。",
+        "sources": [
+          {
+            "label": "UC San Diego ISEO · CPT 申请步骤",
+            "href": "https://iseo.ucsd.edu/student-services/working-in-us/f1-cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "cpt-depaul-dec14",
+        "category": "#05 CPT 学校追踪",
+        "title": "DePaul 公布冬假 CPT 停办日期",
+        "summary": "国际学生办公室从 12 月 21 日至 1 月 4 日暂停处理申请。",
+        "before": "页面列出适用的实习课程和申请材料。",
+        "after": "学校公布 12 月 21 日至 1 月 4 日的办公室关闭日期，期间暂停处理申请。",
+        "sources": [
+          {
+            "label": "DePaul ISS · 冬假关闭通知",
+            "href": "https://offices.depaul.edu/global-engagement/student-resources/student-services/Pages/employment.aspx"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "changes": [
       {
@@ -3941,6 +4016,81 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-14",
+    "changes": [
+      {
+        "id": "cpt-umn-twin-cities-dec14",
+        "category": "#05 CPT School Tracker",
+        "title": "Minnesota Twin Cities publishes new CPT procedures",
+        "summary": "Apply one semester at a time and provide an employer agreement for required or elective training.",
+        "before": "The school resumed required and elective CPT processing November 23 and announced changes to its procedures.",
+        "after": "Apply and enroll separately for each semester of training. Upload the agreement completed by the employer for required or elective training. Eligible students can request up to 20 hours of CPT and work up to 20 hours on campus per week in fall and spring.",
+        "sources": [
+          {
+            "label": "University of Minnesota ISSS · December 14 CPT procedures",
+            "href": "https://isss.umn.edu/new-cpt-policies-december-2026"
+          }
+        ]
+      },
+      {
+        "id": "cpt-virginia-tech-dec14",
+        "category": "#05 CPT School Tracker",
+        "title": "Virginia Tech identifies two paths to CPT",
+        "summary": "Students can request CPT for training required of everyone in their program or for employer-based research required for graduation after preliminary exams.",
+        "before": "Cranwell was reviewing the court order, with application instructions to follow.",
+        "after": "Eligible students can apply in IntlHokies with documentation from their faculty member or academic adviser and employer.",
+        "sources": [
+          {
+            "label": "Virginia Tech Cranwell · December 14 CPT notice",
+            "href": "https://international.vt.edu/employment/cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "cpt-uc-berkeley-dec14",
+        "category": "#05 CPT School Tracker",
+        "title": "UC Berkeley clarifies first-semester CPT limits for transfers and new degree levels",
+        "summary": "F-1 transfer and change-of-level students can seek Course Credit CPT from the second semester of the new degree program.",
+        "before": "The application page listed major, course and timing requirements.",
+        "after": "The first-semester restriction also applies to students who completed an academic year in F-1 status at another school or in a different Berkeley degree program.",
+        "sources": [
+          {
+            "label": "UC Berkeley BIO · Course Credit CPT eligibility",
+            "href": "https://internationaloffice.berkeley.edu/students/employment/cpt"
+          }
+        ]
+      },
+      {
+        "id": "cpt-uc-san-diego-dec14",
+        "category": "#05 CPT School Tracker",
+        "title": "UC San Diego updates its CPT application steps",
+        "summary": "Requests resume December 14. Complete the Homebase course and download your certificate before filing.",
+        "before": "The school had announced its reopening date, cooperative education agreement and summer course exemption for graduate students.",
+        "after": "Complete the Homebase CPT course and quiz and download the certificate before filing. Apply separately each work quarter. ISEO recommends filing at least three weeks before work starts.",
+        "sources": [
+          {
+            "label": "UC San Diego ISEO · CPT application steps",
+            "href": "https://iseo.ucsd.edu/student-services/working-in-us/f1-cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "cpt-depaul-dec14",
+        "category": "#05 CPT School Tracker",
+        "title": "DePaul posts its winter break CPT processing pause",
+        "summary": "International Student and Scholar Services pauses request processing December 21 through January 4.",
+        "before": "The page listed qualifying internship courses and application documents.",
+        "after": "The office announces that it will pause processing during the December 21 through January 4 closure.",
+        "sources": [
+          {
+            "label": "DePaul ISS · winter break closure",
+            "href": "https://offices.depaul.edu/global-engagement/student-resources/student-services/Pages/employment.aspx"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-11",
     "changes": [
