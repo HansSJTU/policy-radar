@@ -66,6 +66,15 @@ export const briefingEntries: BriefingEntry[] = [
     "en": "California entry-fee case: plaintiffs’ motions for a decision on the written record and class certification are due."
   },
   {
+    "id": "duration-status-earlier-appeal-followup-jan13",
+    "date": "2027-01-13",
+    "policyId": "duration-status",
+    "timing": "upcoming",
+    "availableOn": "2026-12-15",
+    "zh": "如果政府尚未申请撤回针对 9 月初步禁令的上诉，将再向第一巡回法院提交进展报告。",
+    "en": "If the government has yet to ask to withdraw its appeal of the September preliminary injunction, it will file another status report with the First Circuit."
+  },
+  {
     "id": "h1b-entry-fee-first-circuit-argument",
     "date": "2027-01-07",
     "zh": "麻省入境费案：第一巡回法院上午 9:30（美东）在波士顿听取上诉辩论。",
@@ -82,6 +91,15 @@ export const briefingEntries: BriefingEntry[] = [
     "policyId": "h1b-fee",
     "timing": "upcoming",
     "availableOn": "2026-12-03"
+  },
+  {
+    "id": "duration-status-earlier-appeal-report-dec14",
+    "date": "2026-12-14",
+    "policyId": "duration-status",
+    "timing": "recent",
+    "availableOn": "2026-12-15",
+    "zh": "政府与原告提交联合报告，认为 11 月最终判决已取代 9 月初步禁令，旧上诉看来已无须继续。政府考虑撤回旧上诉。",
+    "en": "In a joint report, both sides said the November final judgment superseded the September preliminary injunction and the earlier appeal appears to have nothing left to resolve. The government is considering withdrawing it."
   },
   {
     "id": "prevailing-wage-final-rule-dec11",

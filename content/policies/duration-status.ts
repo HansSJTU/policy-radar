@@ -5,7 +5,7 @@ export const durationStatus: PolicyContent = {
   "path": "F-1",
   "tone": "amber",
   "effectState": "not-in-effect",
-  "checkedOn": "2026-11-19",
+  "checkedOn": "2026-12-15",
   "related": [
     "cpt-guidance",
     "opt-fee",
@@ -231,6 +231,11 @@ export const durationStatus: PolicyContent = {
       "en": "Plaintiffs’ coalition · First Circuit November 13 pause of earlier appeal"
     },
     {
+      "href": "https://storage.courtlistener.com/recap/gov.uscourts.ca1.54876/gov.uscourts.ca1.54876.00108551695.0.pdf",
+      "zh": "第一巡回法院 · 12·14 双方联合进展报告",
+      "en": "First Circuit · December 14 joint status report"
+    },
+    {
       "href": "https://storage.courtlistener.com/recap/gov.uscourts.mad.305059/gov.uscourts.mad.305059.66.0.pdf",
       "zh": "政府 10·30 判决请求（第 66 项）",
       "en": "Government October 30 motion for judgment (entry 66)"
@@ -270,16 +275,16 @@ export const durationStatus: PolicyContent = {
     "effectLabel": "已被法院撤销 · D/S 继续适用",
     "agency": "DHS / ICE",
     "documentId": "最终规则 2026-14439",
-    "tldr": "法院 11·16 判原告胜诉，撤销 DHS 整项 D/S 最终规则。规则原本要给 F-1、J-1 等身份设置固定停留期限，并增加延期手续、限制转学和换学位。现在继续按 D/S 停留：维持身份、按规定学习或参加获准活动，就按现行规则留在美国。法院同日依该判决发出结案命令。",
+    "tldr": "法院 11·16 判原告胜诉，撤销 DHS 整项 D/S 最终规则。规则原本要给 F-1、J-1 等身份设置固定停留期限，并增加延期手续、限制转学和换学位。现在继续按 D/S 停留：维持身份、按规定学习或参加获准活动，就按现行规则留在美国。法院同日依该判决发出结案命令。双方 12 月 14 日报告，针对 9 月初步禁令的上诉看来已无须继续。",
     "tags": [
       "F-1",
       "CPT",
       "OPT"
     ],
-    "summary": "麻省联邦法院 11·16 根据双方提交的书面材料作出判决：原告胜诉，整项 D/S 最终规则被撤销，也就是失去法律效力。这比 9 月先推迟生效更进一步。法官认为 DHS 没有合理衡量成本、收益和 SEVIS 替代方案，限制学生选择学业路径也超出法律授权。现行 D/S 制度继续适用。法院同日依该判决发出结案命令，结束地区法院的案件。",
+    "summary": "麻省联邦法院 11·16 根据双方提交的书面材料作出判决：原告胜诉，整项 D/S 最终规则被撤销，也就是失去法律效力。这比 9 月先推迟生效更进一步。法官认为 DHS 没有合理衡量成本、收益和 SEVIS 替代方案，限制学生选择学业路径也超出法律授权。现行 D/S 制度继续适用。法院同日依该判决发出结案命令，结束地区法院的案件。12 月 14 日，政府与原告告诉上诉法院，11 月最终判决已取代 9 月初步禁令，针对该禁令的上诉看来已无须继续。政府正考虑撤回旧上诉。",
     "audience": "F、J、I 签证持有人及其家属、学校和雇主。整项规则被撤销，现行制度在全国继续适用。",
     "caveat": "政府仍可就最终判决上诉并申请暂停执行判决。现有撤销命令继续有效。CPT 案另于 11·17 获得全国暂缓，各校正按该命令调整流程。",
-    "background": "先说新规是什么。现在 F-1 学生入境时，I-94 上写的是 D/S，意思是只要你在按规定读书、维持身份，就可以一直待下去，没有固定的截止日。DHS 2025 年 8 月提出、2026 年 7 月 17 日发布最终规则（2026-14439），要把它改成固定的停留期限：到期还没读完，要另外向移民局申请延期；同时限制转学和中途换学位层级。新规原定 9 月 15 日生效。\n再说官司。8 月 18 日，一批高校和组织在麻省联邦法院起诉。9 月 14 日美东下午 4:55，法院发出初步禁令：在全国范围推迟整项新规生效，并禁止 DHS/ICE 执行，直到法院另有命令或作出最终判决。原定 9 月 15 日的生效日因此停止适用。法院意见第 46—48 页写明这项保护适用于全国，不只是起诉学校的学生；第 42 页认定新规“武断且任意”，这是《行政程序法》（APA）下判断规则违法的常用标准，意思是政府没有给出合理的理由。\n政府 9 月 30 日向第一巡回上诉法院上诉（案号 26-2112），并获准加快审理：法院当时把政府上诉书和附录的截止日定为 11 月 9 日（附录是把地区法院的关键文件汇编给上诉法院），原告收到后 30 天内答辩，政府再在 10 天内回复。上诉期间暂缓继续有效。 第一巡回法院 11 月 13 日暂停审理针对 9 月初步命令的上诉 30 天，并取消原书面提交日期。期满后双方须报告案件进展。\n地区法院同时在推进最终判决。法院排定书面程序后，政府 10 月 23 日交出行政记录，也就是 DHS 制定新规时依据的全部材料。10 月 30 日双方都请求直接判决。原告的补充意见认为，DHS 没有好好考虑 SEVIS 系统已经能做到的追踪，限制转学和换学位也违法，应该撤销整项新规。11 月 2 日政府交了最后一轮回复，主张 SEVIS 替代不了新规要求的定期审查、DHS 有权规定停留期限。\n原告 11 月 2 日也回应了政府的判决请求。他们认为 DHS 没有充分衡量新规的成本和收益，也没有充分考虑用 SEVIS 系统加强管理等负担更小的办法。原告还主张，DHS 忽略了重要的公众意见，给这项复杂新规的评论期只有 32 天，时间太短。他们请求法院驳回政府的判决请求，并撤销整项新规。这些请求在 11·16 判决前交由法院决定。\n国会方面，参议员 Durbin 等 9 月 14 日依据《国会审查法》（CRA）提出推翻新规的决议 S.J.Res.213，众议院版本是 H.J.Res.215。9 月 17 日，S.J.Res.213 列入参议院待议清单。12 月 2 日，参议院以 46 票赞成、52 票反对，否决了开始审议这项决议的动议。法院撤销 D/S 新规的判决继续有效。\n11 月 6 日，政府补交了此前判决请求引用的行政记录目录和摘录。这些是政府制定规则时使用、现在交给法官审阅的材料。全国暂缓继续有效。\n11 月 16 日，法院根据双方提交的书面材料判原告胜诉、政府败诉，并撤销整项规则。法院沿用 9 月意见中的理由，还认定 DHS 没有充分考虑加强现有 SEVIS 管理这一替代方案，限制转学、联合学位和同级学位等学业选择也超出法律授权。法官拒绝政府“把规则发回补充说明但保留规则”的请求，选择让整项规则失去法律效力。现行 D/S 制度继续适用。\n11 月 16 日，法院还依照同日判决发出结案命令，结束地区法院的案件。整项规则被撤销的判决继续有效。\nUSCIS 11·24 更新 I-539 和 I-765 页面，确认法院撤销规则后，继续接受 08/28/24 版 I-539 和 08/21/25 版 I-765。09/15/26 版两种表格暂停接受，直到另行通知。申请延期、转换身份或工作许可时，按移民局现行说明选择版本。\nUSCIS 12·01 调整了 I-539 和 I-765 的邮寄地址。邮寄前按申请理由查看对应的地址表。寄往原地址的申请，邮戳在 2027 年 1 月 4 日或之前的，USCIS 仍会接收。",
+    "background": "先说新规是什么。现在 F-1 学生入境时，I-94 上写的是 D/S，意思是只要你在按规定读书、维持身份，就可以一直待下去，没有固定的截止日。DHS 2025 年 8 月提出、2026 年 7 月 17 日发布最终规则（2026-14439），要把它改成固定的停留期限：到期还没读完，要另外向移民局申请延期；同时限制转学和中途换学位层级。新规原定 9 月 15 日生效。\n再说官司。8 月 18 日，一批高校和组织在麻省联邦法院起诉。9 月 14 日美东下午 4:55，法院发出初步禁令：在全国范围推迟整项新规生效，并禁止 DHS/ICE 执行，直到法院另有命令或作出最终判决。原定 9 月 15 日的生效日因此停止适用。法院意见第 46—48 页写明这项保护适用于全国，不只是起诉学校的学生；第 42 页认定新规“武断且任意”，这是《行政程序法》（APA）下判断规则违法的常用标准，意思是政府没有给出合理的理由。\n政府 9 月 30 日向第一巡回上诉法院上诉（案号 26-2112），并获准加快审理：法院当时把政府上诉书和附录的截止日定为 11 月 9 日（附录是把地区法院的关键文件汇编给上诉法院），原告收到后 30 天内答辩，政府再在 10 天内回复。上诉期间暂缓继续有效。 第一巡回法院 11 月 13 日暂停审理针对 9 月初步命令的上诉 30 天，并取消原书面提交日期。期满后双方须报告案件进展。\n地区法院同时在推进最终判决。法院排定书面程序后，政府 10 月 23 日交出行政记录，也就是 DHS 制定新规时依据的全部材料。10 月 30 日双方都请求直接判决。原告的补充意见认为，DHS 没有好好考虑 SEVIS 系统已经能做到的追踪，限制转学和换学位也违法，应该撤销整项新规。11 月 2 日政府交了最后一轮回复，主张 SEVIS 替代不了新规要求的定期审查、DHS 有权规定停留期限。\n原告 11 月 2 日也回应了政府的判决请求。他们认为 DHS 没有充分衡量新规的成本和收益，也没有充分考虑用 SEVIS 系统加强管理等负担更小的办法。原告还主张，DHS 忽略了重要的公众意见，给这项复杂新规的评论期只有 32 天，时间太短。他们请求法院驳回政府的判决请求，并撤销整项新规。这些请求在 11·16 判决前交由法院决定。\n国会方面，参议员 Durbin 等 9 月 14 日依据《国会审查法》（CRA）提出推翻新规的决议 S.J.Res.213，众议院版本是 H.J.Res.215。9 月 17 日，S.J.Res.213 列入参议院待议清单。12 月 2 日，参议院以 46 票赞成、52 票反对，否决了开始审议这项决议的动议。法院撤销 D/S 新规的判决继续有效。\n11 月 6 日，政府补交了此前判决请求引用的行政记录目录和摘录。这些是政府制定规则时使用、现在交给法官审阅的材料。全国暂缓继续有效。\n11 月 16 日，法院根据双方提交的书面材料判原告胜诉、政府败诉，并撤销整项规则。法院沿用 9 月意见中的理由，还认定 DHS 没有充分考虑加强现有 SEVIS 管理这一替代方案，限制转学、联合学位和同级学位等学业选择也超出法律授权。法官拒绝政府“把规则发回补充说明但保留规则”的请求，选择让整项规则失去法律效力。现行 D/S 制度继续适用。\n11 月 16 日，法院还依照同日判决发出结案命令，结束地区法院的案件。整项规则被撤销的判决继续有效。\nUSCIS 11·24 更新 I-539 和 I-765 页面，确认法院撤销规则后，继续接受 08/28/24 版 I-539 和 08/21/25 版 I-765。09/15/26 版两种表格暂停接受，直到另行通知。申请延期、转换身份或工作许可时，按移民局现行说明选择版本。\nUSCIS 12·01 调整了 I-539 和 I-765 的邮寄地址。邮寄前按申请理由查看对应的地址表。寄往原地址的申请，邮戳在 2027 年 1 月 4 日或之前的，USCIS 仍会接收。\n12 月 14 日，政府与原告告诉上诉法院，11 月最终判决已取代 9 月初步禁令，针对该禁令的上诉看来已无须继续。政府正考虑撤回旧上诉。 如果政府在 30 天内还没提出撤回申请，将再交一份进展报告。",
     "teaser": "法院已撤销整项规则，现行 D/S 照旧。",
     "headline": "D/S 新规已被法院撤销，现行制度继续适用。",
     "keyPoint": {
@@ -315,7 +320,7 @@ export const durationStatus: PolicyContent = {
         }
       }
     ],
-    "outlook": "接下来看政府是否上诉最终判决、是否申请暂停执行判决，以及法院如何处理此前针对 9 月临时命令的上诉。",
+    "outlook": "政府正在考虑撤回旧上诉。它若要挑战撤销规则的最终判决，须另行提起上诉。",
     "scenarios": [
       {
         "name": "撤销命令继续有效",
@@ -449,18 +454,26 @@ export const durationStatus: PolicyContent = {
       {
         "date": "2026-12-02",
         "text": "参议院以 46 票赞成、52 票反对，否决了开始审议推翻 D/S 新规的决议的动议。"
+      },
+      {
+        "date": "2026-12-14",
+        "text": "政府和原告向第一巡回法院提交联合报告。双方认为，11 月最终判决已取代 9 月初步禁令，针对初步禁令的上诉看来已无须继续。政府正在考虑撤回这项上诉。"
       }
     ],
     "next": [
       {
         "date": "日期未定",
-        "text": "第一巡回法院的 30 天暂停期满后，双方就针对 9 月初步命令的旧上诉提交进展报告。政府如上诉 11 月最终判决，须另行提出。"
+        "text": "政府正考虑申请撤回针对 9 月初步禁令的上诉。若要挑战 11 月最终判决，须另行上诉。"
+      },
+      {
+        "date": "2027-01-13",
+        "text": "如果政府尚未申请撤回针对 9 月初步禁令的上诉，将向第一巡回法院再提交进展报告。"
       }
     ],
     "process": {
       "detail": "法院 11·16 根据书面材料判原告胜诉，撤销整项最终规则。固定期限、额外延期和学业限制均失去法律效力，现行 D/S 制度继续适用。",
-      "currentSummary": "法院已撤销整项规则，地区法院已结案",
-      "waitingFor": "双方在旧上诉暂停期满后提交进展报告，以及政府是否就最终判决另行上诉。"
+      "currentSummary": "法院已撤销整项规则，政府考虑撤回旧上诉",
+      "waitingFor": "政府是否撤回针对初步禁令的上诉，以及是否另行上诉最终判决。"
     }
   },
   "en": {
@@ -472,16 +485,16 @@ export const durationStatus: PolicyContent = {
     "effectLabel": "Vacated by the court · D/S continues",
     "agency": "DHS / ICE",
     "documentId": "Final Rule 2026-14439",
-    "tldr": "On November 16, the court ruled for the plaintiffs and vacated DHS’s entire D/S final rule. The rule would have set fixed stay periods for F-1, J-1 and other categories, added extension filings and restricted transfers and degree changes. D/S continues: students who maintain status and study or undertake authorized activities follow the existing stay rules. The court issued an order closing the case the same day.",
+    "tldr": "On November 16, the court ruled for the plaintiffs and vacated DHS’s entire D/S final rule. The rule would have set fixed stay periods for F-1, J-1 and other categories, added extension filings and restricted transfers and degree changes. D/S continues: students who maintain status and study or undertake authorized activities follow the existing stay rules. The court issued an order closing the case the same day. On December 14, both sides said the earlier appeal of the preliminary injunction appears to have nothing left to resolve.",
     "tags": [
       "F-1",
       "CPT",
       "OPT"
     ],
-    "summary": "On November 16, the federal district court in Massachusetts decided the case on the written record for the plaintiffs and vacated the entire D/S final rule, removing its legal effect. This goes further than September’s temporary postponement. The judge found inadequate analysis of costs, benefits and SEVIS alternatives, and held that restrictions on academic choices exceeded statutory authority. The existing D/S framework continues. A separate order that day closed the district-court case in accordance with the ruling.",
+    "summary": "On November 16, the federal district court in Massachusetts decided the case on the written record for the plaintiffs and vacated the entire D/S final rule, removing its legal effect. This goes further than September’s temporary postponement. The judge found inadequate analysis of costs, benefits and SEVIS alternatives, and held that restrictions on academic choices exceeded statutory authority. The existing D/S framework continues. A separate order that day closed the district-court case in accordance with the ruling. On December 14, both sides told the appeals court that the November final judgment superseded September’s preliminary injunction, so the earlier appeal appears to have nothing left to resolve. The government is considering withdrawing it.",
     "audience": "F, J and I visa holders, their families, schools and employers. The entire rule is vacated, and the existing framework continues nationwide.",
     "caveat": "The government can appeal the final judgment and ask to pause its effect. The vacatur remains in force. A separate November 17 order stayed the CPT guidance nationwide; schools are adjusting procedures under that order.",
-    "background": "First, what the rule does. Today, when an F-1 student enters the U.S., the I-94 says D/S: as long as you study by the rules and keep your status, you can stay, with no fixed end date. DHS proposed a change in August 2025 and published the final rule (2026-14439) on July 17, 2026. It would set a fixed period of stay instead: if you are still studying when it runs out, you apply to USCIS for an extension. It also limits transfers and switching degree level mid-program. It was set to start September 15.\nThen, the lawsuit. On August 18, a group of universities and organizations sued in federal court in Massachusetts. At 4:55 p.m. ET on September 14, the court issued a preliminary injunction: it postponed the entire rule nationwide and barred DHS/ICE from enforcing it until the court orders otherwise or issues a final ruling. The September 15 start date is off. The court’s opinion (pp. 46–48) grants nationwide relief, not just relief for students at the schools that sued, and page 42 finds the rule “arbitrary and capricious,” the usual Administrative Procedure Act (APA) test for an unlawful rule, meaning the government did not give adequate reasons. At that stage the court paused the rule but did not permanently vacate it (strike it down for good); the November 16 ruling later resolved that question.\nThe government appealed to the First Circuit on September 30 (No. 26-2112) on a fast track: the court set November 9 as the deadline for its brief and appendix (the appendix collects the key district-court documents for the appeals court), plaintiffs answer within 30 days of receiving it, and the government replies within 10 days after that. The pause stays in place during the appeal. On November 13, the First Circuit paused the appeal of the September preliminary order for 30 days and canceled the briefing schedule. The parties must file a status report at the end of the pause.\nThe district court is moving toward a final ruling at the same time. After it set a written schedule, the government turned over the administrative record on October 23, meaning all the material DHS relied on to write the rule. On October 30 both sides asked the court to decide the case on the papers. Plaintiffs’ supplemental memorandum argues that DHS ignored what the SEVIS system can already track, that the transfer and degree-change limits are unlawful, and that the whole rule should be struck down. On November 2 the government filed its final reply, arguing that SEVIS cannot replace the periodic review the rule requires and that DHS may set periods of stay.\nPlaintiffs also responded to the government on November 2. They argue that DHS did not adequately weigh the rule’s costs and benefits or consider less burdensome options such as improving oversight through SEVIS. They also argue that DHS disregarded significant public comments and allowed only 32 days for comments on a complex rule, too little time. They ask the court to deny the government’s request for judgment and strike down the whole rule. These requests were before the court ahead of its November 16 decision.\nIn Congress, Senator Durbin and colleagues introduced S.J.Res.213 on September 14 to overturn the rule under the Congressional Review Act (CRA); the House version is H.J.Res.215. The Senate put S.J.Res.213 on its calendar on September 17. On December 2, it voted 46–52 against taking up the resolution. The court judgment setting aside the D/S rule remains in force.\nOn November 6, the government filed an index and excerpts of the administrative record cited in its earlier request for judgment. These are materials the government used in making the rule, now submitted for the judge to review. The nationwide stay remains in force.\nOn November 16, the court decided the case on the written record for the plaintiffs and against the government, vacating the entire rule. It adopted its September reasoning and also held that DHS failed to consider stronger use of existing SEVIS oversight and exceeded its authority by restricting transfers, joint degrees and same-level degrees. The judge rejected the government’s request to send the rule back for a fuller explanation while leaving it in place, and instead removed the entire rule’s legal effect. The existing D/S framework continues.\nOn November 16, the court also issued an order closing the district-court case in accordance with that day’s ruling. The judgment vacating the entire rule remains in force.\nUSCIS updated its I-539 and I-765 pages November 24. Following the vacatur, it continues to accept the 08/28/24 edition of I-539 and the 08/21/25 edition of I-765. The 09/15/26 editions of both forms remain unaccepted until further notice. Use the editions listed in current USCIS instructions when applying to extend or change status or for work authorization.\nOn December 1, USCIS changed mailing locations for I-539 and I-765. Check the address table for your filing category before mailing. USCIS will still accept forms sent to a previous address if postmarked on or before January 4, 2027.",
+    "background": "First, what the rule does. Today, when an F-1 student enters the U.S., the I-94 says D/S: as long as you study by the rules and keep your status, you can stay, with no fixed end date. DHS proposed a change in August 2025 and published the final rule (2026-14439) on July 17, 2026. It would set a fixed period of stay instead: if you are still studying when it runs out, you apply to USCIS for an extension. It also limits transfers and switching degree level mid-program. It was set to start September 15.\nThen, the lawsuit. On August 18, a group of universities and organizations sued in federal court in Massachusetts. At 4:55 p.m. ET on September 14, the court issued a preliminary injunction: it postponed the entire rule nationwide and barred DHS/ICE from enforcing it until the court orders otherwise or issues a final ruling. The September 15 start date is off. The court’s opinion (pp. 46–48) grants nationwide relief, not just relief for students at the schools that sued, and page 42 finds the rule “arbitrary and capricious,” the usual Administrative Procedure Act (APA) test for an unlawful rule, meaning the government did not give adequate reasons. At that stage the court paused the rule but did not permanently vacate it (strike it down for good); the November 16 ruling later resolved that question.\nThe government appealed to the First Circuit on September 30 (No. 26-2112) on a fast track: the court set November 9 as the deadline for its brief and appendix (the appendix collects the key district-court documents for the appeals court), plaintiffs answer within 30 days of receiving it, and the government replies within 10 days after that. The pause stays in place during the appeal. On November 13, the First Circuit paused the appeal of the September preliminary order for 30 days and canceled the briefing schedule. The parties must file a status report at the end of the pause.\nThe district court is moving toward a final ruling at the same time. After it set a written schedule, the government turned over the administrative record on October 23, meaning all the material DHS relied on to write the rule. On October 30 both sides asked the court to decide the case on the papers. Plaintiffs’ supplemental memorandum argues that DHS ignored what the SEVIS system can already track, that the transfer and degree-change limits are unlawful, and that the whole rule should be struck down. On November 2 the government filed its final reply, arguing that SEVIS cannot replace the periodic review the rule requires and that DHS may set periods of stay.\nPlaintiffs also responded to the government on November 2. They argue that DHS did not adequately weigh the rule’s costs and benefits or consider less burdensome options such as improving oversight through SEVIS. They also argue that DHS disregarded significant public comments and allowed only 32 days for comments on a complex rule, too little time. They ask the court to deny the government’s request for judgment and strike down the whole rule. These requests were before the court ahead of its November 16 decision.\nIn Congress, Senator Durbin and colleagues introduced S.J.Res.213 on September 14 to overturn the rule under the Congressional Review Act (CRA); the House version is H.J.Res.215. The Senate put S.J.Res.213 on its calendar on September 17. On December 2, it voted 46–52 against taking up the resolution. The court judgment setting aside the D/S rule remains in force.\nOn November 6, the government filed an index and excerpts of the administrative record cited in its earlier request for judgment. These are materials the government used in making the rule, now submitted for the judge to review. The nationwide stay remains in force.\nOn November 16, the court decided the case on the written record for the plaintiffs and against the government, vacating the entire rule. It adopted its September reasoning and also held that DHS failed to consider stronger use of existing SEVIS oversight and exceeded its authority by restricting transfers, joint degrees and same-level degrees. The judge rejected the government’s request to send the rule back for a fuller explanation while leaving it in place, and instead removed the entire rule’s legal effect. The existing D/S framework continues.\nOn November 16, the court also issued an order closing the district-court case in accordance with that day’s ruling. The judgment vacating the entire rule remains in force.\nUSCIS updated its I-539 and I-765 pages November 24. Following the vacatur, it continues to accept the 08/28/24 edition of I-539 and the 08/21/25 edition of I-765. The 09/15/26 editions of both forms remain unaccepted until further notice. Use the editions listed in current USCIS instructions when applying to extend or change status or for work authorization.\nOn December 1, USCIS changed mailing locations for I-539 and I-765. Check the address table for your filing category before mailing. USCIS will still accept forms sent to a previous address if postmarked on or before January 4, 2027.\nOn December 14, both sides told the appeals court that the November final judgment superseded September’s preliminary injunction, so the earlier appeal appears to have nothing left to resolve. The government is considering withdrawing it. The government said it would file another report in 30 days if it has not asked to withdraw the appeal.",
     "teaser": "Entire rule vacated; current D/S continues.",
     "headline": "The D/S rule has been vacated; the existing framework continues.",
     "analysis": "Our view: the ruling sets aside fixed stay periods, extra extension filings and academic restrictions together, which especially matters for transfers, second degrees and long doctoral programs. Students continue maintaining status and obtaining any required work authorization under existing rules. Next, watch for a government appeal and any further court orders.",
@@ -517,7 +530,7 @@ export const durationStatus: PolicyContent = {
         }
       }
     ],
-    "outlook": "Watch whether the government appeals the final judgment or asks to pause it, and how the courts handle the earlier appeal of September’s temporary order.",
+    "outlook": "The government is considering withdrawing the earlier appeal. It would file a separate appeal to challenge the final judgment that vacated the rule.",
     "scenarios": [
       {
         "name": "Vacatur remains in force",
@@ -651,18 +664,26 @@ export const durationStatus: PolicyContent = {
       {
         "date": "2026-12-02",
         "text": "The Senate voted 46–52 against taking up the resolution to overturn the D/S rule."
+      },
+      {
+        "date": "2026-12-14",
+        "text": "The government and plaintiffs filed a joint report with the First Circuit. Both sides said the November final judgment superseded the September preliminary injunction, so the earlier appeal appears to have nothing left to resolve. The government is considering withdrawing that appeal."
       }
     ],
     "next": [
       {
         "date": "Date unknown",
-        "text": "After the 30-day pause, the parties report on the appeal of the September preliminary order. Any government appeal of the November final judgment would be filed separately."
+        "text": "The government is considering withdrawing its appeal of the September preliminary injunction. It would file a separate appeal to challenge the November final judgment."
+      },
+      {
+        "date": "2027-01-13",
+        "text": "If the government has yet to ask to withdraw the appeal of the September preliminary injunction, it will submit another status report to the First Circuit."
       }
     ],
     "process": {
       "detail": "On November 16, the court decided the case on the written record for the plaintiffs and vacated the entire final rule. Fixed stay periods, extra extensions and academic restrictions lose legal effect; existing D/S continues.",
-      "currentSummary": "Entire rule vacated; district-court case closed",
-      "waitingFor": "The status report after the pause in the earlier appeal and any separate government appeal of the final judgment."
+      "currentSummary": "Entire rule vacated; government considering withdrawing earlier appeal",
+      "waitingFor": "Whether the government withdraws the earlier appeal or files a separate appeal of the final judgment."
     }
   }
 };
