@@ -23,6 +23,109 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-15",
+    "changes": [
+      {
+        "id": "duration-status-earlier-appeal-report-dec14",
+        "category": "#03 D/S 固定期限",
+        "title": "双方已提交 D/S 旧上诉进展报告",
+        "summary": "政府正在考虑撤回针对 9 月初步禁令的上诉，现行 D/S 继续适用。",
+        "before": "第一巡回法院暂停审理旧上诉 30 天，双方须在期满后报告案件进展。",
+        "after": "双方 12 月 14 日报告，11 月最终判决已取代 9 月初步禁令，旧上诉看来已无须继续。政府正考虑撤回，若 30 天内未申请撤回，将再交报告。",
+        "sources": [
+          {
+            "label": "第一巡回法院 · 12·14 双方联合进展报告",
+            "href": "https://storage.courtlistener.com/recap/gov.uscourts.ca1.54876/gov.uscourts.ca1.54876.00108551695.0.pdf"
+          }
+        ]
+      },
+      {
+        "id": "brown-university-cpt-dec15",
+        "category": "#05 CPT 学校追踪",
+        "title": "Brown 恢复审核符合条件的选修实践 CPT",
+        "summary": "12 月 15 日起，符合条件的本科和硕士选修实践课程可支持 CPT。",
+        "before": "本科 CPT 暂停，硕士只受理有必修实践的项目。",
+        "after": "恢复受理计入学位的选修实习、实践和合作教育课程。2027 年春季将恢复受理完成已批准博士论文所必需的校外工作。",
+        "sources": [
+          {
+            "label": "Brown ISSS · 12·15 CPT 政策",
+            "href": "https://isss.brown.edu/international-students/currently-brown/f-1-students/employment/cpt"
+          }
+        ]
+      },
+      {
+        "id": "rutgers-cpt-dec14",
+        "category": "#05 CPT 学校追踪",
+        "title": "Rutgers 公布 New Brunswick 的 CPT 延期办法",
+        "summary": "在 12 月 22 日之后或春季继续 CPT，须在 RGlobal 重新申请。",
+        "before": "校方继续处理 CPT，New Brunswick 学生等待后续申请说明。",
+        "after": "New Brunswick 通知确认按 8 月前的标准审批，并说明延至冬假或春季学期的 CPT 申请方式。",
+        "sources": [
+          {
+            "label": "Rutgers Global · 12·14 New Brunswick 通知",
+            "href": "https://global.rutgers.edu/all-alerts"
+          }
+        ]
+      },
+      {
+        "id": "university-of-wisconsin-milwaukee-cpt-dec15",
+        "category": "#05 CPT 学校追踪",
+        "title": "UW–Milwaukee 要求备案雇主协议",
+        "summary": "所有 CPT 雇主须有校方备案的合作协议。录用信须有主管联系方式和薪酬（如有）。",
+        "before": "学校可能要求与雇主签协议。",
+        "after": "所有雇主均须与校方签署备案协议。实践须计学分，更换实践安排须重新申请授权。",
+        "sources": [
+          {
+            "label": "UW–Milwaukee · CPT 资格与申请",
+            "href": "https://uwm.edu/cie/services/students/employment/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "uc-berkeley-dissertation-cpt-dec15",
+        "category": "#05 CPT 学校追踪",
+        "title": "UC Berkeley 明确论文 CPT 的单次授权期限",
+        "summary": "论文 CPT 一次通常最多批一学年。",
+        "before": "页面将一学年列为论文 CPT 的通常总期限。",
+        "after": "页面改为每次通常最多一学年，具体结束日按导师证明中的研究需要确定。",
+        "sources": [
+          {
+            "label": "UC Berkeley BIO · 论文 CPT",
+            "href": "https://internationaloffice.berkeley.edu/students/employment/cpt"
+          }
+        ]
+      },
+      {
+        "id": "washu-clinical-science-cpt-dec15",
+        "category": "#05 CPT 学校追踪",
+        "title": "WashU 更正 Clinical Science 校外实践课号",
+        "summary": "心理与脑科学博士 Clinical Science 方向的校外临床实践须修读 PSYCH 5640。",
+        "before": "校方页面列为 PSYCH 5460。",
+        "after": "校方改为 PSYCH 5640，实践每周最多 20 小时。",
+        "sources": [
+          {
+            "label": "WashU OISS · Clinical Science 校外临床实践",
+            "href": "https://oiss.washu.edu/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "duke-cpt-tracker-dec15",
+        "category": "#05 CPT 学校追踪",
+        "title": "学校追踪加入 Duke University",
+        "summary": "Duke 11 月 24 日宣布恢复按 8 月前的 CPT 资格要求审核。",
+        "before": "94 条记录：91 条校方网页、3 条社区截图。共 92 所不同学校。",
+        "after": "95 条记录：92 条校方网页、3 条社区截图。共 93 所不同学校。",
+        "sources": [
+          {
+            "label": "Duke Visa Services · 11·24 CPT 处理公告",
+            "href": "https://visaservices.duke.edu/news/update-cpt-processing/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "changes": [
       {
@@ -4016,6 +4119,109 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-15",
+    "changes": [
+      {
+        "id": "duration-status-earlier-appeal-report-dec14",
+        "category": "#03 D/S Fixed Admission Period",
+        "title": "Parties file joint report in earlier D/S appeal",
+        "summary": "The government is considering withdrawing the appeal of September’s preliminary injunction. The existing D/S framework remains in effect.",
+        "before": "The First Circuit paused the earlier appeal for 30 days and called for a status report at the end.",
+        "after": "Both sides reported December 14 that the final judgment superseded the preliminary injunction and the earlier appeal appears to have nothing left to resolve. The government is considering withdrawing it and will report again in 30 days if it has yet to request withdrawal.",
+        "sources": [
+          {
+            "label": "First Circuit · December 14 joint status report",
+            "href": "https://storage.courtlistener.com/recap/gov.uscourts.ca1.54876/gov.uscourts.ca1.54876.00108551695.0.pdf"
+          }
+        ]
+      },
+      {
+        "id": "brown-university-cpt-dec15",
+        "category": "#05 CPT School Tracker",
+        "title": "Brown resumes reviewing CPT for qualifying elective training",
+        "summary": "Qualifying undergraduate and master’s elective training can support CPT from December 15.",
+        "before": "Undergraduate CPT was suspended. Master’s requests were limited to programs with required training.",
+        "after": "Brown resumes review of degree-credit elective internships, practica and co-ops. In spring 2027 it will resume accepting requests for off-campus work required to complete an approved dissertation.",
+        "sources": [
+          {
+            "label": "Brown ISSS · December 15 CPT policy",
+            "href": "https://isss.brown.edu/international-students/currently-brown/f-1-students/employment/cpt"
+          }
+        ]
+      },
+      {
+        "id": "rutgers-cpt-dec14",
+        "category": "#05 CPT School Tracker",
+        "title": "Rutgers publishes CPT extension steps for New Brunswick",
+        "summary": "File a new request in RGlobal to extend CPT beyond December 22 or into spring.",
+        "before": "Rutgers continued processing CPT while New Brunswick students awaited further instructions.",
+        "after": "The New Brunswick notice confirms review under the pre-August criteria and explains how to request CPT extending into the break or spring semester.",
+        "sources": [
+          {
+            "label": "Rutgers Global · December 14 New Brunswick notice",
+            "href": "https://global.rutgers.edu/all-alerts"
+          }
+        ]
+      },
+      {
+        "id": "university-of-wisconsin-milwaukee-cpt-dec15",
+        "category": "#05 CPT School Tracker",
+        "title": "UW–Milwaukee requires a school agreement for each employer",
+        "summary": "All CPT employers need an agreement on file. Offer letters must list supervisor contact information and any pay.",
+        "before": "The school could require a cooperative agreement with the work site.",
+        "after": "All employers must have a school agreement on file. Training must be credit-bearing, and students must apply again for authorization if the training changes.",
+        "sources": [
+          {
+            "label": "UW–Milwaukee · CPT eligibility and applications",
+            "href": "https://uwm.edu/cie/services/students/employment/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "uc-berkeley-dissertation-cpt-dec15",
+        "category": "#05 CPT School Tracker",
+        "title": "UC Berkeley clarifies the length of each thesis CPT authorization",
+        "summary": "Thesis or dissertation CPT is generally authorized for up to one academic year at a time.",
+        "before": "The page described one academic year as the usual total limit for thesis or dissertation CPT.",
+        "after": "The page now applies the usual one-year limit to each authorization. The end date follows the research need documented by the adviser.",
+        "sources": [
+          {
+            "label": "UC Berkeley BIO · thesis and dissertation CPT",
+            "href": "https://internationaloffice.berkeley.edu/students/employment/cpt"
+          }
+        ]
+      },
+      {
+        "id": "washu-clinical-science-cpt-dec15",
+        "category": "#05 CPT School Tracker",
+        "title": "WashU corrects the course number for its Clinical Science practicum",
+        "summary": "Psychological & Brain Sciences PhD students in Clinical Science must enroll in PSYCH 5640 for an external clinical practicum.",
+        "before": "The university page listed PSYCH 5460.",
+        "after": "The university now lists PSYCH 5640, with practicum work capped at 20 hours a week.",
+        "sources": [
+          {
+            "label": "WashU OISS · Clinical Science external practicum",
+            "href": "https://oiss.washu.edu/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "duke-cpt-tracker-dec15",
+        "category": "#05 CPT School Tracker",
+        "title": "CPT tracker adds Duke University",
+        "summary": "Duke announced November 24 that it had resumed reviewing CPT under pre-August eligibility criteria.",
+        "before": "94 evidence entries: 91 public university pages and three community reports, covering 92 distinct schools.",
+        "after": "95 evidence entries: 92 public university pages and three community reports, covering 93 distinct schools.",
+        "sources": [
+          {
+            "label": "Duke Visa Services · November 24 CPT processing notice",
+            "href": "https://visaservices.duke.edu/news/update-cpt-processing/"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-14",
     "changes": [
