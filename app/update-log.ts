@@ -23,6 +23,53 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-16",
+    "changes": [
+      {
+        "id": "purdue-iss-cpt-credit-dec16",
+        "category": "#05 CPT 学校追踪",
+        "title": "Purdue 更新秋春季全职 CPT 和论文学分要求",
+        "summary": "秋春季用全职 CPT 计作全日制注册，每周须有至少 32 小时的授权工时。",
+        "before": "Purdue 的页面要求论文研究型 CPT 注册 8 小时或以上的研究学分，并按学生类别说明秋春季到校修课的要求。",
+        "after": "新版页面要求论文研究型 CPT 注册当期研究学分。秋春季用全职 CPT 计作全日制注册须达到每周至少 32 小时。校方要求至少在开工前 21 个工作日申请。",
+        "sources": [
+          {
+            "label": "Purdue ISS · CPT 资格和申请步骤",
+            "href": "https://www.purdue.edu/gpp/iss/student/f1/employment/cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "bentley-cpt-cooperative-agreement-dec16",
+        "category": "#05 CPT 学校追踪",
+        "title": "Bentley 在 CPT 申请步骤中加入签署协议",
+        "summary": "学生与实习主管填好并签署 CPT 表及合作协议，再通过 CISS Portal 上传。",
+        "before": "页面列出雇主录用信、Workday 注册实习课和门户申请。",
+        "after": "申请步骤加入与实习主管签署 CPT 表和合作协议，并要求在门户上传签好的文件。",
+        "sources": [
+          {
+            "label": "Bentley CISS · CPT 申请步骤",
+            "href": "https://www.bentley.edu/offices/center-international-student-scholars/curricular-practical-training"
+          }
+        ]
+      },
+      {
+        "id": "udel-cpt-winter-office-hours-dec16",
+        "category": "#05 CPT 学校追踪",
+        "title": "特拉华大学公布冬假国际学生办公室办公时间",
+        "summary": "负责 CPT 的 CGPS 12 月 22 日起关闭，1 月 4 日上午 8 点恢复办公。",
+        "before": "学校已开放 2027 年冬季和春季选修实习 CPT 申请。",
+        "after": "CGPS 公布 12 月 21 日远程办公、12 月 22 日起放假和 1 月 4 日恢复办公的安排。",
+        "sources": [
+          {
+            "label": "University of Delaware CGPS · 冬假办公通知",
+            "href": "https://www.udel.edu/academics/global/isss/announcements/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "changes": [
       {
@@ -4119,6 +4166,53 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-16",
+    "changes": [
+      {
+        "id": "purdue-iss-cpt-credit-dec16",
+        "category": "#05 CPT School Tracker",
+        "title": "Purdue updates fall and spring CPT enrollment and research-credit rules",
+        "summary": "Students using full-time CPT as the equivalent of full-time enrollment in fall or spring must be authorized for at least 32 hours of work a week.",
+        "before": "Purdue listed eight or more research credits for thesis or dissertation CPT and gave separate fall and spring campus-enrollment instructions by student type.",
+        "after": "The current page requires research credits for thesis or dissertation CPT. Full-time CPT used as the equivalent of full-time enrollment in fall or spring must be at least 32 work hours a week. Apply at least 21 business days before work begins.",
+        "sources": [
+          {
+            "label": "Purdue ISS · CPT eligibility and application steps",
+            "href": "https://www.purdue.edu/gpp/iss/student/f1/employment/cpt.html"
+          }
+        ]
+      },
+      {
+        "id": "bentley-cpt-cooperative-agreement-dec16",
+        "category": "#05 CPT School Tracker",
+        "title": "Bentley adds a signed agreement to its CPT application steps",
+        "summary": "Complete and sign the CPT form and cooperative agreement with your supervisor and upload them in the CISS Portal.",
+        "before": "The page listed the offer letter, Workday course registration and portal request.",
+        "after": "The steps now tell students to sign the CPT form and cooperative agreement with their supervisor and upload the signed documents in the portal.",
+        "sources": [
+          {
+            "label": "Bentley CISS · CPT application steps",
+            "href": "https://www.bentley.edu/offices/center-international-student-scholars/curricular-practical-training"
+          }
+        ]
+      },
+      {
+        "id": "udel-cpt-winter-office-hours-dec16",
+        "category": "#05 CPT School Tracker",
+        "title": "University of Delaware posts winter break office hours",
+        "summary": "CGPS, which handles CPT, closes December 22 and reopens January 4 at 8 a.m.",
+        "before": "The university was accepting elective CPT requests for winter and spring 2027.",
+        "after": "CGPS announced remote work December 21, closure starting December 22 and reopening January 4.",
+        "sources": [
+          {
+            "label": "University of Delaware CGPS · winter office notice",
+            "href": "https://www.udel.edu/academics/global/isss/announcements/"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-15",
     "changes": [
