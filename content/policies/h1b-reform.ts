@@ -5,7 +5,7 @@ export const h1bReform: PolicyContent = {
   path: 'H-1B',
   tone: 'blue',
   effectState: 'not-in-effect',
-  checkedOn: "2026-12-17",
+  checkedOn: "2026-12-18",
   related: [
     "h1b-fee",
     "grace-period",

@@ -75,6 +75,15 @@ export const briefingEntries: BriefingEntry[] = [
     "en": "If the government has yet to ask to withdraw its appeal of the September preliminary injunction, it will file another status report with the First Circuit."
   },
   {
+    "id": "ead-doe-hearing-january11",
+    "date": "2027-01-11",
+    "policyId": "ead-auto-extension",
+    "timing": "upcoming",
+    "availableOn": "2026-12-18",
+    "zh": "Jane Doe 案：加州法院就政府驳回起诉状的请求举行听证并召开排期会议，美西上午 8:30（美东上午 11:30）。",
+    "en": "Jane Doe case: California court hearing on the government’s motion to dismiss and scheduling conference at 8:30 a.m. Pacific (11:30 a.m. Eastern)."
+  },
+  {
     "id": "h1b-entry-fee-first-circuit-argument",
     "date": "2027-01-07",
     "zh": "麻省入境费案：第一巡回法院上午 9:30（美东）在波士顿听取上诉辩论。",
@@ -128,6 +137,15 @@ export const briefingEntries: BriefingEntry[] = [
     "availableOn": "2026-12-10",
     "zh": "劳工部上调 H-1B 和 PERM 四档现行工资的最终文本已预公开。入门档从约第 17 百分位提高到第 34 百分位。正式刊登后 60 天生效。",
     "en": "DOL’s final text raising all four H-1B and PERM wage levels went on public inspection. The entry-level floor rises from about the 17th to the 34th percentile. The rule takes effect 60 days after publication."
+  },
+  {
+    "id": "ead-doe-hearing-reset-january11",
+    "date": "2026-12-10",
+    "policyId": "ead-auto-extension",
+    "timing": "recent",
+    "availableOn": "2026-12-18",
+    "zh": "Jane Doe 案：在原告提交修改后的起诉状、政府请求驳回案件后，法院将听证和排期会议改到 2027 年 1 月 11 日美西上午 8:30（美东上午 11:30）。",
+    "en": "Jane Doe case: after plaintiffs filed an amended complaint and the government moved to dismiss it, the court reset the hearing and scheduling conference to January 11, 2027 at 8:30 a.m. Pacific (11:30 a.m. Eastern)."
   },
   {
     "id": "prevailing-wage-review-complete-dec8",
@@ -310,6 +328,7 @@ export const briefingEntries: BriefingEntry[] = [
   },
   {
     "id": "ead-doe-hearing-november16",
+    "supersededOn": "2026-12-10",
     "date": "2026-11-16",
     "availableOn": "2026-11-04",
     "policyId": "ead-auto-extension",

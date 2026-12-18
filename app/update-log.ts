@@ -23,6 +23,25 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-18",
+    "changes": [
+      {
+        "id": "ead-doe-hearing-january11-dec18",
+        "category": "#09 EAD 自动延期",
+        "title": "Jane Doe 案原告修改起诉状，听证改至 2027 年 1 月 11 日",
+        "summary": "政府请求驳回修改后的起诉状，法院将听证和排期会议改期。现行续期规定继续适用。",
+        "before": "10·30 排期通知将听证和排期会议安排在 11·16，后续排期未定。",
+        "after": "11·13 原告提交修改后的起诉状；11·27 政府请求驳回；12·10 法院将听证和排期会议改至 2027 年 1 月 11 日美西上午 8:30（美东上午 11:30）。",
+        "sources": [
+          {
+            "label": "Jane Doe 公开案卷",
+            "href": "https://www.courtlistener.com/docket/72122041/jane-doe-1-v-united-states-department-of-homeland-security/?order_by=desc"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "changes": [
       {
@@ -4203,6 +4222,25 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-18",
+    "changes": [
+      {
+        "id": "ead-doe-hearing-january11-dec18",
+        "category": "#09 EAD automatic extension",
+        "title": "Jane Doe plaintiffs amend complaint; hearing reset to January 11, 2027",
+        "summary": "The government moved to dismiss the amended complaint, and the court continued the hearing and scheduling conference. Current renewal rules still apply.",
+        "before": "An October 30 notice set the hearing and scheduling conference for November 16, with later dates open.",
+        "after": "Plaintiffs filed an amended complaint on November 13, the government moved to dismiss on November 27, and on December 10 the court reset the hearing and scheduling conference to January 11, 2027 at 8:30 a.m. Pacific (11:30 a.m. Eastern).",
+        "sources": [
+          {
+            "label": "Jane Doe public docket",
+            "href": "https://www.courtlistener.com/docket/72122041/jane-doe-1-v-united-states-department-of-homeland-security/?order_by=desc"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-17",
     "changes": [
