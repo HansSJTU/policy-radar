@@ -23,6 +23,43 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-17",
+    "changes": [
+      {
+        "id": "loyola-chicago-stevens-cpt-tracker-dec17",
+        "category": "#05 CPT 学校追踪",
+        "title": "新增 Loyola Chicago 和 Stevens 的 CPT 记录",
+        "summary": "Loyola Chicago 恢复审批符合课程或毕业要求的实践。Stevens 将在春季申请开放时发邮件。",
+        "before": "95 条记录：92 条校方网页、3 条社区截图。共 93 所不同学校。",
+        "after": "97 条记录：94 条校方网页、3 条社区截图。共 95 所不同学校。",
+        "sources": [
+          {
+            "label": "Loyola Chicago ISSS · 12·14 移民动态",
+            "href": "https://www.luc.edu/isss/immigrationandtravelresources/immigrationpolicyupdatesresources/"
+          },
+          {
+            "label": "Stevens ISSS · 春季 CPT 申请",
+            "href": "https://www.stevens.edu/academics/office-of-the-provost/isss/cpt-work-authorization"
+          }
+        ]
+      },
+      {
+        "id": "bryn-mawr-cpt-winter-office-hours-dec17",
+        "category": "#05 CPT 学校追踪",
+        "title": "Bryn Mawr 公布国际学生办公室冬假时间",
+        "summary": "ISSA 12 月 18 日下午 5 点关闭，1 月 4 日恢复办公。",
+        "before": "计划申请 CPT 的学生可联系 ISSA。",
+        "after": "办公室公布 12 月 18 日下午 5 点关闭和 1 月 4 日恢复办公的时间。",
+        "sources": [
+          {
+            "label": "Bryn Mawr ISSA · 12·17 冬假通知",
+            "href": "https://www.brynmawr.edu/inside/offices-services/impact-center/international-advising/issa-announcements"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "changes": [
       {
@@ -4166,6 +4203,43 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-17",
+    "changes": [
+      {
+        "id": "loyola-chicago-stevens-cpt-tracker-dec17",
+        "category": "#05 CPT School Tracker",
+        "title": "Added Loyola Chicago and Stevens to the CPT tracker",
+        "summary": "Loyola Chicago resumes reviewing training tied to course or graduation requirements. Stevens will email students when spring applications open.",
+        "before": "95 evidence entries: 92 public university pages and three community reports, covering 93 distinct schools.",
+        "after": "97 evidence entries: 94 public university pages and three community reports, covering 95 distinct schools.",
+        "sources": [
+          {
+            "label": "Loyola Chicago ISSS · December 14 immigration updates",
+            "href": "https://www.luc.edu/isss/immigrationandtravelresources/immigrationpolicyupdatesresources/"
+          },
+          {
+            "label": "Stevens ISSS · spring CPT applications",
+            "href": "https://www.stevens.edu/academics/office-of-the-provost/isss/cpt-work-authorization"
+          }
+        ]
+      },
+      {
+        "id": "bryn-mawr-cpt-winter-office-hours-dec17",
+        "category": "#05 CPT School Tracker",
+        "title": "Bryn Mawr posts winter break hours",
+        "summary": "ISSA closes December 18 at 5 p.m. and reopens January 4.",
+        "before": "Students planning to apply for CPT could contact ISSA.",
+        "after": "ISSA announced a December 18 closure at 5 p.m. and a January 4 reopening.",
+        "sources": [
+          {
+            "label": "Bryn Mawr ISSA · December 17 winter break notice",
+            "href": "https://www.brynmawr.edu/inside/offices-services/impact-center/international-advising/issa-announcements"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-16",
     "changes": [
