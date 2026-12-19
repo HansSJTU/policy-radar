@@ -26,6 +26,20 @@ const chineseUpdates: ContentUpdate[] = [
     "date": "2026-12-18",
     "changes": [
       {
+        "id": "stevens-cpt-spring2027-dec18",
+        "category": "#05 CPT 学校追踪",
+        "title": "Stevens 明确 2027 年春季 CPT 开放与审理安排",
+        "summary": "ISSS 将在冬假前开放申请门户，新年开始审理，并启用新版 CPT 确认表及 2027 年春季截止日。",
+        "before": "原计划 12 月中旬受理春季申请，门户开放时发邮件通知；使用旧版顾问推荐表。",
+        "after": "冬假前开放春季申请门户，新年开始审理；改用 CPT 确认表，春季选课增退截止 2 月 2 日，注册和材料提交截止 2 月 16 日。",
+        "sources": [
+          {
+            "label": "Stevens ISSS · CPT 工作授权",
+            "href": "https://www.stevens.edu/academics/office-of-the-provost/isss/cpt-work-authorization"
+          }
+        ]
+      },
+      {
         "id": "ead-doe-hearing-january11-dec18",
         "category": "#09 EAD 自动延期",
         "title": "Jane Doe 案原告修改起诉状，听证改至 2027 年 1 月 11 日",
@@ -4225,6 +4239,20 @@ const englishUpdates: ContentUpdate[] = [
   {
     "date": "2026-12-18",
     "changes": [
+      {
+        "id": "stevens-cpt-spring2027-dec18",
+        "category": "#05 CPT School Tracker",
+        "title": "Stevens sets Spring 2027 CPT opening and review timing",
+        "summary": "ISSS will open the portal before winter break, begin reviewing requests in the new year, and switch to a new CPT Attestation Form with Spring 2027 deadlines.",
+        "before": "ISSS planned to begin accepting spring requests in mid-December and email students when the portal opened, using the Advisor Recommendation Form.",
+        "after": "The portal opens before winter break and review begins in the new year; requests now use the CPT Attestation Form, with Spring 2027 add/drop ending February 2 and the registration and application deadline on February 16.",
+        "sources": [
+          {
+            "label": "Stevens ISSS · CPT work authorization",
+            "href": "https://www.stevens.edu/academics/office-of-the-provost/isss/cpt-work-authorization"
+          }
+        ]
+      },
       {
         "id": "ead-doe-hearing-january11-dec18",
         "category": "#09 EAD automatic extension",

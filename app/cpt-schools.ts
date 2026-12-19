@@ -489,7 +489,7 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
   },
   {
     id: 'carnegie-mellon-university',
-    "checkedOn": "2026-12-17",
+    "checkedOn": "2026-12-18",
     school: 'Carnegie Mellon University (CMU)',
     href: 'https://www.cmu.edu/oie/employment/f1-students/curricular-practical-training.html',
     tone: 'continue',
@@ -1436,11 +1436,11 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
     "href": "https://www.adelphi.edu/policies/curricular-practical-training-cpt-policy/",
     "tone": "tighten",
     "zh": {
-      "state": "10·15：必须是课程必修，并有校企合作协议",
+      "state": "12·18：必须是课程必修，并有校企合作协议",
       "detail": "校方政策要求实践是课程要求的必需部分、与主修直接相关，雇主须与学校签合作协议，并同期注册课程取得学分。只为积累职业经验、丰富简历、minor 或一般毕业要求的实践都不够格。学年内通常限兼职，项目要求全职的除外。"
     },
     "en": {
-      "state": "October 15: must be required by the curriculum, with a cooperative agreement",
+      "state": "December 18: must be required by the curriculum, with a cooperative agreement",
       "detail": "The university policy requires training that is integral to the established curriculum, required in the program and directly related to the major, with an employer-school cooperative agreement and concurrent credit. Career experience, résumé building, a minor or a general graduation requirement alone does not qualify. Academic-year CPT is generally part-time unless the program requires full-time training."
     },
     "screenshots": []
@@ -1632,12 +1632,12 @@ export const verifiedSchools: VerifiedSchoolRecord[] = [
     "href": "https://www.stevens.edu/academics/office-of-the-provost/isss/cpt-work-authorization",
     "tone": "tighten",
     "zh": {
-      "state": "春季 CPT 申请开放后由 ISSS 发邮件通知",
-      "detail": "Stevens 原计划 12 月中旬受理 2027 年春季 CPT。ISSS 会在门户开放申请时发邮件。申请须有学业顾问批准，并注册需要实践的课程或参加 co-op 项目。秋春季可申请兼职 CPT，暑期可申请兼职或全职。"
+      "state": "冬假前开放 2027 年春季 CPT 申请，新年开始审理",
+      "detail": "ISSS 会在冬假前在门户开放 2027 年春季 CPT 申请，新年开始审理。申请须提交雇主录用信和新的 CPT 确认表（CPT Attestation Form），并注册要求就业的实践课程或参加研究生、本科 co-op 项目。2027 年春季选课增退截止日为 2 月 2 日，CPT 课程注册和材料提交截止日为 2 月 16 日。秋春季一般限兼职，暑期可申请兼职或全职。"
     },
     "en": {
-      "state": "ISSS will email students when spring CPT requests open",
-      "detail": "Stevens planned to start accepting Spring 2027 CPT requests in mid-December. ISSS will email students when the portal opens. Students need academic adviser approval and enrollment in a practicum course requiring the placement or participation in the co-op program. Fall and spring CPT is part-time. Summer CPT can be part-time or full-time."
+      "state": "Spring 2027 CPT opens before winter break; review begins in the new year",
+      "detail": "ISSS will open the Spring 2027 CPT request in the portal before winter break and begin reviewing requests in the new year. Submit an offer letter and the updated CPT Attestation Form, and enroll in a practicum course requiring employment or a graduate or undergraduate co-op course. For Spring 2027, add/drop ends February 2 and the registration and application deadline is February 16. Fall and spring CPT is generally part-time; summer CPT can be part-time or full-time."
     },
     "screenshots": []
   },
