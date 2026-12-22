@@ -23,6 +23,39 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-21",
+    "changes": [
+      {
+        "id": "uc-irvine-course-credit-cpt-dec21",
+        "category": "#05 CPT 学校追踪",
+        "title": "UC Irvine 常设政策页恢复列出课程学分 CPT 路径",
+        "summary": "UCI 国际中心在学位要求和论文研究之外，重新列出课程学分 CPT，并明确三方合作协议与暑期选课要求。",
+        "before": "只批学位或论文必需的 CPT，选修课、可选实习或可选工作不能获批。",
+        "after": "列出三条路径：全专业必修的学位要求、论文型硕士或候选阶段博士论文研究，以及主修所属学院 1 学分及以上的课程学分 CPT（0 学分课程不符）。均须签学生、雇主和院系三方合作协议。",
+        "sources": [
+          {
+            "label": "UCI 国际中心 · CPT 政策页",
+            "href": "https://ic.uci.edu/welcome-students/students-current-students/students-current-employment-information/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "georgia-tech-cpt-agreement-appeal-dec21",
+        "category": "#05 CPT 学校追踪",
+        "title": "Georgia Tech 补充合作协议替代方案说明",
+        "summary": "雇主无法签署 Georgia Tech 的 CPT 合作协议表时，校方现要求提交替代协议并按表格页面的申诉流程办理。",
+        "before": "申请条件只列出须签署 CPT 合作协议表。",
+        "after": "雇主无法签署校方表格时，须提交替代协议并按 CPT Cooperative Agreement Form 页面说明申诉。",
+        "sources": [
+          {
+            "label": "Georgia Tech OIE · CPT 页面",
+            "href": "https://isss.oie.gatech.edu/curricular-practical-training-cpt"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "changes": [
       {
@@ -4236,6 +4269,39 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-21",
+    "changes": [
+      {
+        "id": "uc-irvine-course-credit-cpt-dec21",
+        "category": "#05 CPT School Tracker",
+        "title": "UC Irvine restores Course Credit CPT on its standing policy page",
+        "summary": "UCI’s International Center now lists a Course Credit CPT pathway alongside degree-required and thesis/dissertation CPT, with a three-party cooperative agreement and Summer Session alignment rules.",
+        "before": "Only degree- or thesis-required CPT was allowed; elective courses, optional internships and optional employment were ineligible.",
+        "after": "Lists three pathways: a degree requirement for all students in the major, thesis-track master’s or doctoral candidacy research, and a graded course of 1 or more units in the major’s academic school (0-unit courses do not qualify). All require a three-party cooperative agreement signed by the student, employer and department.",
+        "sources": [
+          {
+            "label": "UCI International Center · CPT policy page",
+            "href": "https://ic.uci.edu/welcome-students/students-current-students/students-current-employment-information/curricular-practical-training/"
+          }
+        ]
+      },
+      {
+        "id": "georgia-tech-cpt-agreement-appeal-dec21",
+        "category": "#05 CPT School Tracker",
+        "title": "Georgia Tech adds an alternative-agreement option for CPT",
+        "summary": "When an employer cannot sign Georgia Tech’s CPT Cooperative Agreement Form, students must submit an alternative form or agreement through the appeal process on the form page.",
+        "before": "Eligibility criteria listed only a signed CPT Cooperative Agreement Form.",
+        "after": "If an employer cannot sign the Georgia Tech form, an alternative form or agreement is required through the appeal process outlined on the CPT Cooperative Agreement Form page.",
+        "sources": [
+          {
+            "label": "Georgia Tech OIE · CPT page",
+            "href": "https://isss.oie.gatech.edu/curricular-practical-training-cpt"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-18",
     "changes": [
