@@ -84,6 +84,15 @@ export const briefingEntries: BriefingEntry[] = [
     "en": "Jane Doe case: California court hearing on the government’s motion to dismiss and scheduling conference at 8:30 a.m. Pacific (11:30 a.m. Eastern)."
   },
   {
+    "id": "h1b-entry-fee-government-reply-jan8",
+    "date": "2027-01-08",
+    "policyId": "h1b-fee",
+    "timing": "upcoming",
+    "availableOn": "2026-12-23",
+    "zh": "加州入境费案：政府如要回复原告 12·18 的答辩书，须在这一天前向第九巡回法院递交。",
+    "en": "California entry-fee case: any government reply to plaintiffs’ December 18 answering brief is due in the Ninth Circuit."
+  },
+  {
     "id": "h1b-entry-fee-first-circuit-argument",
     "date": "2027-01-07",
     "zh": "麻省入境费案：第一巡回法院上午 9:30（美东）在波士顿听取上诉辩论。",
@@ -93,7 +102,17 @@ export const briefingEntries: BriefingEntry[] = [
     "availableOn": "2026-12-03"
   },
   {
+    "id": "h1b-entry-fee-answering-brief-dec18",
+    "date": "2026-12-18",
+    "policyId": "h1b-fee",
+    "timing": "recent",
+    "availableOn": "2026-12-23",
+    "zh": "加州入境费案：原告向第九巡回法院提交答辩书和案卷节选。政府如要回复，须在 2027 年 1 月 8 日前递交。",
+    "en": "California entry-fee case: plaintiffs filed their answering brief and excerpts of record in the Ninth Circuit. Any government reply is due January 8, 2027."
+  },
+  {
     "id": "h1b-entry-fee-extended-answer",
+    "supersededOn": "2026-12-18",
     "date": "2026-12-18",
     "zh": "加州入境费案：原告向第九巡回法院提交答辩书的截止日。",
     "en": "California entry-fee case: plaintiffs’ answering brief is due in the Ninth Circuit.",

@@ -21,6 +21,19 @@ export type GlossarySegment =
 
 export const glossaryEntries: GlossaryEntry[] = [
   {
+    "term": "第三方意见书",
+    "aliases": [
+      "amicus brief",
+      "Amicus brief",
+      "friend-of-the-court brief",
+      "amicus curiae"
+    ],
+    "fullName": "Amicus Curiae Brief（法庭之友／第三方意见书）",
+    "explanation": "不是案件原告或被告的机构、行业协会或学者，经双方同意或法院允许后提交的书面意见，用来向法官补充背景和法律观点。",
+    "fullNameEn": "Amicus Curiae Brief (Friend-of-the-Court Brief)",
+    "explanationEn": "A written brief submitted by an organization, industry group or scholar that is not a party to the lawsuit, filed with the parties’ consent or the court’s permission to share relevant background and legal arguments."
+  },
+  {
     "term": "集体诉讼认证",
     "aliases": [
       "class certification",

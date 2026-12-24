@@ -23,6 +23,25 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-23",
+    "changes": [
+      {
+        "id": "h1b-entry-fee-ca9-answering-brief-dec18",
+        "category": "#02 H-1B 10.3 万美元附加费",
+        "title": "加州 10 万美元入境费案：原告已向第九巡回法院提交答辩书",
+        "summary": "在另一起 10 万美元入境费上诉案（Global Nurse Force v. Trump，26-6667）中，原告于 12 月 18 日提交答辩书和案卷节选。政府如要回复，须在 2027 年 1 月 8 日前递交。Cato Institute 与 Ilya Somin（12·21）、Consumer Technology Association（12·22）也提交了第三方意见书。",
+        "before": "原告向第九巡回法院提交答辩书的截止日为 2026 年 12 月 18 日，政府回复期尚未起算。",
+        "after": "原告已于 2026 年 12 月 18 日提交答辩书和案卷节选；政府如要回复，截止日为 2027 年 1 月 8 日。两份第三方意见书已于 12 月 21 日和 22 日提交。加州法院停止收费的命令继续有效。",
+        "sources": [
+          {
+            "label": "第九巡回法院 26-6667 公开案卷（第 40–54 项）",
+            "href": "https://www.courtlistener.com/docket/74966923/global-nurse-force-et-al-v-trump-et-al/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "changes": [
       {
@@ -4269,6 +4288,25 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-23",
+    "changes": [
+      {
+        "id": "h1b-entry-fee-ca9-answering-brief-dec18",
+        "category": "#02 $103,265 H-1B Surcharge",
+        "title": "California $100,000 entry-fee appeal: plaintiffs filed their answering brief in the Ninth Circuit",
+        "summary": "In the separate $100,000 entry-fee appeal (Global Nurse Force v. Trump, No. 26-6667), plaintiffs filed their answering brief and excerpts of record on December 18. Any government reply is due January 8, 2027. Friend-of-the-court briefs from the Cato Institute and Professor Ilya Somin (December 21) and the Consumer Technology Association (December 22) followed.",
+        "before": "Plaintiffs’ answering brief was due December 18, 2026, and the government’s reply clock had not started.",
+        "after": "Plaintiffs filed their answering brief and excerpts of record on December 18, 2026; any government reply is due January 8, 2027. Two friend-of-the-court briefs were filed December 21 and 22. The California order blocking collection stays in force.",
+        "sources": [
+          {
+            "label": "Ninth Circuit 26-6667 public docket (entries 40–54)",
+            "href": "https://www.courtlistener.com/docket/74966923/global-nurse-force-et-al-v-trump-et-al/"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-21",
     "changes": [
