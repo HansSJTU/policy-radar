@@ -38,6 +38,15 @@ export const briefingEntries: BriefingEntry[] = [
     "en": "California district court hearing on the parties’ requests for a decision on the written record and plaintiffs’ request to proceed as a class, at 2 p.m. Pacific."
   },
   {
+    "id": "h1b-entry-fee-ninth-circuit-argument-mar8",
+    "date": "2027-03-08",
+    "policyId": "h1b-fee",
+    "timing": "upcoming",
+    "availableOn": "2026-12-28",
+    "zh": "加州入境费案：第九巡回法院上午 9:30（太平洋时间，美东 12:30）在旧金山第一法庭听取上诉辩论。",
+    "en": "California entry-fee case: Ninth Circuit oral argument in Courtroom 1 in San Francisco at 9:30 a.m. Pacific (12:30 p.m. Eastern)."
+  },
+  {
     "id": "prevailing-wage-effective-feb9",
     "date": "2027-02-09",
     "policyId": "prevailing-wage",
@@ -100,6 +109,15 @@ export const briefingEntries: BriefingEntry[] = [
     "policyId": "h1b-fee",
     "timing": "upcoming",
     "availableOn": "2026-12-03"
+  },
+  {
+    "id": "h1b-entry-fee-ca9-argument-notice-dec27",
+    "date": "2026-12-27",
+    "policyId": "h1b-fee",
+    "timing": "recent",
+    "availableOn": "2026-12-28",
+    "zh": "加州入境费案：第九巡回法院发出通知，定于 2027 年 3 月 8 日上午 9:30（太平洋时间，美东 12:30）在旧金山第一法庭听取上诉辩论。负责审理的法官仍可决定不开庭，只根据书面材料审理。",
+    "en": "California entry-fee case: the Ninth Circuit scheduled oral argument for Monday, March 8, 2027, at 9:30 a.m. Pacific (12:30 p.m. Eastern) in Courtroom 1 in San Francisco. The panel may still decide the appeal on the written briefs."
   },
   {
     "id": "h1b-entry-fee-answering-brief-dec18",
