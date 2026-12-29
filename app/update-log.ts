@@ -23,6 +23,25 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-28",
+    "changes": [
+      {
+        "id": "h1b-entry-fee-ca9-oral-argument-mar8",
+        "category": "#02 H-1B 10.3 万美元附加费",
+        "title": "加州 10 万美元入境费案：第九巡回法院排定 2027 年 3 月 8 日上诉辩论",
+        "summary": "在另一起 10 万美元入境费上诉案（Global Nurse Force v. Trump，26-6667）中，第九巡回法院于 12 月 27 日发出庭审排期通知，定于 2027 年 3 月 8 日上午 9:30（太平洋时间，美东 12:30）在旧金山第一法庭听取上诉辩论。负责审理的法官仍可决定不开庭，只根据书面材料审理。",
+        "before": "第九巡回法院将加州入境费上诉案列入 2027 年 3 月排期，具体辩论日期未定。",
+        "after": "第九巡回法院定于 2027 年 3 月 8 日上午 9:30（太平洋时间，美东 12:30）在旧金山第一法庭听取上诉辩论。加州法院停止收费的命令继续有效。",
+        "sources": [
+          {
+            "label": "第九巡回法院 26-6667 公开案卷（第 55 项 · 12·27 庭审排期通知）",
+            "href": "https://www.courtlistener.com/docket/74966923/global-nurse-force-et-al-v-trump-et-al/?order_by=desc#entry-55"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "changes": [
       {
@@ -4288,6 +4307,25 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-28",
+    "changes": [
+      {
+        "id": "h1b-entry-fee-ca9-oral-argument-mar8",
+        "category": "#02 $103,265 H-1B Surcharge",
+        "title": "California $100,000 entry-fee appeal: Ninth Circuit sets oral argument for March 8, 2027",
+        "summary": "In the separate $100,000 entry-fee appeal (Global Nurse Force v. Trump, No. 26-6667), the Ninth Circuit issued a notice on December 27 setting oral argument for Monday, March 8, 2027, at 9:30 a.m. Pacific (12:30 p.m. Eastern) in Courtroom 1 in San Francisco. The panel may still decide the appeal on the written briefs.",
+        "before": "The Ninth Circuit placed the California entry-fee appeal on its March 2027 calendar without a set argument date.",
+        "after": "Ninth Circuit oral argument is scheduled for March 8, 2027, at 9:30 a.m. Pacific (12:30 p.m. Eastern) in Courtroom 1 in San Francisco. The California order blocking collection stays in force.",
+        "sources": [
+          {
+            "label": "Ninth Circuit 26-6667 public docket (entry 55 · December 27 oral-argument notice)",
+            "href": "https://www.courtlistener.com/docket/74966923/global-nurse-force-et-al-v-trump-et-al/?order_by=desc#entry-55"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-23",
     "changes": [
