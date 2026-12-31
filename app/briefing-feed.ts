@@ -111,6 +111,15 @@ export const briefingEntries: BriefingEntry[] = [
     "availableOn": "2026-12-03"
   },
   {
+    "id": "h1b-entry-fee-ca9-amicus-dec28",
+    "date": "2026-12-28",
+    "policyId": "h1b-fee",
+    "timing": "recent",
+    "availableOn": "2026-12-30",
+    "zh": "加州入境费案：新泽西州等多州向第九巡回法院提交支持原告的第三方意见书，美国移民律师协会（AILA）也提交了第三方意见书。",
+    "en": "California entry-fee case: New Jersey and other states filed a friend-of-the-court brief in the Ninth Circuit supporting plaintiffs, and the American Immigration Lawyers Association (AILA) also filed one."
+  },
+  {
     "id": "h1b-entry-fee-ca9-argument-notice-dec27",
     "date": "2026-12-27",
     "policyId": "h1b-fee",

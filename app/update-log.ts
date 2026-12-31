@@ -23,6 +23,29 @@ export type ContentUpdate = {
 
 const chineseUpdates: ContentUpdate[] = [
   {
+    "date": "2026-12-30",
+    "changes": [
+      {
+        "id": "h1b-entry-fee-ca9-amicus-dec28",
+        "category": "#02 H-1B 10.3 万美元附加费",
+        "title": "加州 10 万美元入境费案：多州与移民律师协会向第九巡回法院提交第三方意见书",
+        "summary": "在另一起 10 万美元入境费上诉案（Global Nurse Force v. Trump，26-6667）中，新泽西州等多州于 12 月 28 日提交支持原告的第三方意见书，美国移民律师协会（AILA）也于同日提交了第三方意见书。加州法院停止收费的命令在上诉期间继续有效。",
+        "before": "第九巡回法院案卷列出 Cato Institute 与 Ilya Somin（12·21）、Consumer Technology Association（12·22）的第三方意见书，以及 12 月 27 日发出的庭审排期通知。",
+        "after": "新增 12 月 28 日提交的两份第三方意见书：新泽西州等多州支持原告，美国移民律师协会（AILA）也提交了一份。庭审仍定于 2027 年 3 月 8 日。",
+        "sources": [
+          {
+            "label": "第九巡回法院 26-6667 公开案卷（第 56 项 · 12·28 多州第三方意见书）",
+            "href": "https://www.courtlistener.com/docket/74966923/global-nurse-force-et-al-v-trump-et-al/?order_by=desc#entry-56"
+          },
+          {
+            "label": "第九巡回法院 26-6667 公开案卷（第 57 项 · 12·28 AILA 第三方意见书）",
+            "href": "https://www.courtlistener.com/docket/74966923/global-nurse-force-et-al-v-trump-et-al/?order_by=desc#entry-57"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "changes": [
       {
@@ -4307,6 +4330,29 @@ const chineseUpdates: ContentUpdate[] = [
 ];
 
 const englishUpdates: ContentUpdate[] = [
+  {
+    "date": "2026-12-30",
+    "changes": [
+      {
+        "id": "h1b-entry-fee-ca9-amicus-dec28",
+        "category": "#02 $103,265 H-1B Surcharge",
+        "title": "California $100,000 entry-fee appeal: states and AILA filed friend-of-the-court briefs in the Ninth Circuit",
+        "summary": "In the separate $100,000 entry-fee appeal (Global Nurse Force v. Trump, No. 26-6667), New Jersey and other states filed a friend-of-the-court brief supporting plaintiffs on December 28, and the American Immigration Lawyers Association (AILA) also filed one the same day. The California order blocking collection stays in force during the appeal.",
+        "before": "The Ninth Circuit docket listed friend-of-the-court briefs from the Cato Institute and Professor Ilya Somin (December 21) and the Consumer Technology Association (December 22), plus the December 27 oral-argument notice.",
+        "after": "Added two December 28 friend-of-the-court briefs: New Jersey and other states supporting plaintiffs, and the American Immigration Lawyers Association (AILA). Oral argument remains scheduled for March 8, 2027.",
+        "sources": [
+          {
+            "label": "Ninth Circuit 26-6667 public docket (entry 56 · December 28 multistate amicus brief)",
+            "href": "https://www.courtlistener.com/docket/74966923/global-nurse-force-et-al-v-trump-et-al/?order_by=desc#entry-56"
+          },
+          {
+            "label": "Ninth Circuit 26-6667 public docket (entry 57 · December 28 AILA amicus brief)",
+            "href": "https://www.courtlistener.com/docket/74966923/global-nurse-force-et-al-v-trump-et-al/?order_by=desc#entry-57"
+          }
+        ]
+      }
+    ]
+  },
   {
     "date": "2026-12-28",
     "changes": [
