@@ -5,7 +5,7 @@ export const durationStatus: PolicyContent = {
   "path": "F-1",
   "tone": "amber",
   "effectState": "not-in-effect",
-  "checkedOn": "2026-12-29",
+  "checkedOn": "2026-12-30",
   "related": [
     "cpt-guidance",
     "opt-fee",
